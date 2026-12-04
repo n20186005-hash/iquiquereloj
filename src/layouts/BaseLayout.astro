@@ -11,10 +11,11 @@ interface Props {
   description: string;
   path?: string;
   noIndex?: boolean;
+  nearbyLanguages?: readonly string[];
   nearbyPlace?: { image: string; alt: string };
 }
 
-const { title, description, path = '', noIndex = false, nearbyPlace } = Astro.props;
+const { title, description, path = '', noIndex = false, nearbyPlace, nearbyLanguages } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const htmlLang = htmlLangAttr(lang);
 const { messages } = getI18n(Astro.url);
@@ -121,7 +122,7 @@ const websiteSchema = {
     <!-- Google Search Console 域名验证：将同一 Google 账号生成的验证码填入下方 content 即可（GBP 网站字段审核的关键信号） -->
     <!-- <meta name="google-site-verification" content="REPLACE_WITH_SEARCH_CONSOLE_TOKEN" /> -->
     <link rel="canonical" href={canonical} />
-    {!nearbyPlace && <>
+    {!nearbyLanguages && !nearbyPlace && <>
     <link rel="alternate" hreflang="es" href={alts.es} />
     <link rel="alternate" hreflang="en" href={alts.en} />
     <link rel="alternate" hreflang="zh" href={alts.zh} />
@@ -185,7 +186,7 @@ const websiteSchema = {
     <slot name="head" />
   </head>
   <body class="min-h-screen">
-    <Header switchToHome={Boolean(nearbyPlace)} />
+    <Header nearbyLanguages={nearbyLanguages} />
     <main>
       <slot />
     </main>
