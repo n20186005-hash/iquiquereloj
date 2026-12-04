@@ -5,11 +5,15 @@ const areas = [
   { id: 'puerto', title: 'Casco histórico y puerto' },
   { id: 'costa', title: 'Costanera y dunas de Iquique' },
   { id: 'salitre', title: 'Oficinas salitreras de la pampa' },
+  { id: 'pampa', title: 'Pampa y geoglifos' },
+  { id: 'oasis', title: 'Oasis de Pica y Matilla' },
+  { id: 'costa-norte', title: 'Costa norte de Tarapacá' },
 ];
 const localArea = nearby.find((place) => place.slug === exclude)?.area;
 const groups = areas
   .filter(({ id }) => !localArea || id === localArea)
-  .map((area) => ({ ...area, places: nearby.filter((place) => place.area === area.id && place.slug !== exclude) }));
+  .map((area) => ({ ...area, places: nearby.filter((place) => place.area === area.id && place.slug !== exclude) }))
+  .filter(({ places }) => places.length > 0);
 ---
 <section id="nearby" class="section-padding" style="background: var(--bg-secondary);">
   <div class="max-w-5xl mx-auto px-4">
