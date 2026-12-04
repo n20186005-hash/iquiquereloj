@@ -1,53 +1,5 @@
 [
   {
-    "slug": "paseo-baquedano",
-    "name": "Paseo Baquedano",
-    "address": "Calle Baquedano, entre Plaza Arturo Prat y Plaza 21 de Mayo, Iquique",
-    "query": "Paseo Baquedano, Iquique, Tarapacá, Chile",
-    "intro": "Recorre a pie el eje de las antiguas casonas salitreras, desde la Torre del Reloj hasta la Plaza 21 de Mayo.",
-    "manager": "Municipalidad de Iquique, espacio público. El Consejo de Monumentos Nacionales protege el conjunto como Zona Típica.",
-    "source": "https://www.monumentos.gob.cl/sites/default/files/decretos/decreto_9_del_23-02-2024.pdf",
-    "hours": "Paseo público de libre acceso. Cada museo y comercio tiene su propio horario.",
-    "price": "Gratis para recorrer la calle.",
-    "transport": "Desde la Torre del Reloj, cruza Plaza Arturo Prat hacia el inicio de Baquedano y sigue hacia el sur. Si llegas en taxi, pide bajar junto a Plaza Prat.",
-    "history": "Las casas de uno a tres pisos conservan la escala del barrio que creció al ritmo del comercio salitrero. Desde la vereda de enfrente se aprecian mejor los contrastes de color entre molduras y fachadas y la continuidad de los balcones.",
-    "tips": "Haz el recorrido de día si quieres combinarlo con el museo. Lleva agua y cruza las calles transversales por las esquinas.",
-    "photoTip": "Enmarca varias fachadas desde una esquina y usa la calle como línea de fuga. A media tarde busca el lado de la cuadra que recibe luz lateral.",
-    "stay": "El centro histórico permite regresar a pie después de la visita. Cavancha funciona como base para combinar patrimonio y playa.",
-    "route": [
-      "Empieza en Plaza Arturo Prat y mira hacia el comienzo del paseo.",
-      "Sigue a pie hasta Baquedano 951, donde está el Museo Regional.",
-      "Continúa por el paseo hasta Plaza 21 de Mayo."
-    ],
-    "faq": [
-      [
-        "¿Dónde empieza?",
-        "En el extremo norte, junto a Plaza Arturo Prat."
-      ],
-      [
-        "¿Hay que pagar?",
-        "La calle se recorre gratis. Los espacios interiores tienen sus propias condiciones."
-      ],
-      [
-        "¿Qué dirección sigo desde el reloj?",
-        "Toma calle Baquedano hacia el sur."
-      ],
-      [
-        "¿Qué detalles conviene mirar?",
-        "Los balcones, los marcos de las ventanas y las molduras de las casas de madera."
-      ],
-      [
-        "¿Dónde puedo sumar una visita bajo techo?",
-        "En el Museo Regional, en Baquedano 951, dentro de su horario de atención."
-      ]
-    ],
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Avenida_o_Paseo_Baquedano%2C_Iquique%2C_Chile.jpg/960px-Avenida_o_Paseo_Baquedano%2C_Iquique%2C_Chile.jpg",
-    "alt": "Fachadas del Paseo Baquedano en Iquique",
-    "credit": "Carlos Teixidor Cadenas",
-    "license": "4.0",
-    "photoPage": "Avenida_o_Paseo_Baquedano,_Iquique,_Chile.jpg"
-  },
-  {
     "slug": "teatro-municipal-de-iquique",
     "name": "Teatro Municipal de Iquique",
     "address": "Calle Thompson, frente a Plaza Arturo Prat, Iquique",
@@ -142,5 +94,150 @@
     "credit": "Claudio Alonso",
     "license": "3.0",
     "photoPage": "PALACIO_ASTORECA_de_IQUIQUE.JPG"
+  },
+  {
+    "slug": "museo-regional-de-iquique",
+    "name": "Museo Regional de Iquique",
+    "address": "Paseo Baquedano 951, Iquique",
+    "query": "Museo Regional de Iquique, Paseo Baquedano 951, Iquique, Tarapacá, Chile",
+    "intro": "Entra desde el paseo para conocer la arqueología y la historia de Tarapacá a través de las colecciones del museo.",
+    "manager": "Corporación Municipal de Desarrollo Social de Iquique (CORMUDESI).",
+    "source": "https://cormudesi.cl/museo-regional-de-iquique/",
+    "hours": "Martes a sábado, de 09:00 a 17:50, según el museo.",
+    "price": "Entrada gratuita.",
+    "transport": "Sigue Baquedano hacia el sur desde Plaza Prat. El número 951 queda entre Zegers y Wilson. También puedes llegar al centro en micro, colectivo o taxi.",
+    "history": "Reserva tiempo para las piezas arqueológicas y sus cartelas. Al salir, observa cómo la fachada del museo se integra con las casas de madera del Paseo Baquedano.",
+    "tips": "Para una visita guiada en grupo, escribe con antelación a museoregional.iquique@cormudesi.cl.",
+    "photoTip": "Desde la vereda de enfrente encuadra la entrada y los vanos de la planta alta. Pregunta en recepción antes de hacer fotos en las salas.",
+    "stay": "El centro histórico es la base más directa para regresar a pie al alojamiento después de la visita.",
+    "route": [
+      "Parte en Plaza Arturo Prat.",
+      "Entra al Paseo Baquedano y sigue hasta el 951.",
+      "Después de recorrer las salas, vuelve al paseo y continúa hacia el Palacio Astoreca."
+    ],
+    "faq": [
+      [
+        "¿Cuánto cuesta?",
+        "La entrada es gratuita."
+      ],
+      [
+        "¿Abre los lunes?",
+        "El museo publica atención de martes a sábado."
+      ],
+      [
+        "¿Dónde está la entrada?",
+        "En Baquedano 951, entre Zegers y Wilson."
+      ],
+      [
+        "¿Atienden grupos?",
+        "Sí. Solicita la visita guiada con antelación por correo."
+      ],
+      [
+        "¿Hay accesos adaptados?",
+        "El museo indica accesos adaptados a los principales espacios de exhibición y baños accesibles."
+      ]
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Museo_Regional_de_Iquique.JPG/960px-Museo_Regional_de_Iquique.JPG",
+    "photoPage": "Museo_Regional_de_Iquique.JPG",
+    "credit": "Mircalla22",
+    "alt": "Fachada del Museo Regional de Iquique en el Paseo Baquedano",
+    "license": "3.0"
+  },
+  {
+    "slug": "museo-corbeta-esmeralda",
+    "name": "Museo Corbeta Esmeralda",
+    "address": "Avenida Arturo Prat s/n, Paseo Almirante Lynch, Iquique",
+    "query": "Museo Corbeta Esmeralda, Avenida Arturo Prat s/n, Paseo Almirante Lynch, Iquique, Tarapacá, Chile",
+    "intro": "Sube a una reconstrucción a escala real de la corbeta Esmeralda en un recorrido guiado por el borde portuario de Iquique.",
+    "manager": "Corporación Patrimonio Marítimo de Chile.",
+    "source": "https://donaciones.cultura.gob.cl/proyectos/11818",
+    "hours": "De marzo a diciembre cierra los lunes. Los horarios y la modalidad de ingreso cambian por temporada. Consulta la página de visita del museo.",
+    "price": "La tarifa publicada es de CLP 4.500 para adultos nacionales y CLP 5.500 para visitantes extranjeros. Menores de seis años tienen entrada liberada.",
+    "transport": "Desde el centro dirígete al borde costero por avenida Arturo Prat. Busca la boletería del museo en el Paseo Almirante Lynch.",
+    "history": "La visita se hace en una reconstrucción a escala real de la corbeta que se hundió en el combate naval de 1879. En cubierta, compara la altura del aparejo con el espacio de circulación antes de seguir al guía.",
+    "tips": "Deja aproximadamente 50 minutos para el recorrido. El museo ofrece el tour guiado en español y publica las modalidades de reserva por temporada.",
+    "photoTip": "Desde el paseo, separa visualmente los mástiles del fondo portuario y retrocede hasta que la proa entre completa en el encuadre.",
+    "stay": "Alojarte cerca del centro facilita combinar el museo y Plaza Prat en la misma salida.",
+    "route": [
+      "Llega al Paseo Almirante Lynch y ubica la boletería.",
+      "Reúnete con el grupo para empezar el recorrido guiado.",
+      "Al salir, mira el perfil del barco desde el paseo antes de volver al centro."
+    ],
+    "faq": [
+      [
+        "¿Es el barco original?",
+        "El museo alberga una reconstrucción a escala real."
+      ],
+      [
+        "¿Cuánto dura el recorrido?",
+        "Aproximadamente 50 minutos."
+      ],
+      [
+        "¿En qué idioma es la visita?",
+        "El recorrido guiado se realiza en español."
+      ],
+      [
+        "¿Hay que reservar?",
+        "Depende de la temporada y del día. Revisa el anuncio del museo."
+      ],
+      [
+        "¿Dónde está la boletería?",
+        "En el recinto del museo, sobre el Paseo Almirante Lynch."
+      ]
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Museo_corbeta_esmeralda_iquique.JPG/960px-Museo_corbeta_esmeralda_iquique.JPG",
+    "photoPage": "Museo_corbeta_esmeralda_iquique.JPG",
+    "credit": "Richardfotografias",
+    "alt": "Réplica de la corbeta Esmeralda en el museo del puerto de Iquique",
+    "license": "3.0",
+    "visitSource": "https://www.museoesmeralda.cl/"
+  },
+  {
+    "slug": "playa-cavancha",
+    "name": "Playa Cavancha",
+    "address": "Costanera de Iquique, sector Cavancha, Iquique",
+    "query": "Playa Cavancha, Costanera de Iquique, sector Cavancha, Iquique, Tarapacá, Chile",
+    "intro": "Pasa del casco histórico al borde del Pacífico y recorre la costanera que acompaña la bahía de Cavancha.",
+    "manager": "Para servicios de playa y avisos, consulta la Municipalidad de Iquique y la señalización en el acceso.",
+    "source": "https://chile.travel/destinos/iquique/",
+    "hours": "Paseo exterior de libre acceso. Consulta la señalización para servicios y actividades en el agua.",
+    "price": "Acceso libre a la playa. Los servicios de terceros tienen su propio precio.",
+    "transport": "Desde Plaza Prat, toma la costanera hacia el sur hasta el acceso a Playa Cavancha. Para llegar en taxi, indica la playa y el punto del paseo donde quieres bajar.",
+    "history": "La curva de la bahía permite ver la transición entre la arena, la costanera y los edificios de Cavancha. El paseo ofrece un cambio de paisaje respecto de las calles estrechas del centro histórico.",
+    "tips": "Si quieres caminar junto al mar, recorre primero el paseo pavimentado. Lee las banderas y sigue las indicaciones del personal de playa antes de entrar al agua.",
+    "photoTip": "Desde la costanera, busca un punto donde se vea la curva de la arena. A última hora, deja espacio entre el horizonte y las siluetas del paseo.",
+    "stay": "Para repartir el tiempo entre el mar y el casco histórico, Cavancha ofrece alojamiento en el sector de la costanera.",
+    "route": [
+      "Entra desde la costanera y localiza la señalización de la playa.",
+      "Camina por el paseo siguiendo la curva de la bahía.",
+      "Da la vuelta cuando llegues al extremo que conecta con la península."
+    ],
+    "faq": [
+      [
+        "¿Cavancha y Playa Brava son la misma playa?",
+        "Son dos playas distintas de Iquique."
+      ],
+      [
+        "¿Hay que pagar para caminar por la playa?",
+        "El acceso a la playa es libre."
+      ],
+      [
+        "¿Desde dónde se ve la bahía?",
+        "Desde el paseo costero se aprecia la curva de la arena."
+      ],
+      [
+        "¿Qué destino pongo en el mapa?",
+        "Busca Playa Cavancha, Iquique."
+      ],
+      [
+        "¿Puedo ir después de ver el reloj?",
+        "Sí. Conecta la visita al centro histórico con la costanera en dirección sur."
+      ]
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Cavancha.jpg/960px-Cavancha.jpg",
+    "photoPage": "Cavancha.jpg",
+    "credit": "Eliasluco",
+    "alt": "Bahía y arena de Playa Cavancha en Iquique",
+    "license": "3.0"
   }
 ]

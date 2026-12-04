@@ -50,7 +50,7 @@ const schema = {
         <h2 class="text-2xl font-semibold mb-2">Información para la visita</h2>
         <dl class="divide-y divide-[var(--border-color)]">
           <div class="py-2"><dt class="font-semibold">Dirección</dt><dd>{place.address}</dd></div>
-          <div class="py-2"><dt class="font-semibold">Horario</dt><dd>{place.hours}</dd></div>
+          <div class="py-2"><dt class="font-semibold">Horario</dt><dd>{place.hours} {'visitSource' in place && <a class="underline" href={place.visitSource}>Horarios y reservas del museo</a>}</dd></div>
           <div class="py-2"><dt class="font-semibold">Entrada</dt><dd>{place.price}</dd></div>
         </dl>
       </section>
