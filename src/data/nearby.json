@@ -332,17 +332,17 @@
       ],
       [
         "¿Qué se reconoce en la foto?",
-        "La galería techada del antiguo embarcadero, documentada por el Consejo de Monumentos Nacionales."
+        "El muelle y la Gobernación Marítima en una postal conservada por la Biblioteca Nacional de Chile."
       ],
       [
         "¿Cómo sigo el recorrido?",
         "Camina por Paseo Almirante Lynch hacia el Museo Corbeta Esmeralda."
       ]
     ],
-    "photoSource": "https://www.monumentos.gob.cl/monumentos/monumentos-historicos/antiguo-muelle-de-pasajeros-del-puerto-de-iquique",
-    "credit": "Consejo de Monumentos Nacionales de Chile",
-    "alt": "Galería techada del antiguo Muelle de Pasajeros de Iquique, fotografía de archivo",
-    "image": "https://www.monumentos.gob.cl/sites/default/files/styles/auto_x_alto/public/image-monumentos/MH_00458_2012_DDF%20%282%29.JPG?itok=vVyCAE72",
+    "photoSource": "https://www.bibliotecanacionaldigital.gob.cl/bnd/635/w3-article-611534.html",
+    "credit": "Biblioteca Nacional Digital de Chile",
+    "alt": "Postal histórica de la Gobernación Marítima y el Muelle de Pasajeros de Iquique",
+    "image": "https://www.bibliotecanacionaldigital.gob.cl/bnd/635/articles-611534_thumbnail.jpg",
     "area": "puerto"
   },
   {
@@ -388,10 +388,10 @@
         "En la fila de columnas del pórtico y en la torre que sobresale por encima de la cubierta."
       ]
     ],
-    "photoSource": "https://patrimonio.bienes.cl/patrimonio/estacion-de-ferrocarril-de-iquique-a-pueblo-hundido/",
-    "image": "https://patrimonio.bienes.cl/wp-content/uploads/2021/05/P3881751-scaled.jpg",
-    "credit": "Ministerio de Bienes Nacionales",
-    "alt": "Pórtico y torre de la antigua estación salitrera de Iquique",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Administracion_y_Estacion_del_Ferrocarril_de_Iquique.png",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Administracion_y_Estacion_del_Ferrocarril_de_Iquique.png",
+    "credit": "Archivo histórico vía Wikimedia Commons",
+    "alt": "Administración y estación del ferrocarril de Iquique hacia 1900",
     "area": "puerto"
   },
   {
