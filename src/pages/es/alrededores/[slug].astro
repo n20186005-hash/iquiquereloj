@@ -22,12 +22,12 @@ const schema = {
   name: place.name,
   description: place.intro,
   address: place.address,
-  image: place.image,
+  image: new URL(place.image, url).href,
   url,
   hasMap: map,
 };
 ---
-<BaseLayout title={title} description={place.intro} path={path} nearbyPlace={place}>
+<BaseLayout title={title} description={place.intro} path={path} nearbyPlace={{ image: schema.image, alt: place.alt }}>
   <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
   <article>
     <header class="section-padding" style="background: var(--bg-tertiary);">
@@ -43,6 +43,7 @@ const schema = {
           <img class="rounded-2xl w-full aspect-[4/3] object-contain" src={place.image} alt={place.alt} fetchpriority="high" referrerpolicy="no-referrer" />
           <figcaption class="mt-2 text-sm">
             {place.alt} · <a class="underline" href={photoSource}>{place.credit}</a>
+            {place.image.startsWith('/nearby/') && <span> · Imagen redimensionada para la web</span>}
             {'license' in place && <span> · <a class="underline" href={`https://creativecommons.org/licenses/${licenseType}/${place.license}/`}>{licenseName} {place.license}</a></span>}
           </figcaption>
         </figure>

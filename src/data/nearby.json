@@ -643,7 +643,7 @@
       ]
     ],
     "query": "Catedral Inmaculada Concepción de Iquique, Obispo Labbé 170, Chile",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Catedral_de_Iquique.jpg/960px-Catedral_de_Iquique.jpg",
+    "image": "/nearby/catedral-de-iquique.webp",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Catedral_de_Iquique.jpg",
     "credit": "Paodurang",
     "license": "3.0",
@@ -693,12 +693,12 @@
       ]
     ],
     "query": "Casino Español de Iquique, Plaza Arturo Prat, sector Baquedano, Iquique, Chile",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Casino_Espa%C3%B1ol%2C_Iquique.JPG/960px-Casino_Espa%C3%B1ol%2C_Iquique.JPG",
+    "image": "/nearby/casino-espanol-iquique.webp",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Casino_Espa%C3%B1ol%2C_Iquique.JPG",
     "credit": "Roberto Araya Barckhahn",
     "license": "3.0",
     "licenseType": "by-sa",
-    "alt": "Fachada del Casino Español frente a Plaza Prat"
+    "alt": "Escalera y galería decorada en el interior del Casino Español de Iquique"
   },
   {
     "slug": "iglesia-san-lorenzo-tarapaca",
@@ -743,11 +743,9 @@
       ]
     ],
     "query": "Iglesia de San Lorenzo de Tarapacá, Plaza del pueblo de Tarapacá, comuna de Huara, Chile",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/San_Lorenzo_de_Tarapac%C3%A1.jpg/960px-San_Lorenzo_de_Tarapac%C3%A1.jpg",
-    "photoSource": "https://commons.wikimedia.org/wiki/File:San_Lorenzo_de_Tarapac%C3%A1.jpg",
-    "credit": "Estebantebiii",
-    "license": "4.0",
-    "licenseType": "by-sa",
+    "image": "/nearby/iglesia-san-lorenzo-tarapaca.webp",
+    "photoSource": "https://www.chilepatrimonios.gob.cl/ficha?doi=01PMN-1843",
+    "credit": "Consejo de Monumentos Nacionales",
     "alt": "Iglesia de San Lorenzo en el pueblo de Tarapacá"
   },
   {
@@ -793,7 +791,7 @@
       ]
     ],
     "query": "Museo Militar Tarapacá, Baquedano 1396, Iquique, Chile",
-    "image": "https://www.registromuseoschile.cl/663/articles-126779_imagen_portada.thumb_i_galeria.jpg",
+    "image": "/nearby/museo-militar-tarapaca.webp",
     "photoSource": "https://www.registromuseoschile.cl/663/w3-article-126779.html",
     "credit": "Registro de Museos de Chile",
     "alt": "Edificio del Museo Militar Tarapacá"
@@ -841,10 +839,10 @@
       ]
     ],
     "query": "Faro Serrano de Iquique, Península Serrano, puerto de Iquique, Chile",
-    "image": "https://www.rutaschile.com/configurador/Parques/Atractivo_2752020201936.jpg",
-    "photoSource": "https://www.rutaschile.com/",
-    "credit": "Rutas Chile",
-    "alt": "Torre del Faro Serrano en el litoral de Iquique"
+    "image": "/nearby/faro-serrano.webp",
+    "photoSource": "https://www.monumentos.gob.cl/monumentos/monumentos-historicos/antiguo-faro-de-iquique",
+    "credit": "Consejo de Monumentos Nacionales de Chile",
+    "alt": "Fotografía de archivo del antiguo Faro Serrano de Iquique"
   },
   {
     "slug": "mall-zofri-iquique",
@@ -889,7 +887,7 @@
       ]
     ],
     "query": "Mall ZOFRI de Iquique, Avenida Circunvalación, sector ZOFRI, Iquique, Chile",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Mall_Zofri_-_Iquique.jpg/960px-Mall_Zofri_-_Iquique.jpg",
+    "image": "/nearby/mall-zofri-iquique.webp",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Mall_Zofri_-_Iquique.jpg",
     "credit": "Christian Córdova",
     "license": "2.0",
@@ -939,7 +937,7 @@
       ]
     ],
     "query": "Plaza 21 de Mayo de Iquique, Extremo sur del Paseo Baquedano, Iquique, Chile",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/21_may_Square.jpg/960px-21_may_Square.jpg",
+    "image": "/nearby/plaza-21-de-mayo-iquique.webp",
     "photoSource": "https://commons.wikimedia.org/wiki/File:21_may_Square.jpg",
     "credit": "Evansbadboy",
     "license": "3.0",
@@ -989,7 +987,7 @@
       ]
     ],
     "query": "Playa Huayquique, Sector Huayquique, sur de Iquique, Chile",
-    "image": "https://apt-playa-huayquique.hotelsiquique.com/data/Images/OriginalPhoto/14884/1488497/1488497473/image-iquique-playa-huayquique-primera-linea-26.JPEG",
+    "image": "/nearby/playa-huayquique.webp",
     "photoSource": "https://apt-playa-huayquique.hotelsiquique.com/es/",
     "credit": "Playa Huayquique Primera Línea",
     "alt": "Borde costero frente a Playa Huayquique"
@@ -1037,7 +1035,7 @@
       ]
     ],
     "query": "Caleta Los Verdes, Ruta 1, sector Los Verdes, comuna de Iquique, Chile",
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20201106/imag/foto_0000001120201106113130.jpg",
+    "image": "/nearby/caleta-los-verdes.webp",
     "photoSource": "https://www.cooperativa.cl/noticias/pais/region-de-tarapaca/asi-luce-la-nueva-cara-de-caleta-los-verdes-en-iquique/2020-11-06/113130.html",
     "credit": "Cooperativa",
     "alt": "Paseo costero de Caleta Los Verdes"
@@ -1085,7 +1083,7 @@
       ]
     ],
     "query": "Playa Chanavayita, Caleta Chanavayita, Ruta 1 al sur de Iquique, Chile",
-    "image": "https://services.meteored.com/img/article/la-joya-escondida-del-norte-de-chile-con-playas-tranquilas-y-sabor-costero-a-solo-minutos-de-iquique-1748916620009_1280.png",
+    "image": "/nearby/playa-chanavayita.webp",
     "photoSource": "https://www.meteored.cl/noticias/actualidad/la-joya-escondida-del-norte-de-chile-con-playas-tranquilas-y-sabor-costero-a-solo-minutos-de-iquique.html",
     "credit": "Meteored",
     "alt": "Letrero y paseo de la playa de Chanavayita"
@@ -1133,7 +1131,7 @@
       ]
     ],
     "query": "Santuario de Nuestra Señora del Carmen de La Tirana, Plaza de La Tirana, comuna de Pozo Almonte, Chile",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Iglesia_de_La_Tirana.jpg/960px-Iglesia_de_La_Tirana.jpg",
+    "image": "/nearby/santuario-de-la-tirana.webp",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Iglesia_de_La_Tirana.jpg",
     "credit": "Cuidro",
     "license": "4.0",
@@ -1183,7 +1181,7 @@
       ]
     ],
     "query": "Geoglifos de Pintados, Sector Geoglifos de Pintados, Reserva Nacional Pampa del Tamarugal, Pozo Almonte, Chile",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Geoglifos_de_Pintados.jpg/960px-Geoglifos_de_Pintados.jpg",
+    "image": "/nearby/geoglifos-de-pintados.webp",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Geoglifos_de_Pintados.jpg",
     "credit": "Christian Córdova",
     "license": "2.0",
@@ -1234,7 +1232,7 @@
       ]
     ],
     "query": "Gigante de Tarapacá, Cerro Unita, sector de Ruta 15-CH, comuna de Huara, Chile",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/The_Giant_of_Atacama.jpg/960px-The_Giant_of_Atacama.jpg",
+    "image": "/nearby/gigante-de-tarapaca.webp",
     "photoSource": "https://commons.wikimedia.org/wiki/File:The_Giant_of_Atacama.jpg",
     "credit": "Emilio Erazo-Fischer",
     "license": "2.0",
@@ -1284,7 +1282,7 @@
       ]
     ],
     "query": "Iglesia de San Andrés de Pica, Plaza de Pica, comuna de Pica, Tarapacá, Chile",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Iglesia_San_Andres_Pica.jpg/960px-Iglesia_San_Andres_Pica.jpg",
+    "image": "/nearby/iglesia-san-andres-de-pica.webp",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Iglesia_San_Andres_Pica.jpg",
     "credit": "The Guru",
     "license": "4.0",
@@ -1334,7 +1332,7 @@
       ]
     ],
     "query": "Cocha Resbaladero de Pica, Sector Resbaladero, Pica, Tarapacá, Chile",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Cocha_Resbaladero_en_Pica%2C_Pampa_del_Tamarugal%2C_Chile_06.jpg/960px-Cocha_Resbaladero_en_Pica%2C_Pampa_del_Tamarugal%2C_Chile_06.jpg",
+    "image": "/nearby/cocha-resbaladero.webp",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Cocha_Resbaladero_en_Pica%2C_Pampa_del_Tamarugal%2C_Chile_06.jpg",
     "credit": "Juan Villalobos",
     "license": "4.0",
@@ -1384,11 +1382,9 @@
       ]
     ],
     "query": "Iglesia y Campanario de Matilla, Plaza del pueblo de Matilla, comuna de Pica, Chile",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Iglesia_de_matilla.jpg/500px-Iglesia_de_matilla.jpg",
-    "photoSource": "https://commons.wikimedia.org/wiki/File:Iglesia_de_matilla.jpg",
-    "credit": "Estefani. 1678UwU",
-    "license": "4.0",
-    "licenseType": "by-sa",
+    "image": "/nearby/iglesia-y-campanario-de-matilla.webp",
+    "photoSource": "https://www.chilepatrimonios.gob.cl/ficha?doi=03FTP-27027",
+    "credit": "Consejo de Monumentos Nacionales",
     "alt": "Iglesia y campanario de Matilla"
   },
   {
@@ -1434,7 +1430,7 @@
       ]
     ],
     "query": "Lagar de Matilla, Casco histórico de Matilla, comuna de Pica, Chile",
-    "image": "https://www.monumentos.gob.cl/sites/default/files/styles/auto_x_alto/public/image-monumentos/MH_00196_2005_ACM%20%283%29.JPG?itok=Hp9yxO1_",
+    "image": "/nearby/lagar-de-matilla.webp",
     "photoSource": "https://www.monumentos.gob.cl/monumentos/monumentos-historicos/lagar-de-matilla",
     "credit": "Consejo de Monumentos Nacionales",
     "alt": "Recinto del Lagar de Matilla"
@@ -1482,7 +1478,7 @@
       ]
     ],
     "query": "Teatro Municipal de Pisagua, Casco histórico de Pisagua, comuna de Huara, Chile",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Teatro_Municipal_de_Pisagua_05.jpg",
+    "image": "/nearby/teatro-municipal-de-pisagua.webp",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Teatro_Municipal_de_Pisagua_05.jpg",
     "credit": "Stgozuniga",
     "alt": "Teatro Municipal de Pisagua",
