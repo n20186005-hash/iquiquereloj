@@ -355,12 +355,132 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/iglesia-san-lorenzo-tarapaca/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/iglesia-san-lorenzo-tarapaca/" />
   </url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/museo-militar-tarapaca/</loc></url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/faro-serrano/</loc></url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/mall-zofri-iquique/</loc></url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/plaza-21-de-mayo-iquique/</loc></url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/playa-huayquique/</loc></url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/caleta-los-verdes/</loc></url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/museo-militar-tarapaca/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/museo-militar-tarapaca/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/museo-militar-tarapaca/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/museo-militar-tarapaca/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/museo-militar-tarapaca/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/museo-militar-tarapaca/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/museo-militar-tarapaca/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/museo-militar-tarapaca/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/museo-militar-tarapaca/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/museo-militar-tarapaca/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/museo-militar-tarapaca/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/museo-militar-tarapaca/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/museo-militar-tarapaca/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/museo-militar-tarapaca/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/museo-militar-tarapaca/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/faro-serrano/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/faro-serrano/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/faro-serrano/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/faro-serrano/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/faro-serrano/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/faro-serrano/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/faro-serrano/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/faro-serrano/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/faro-serrano/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/faro-serrano/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/faro-serrano/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/faro-serrano/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/faro-serrano/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/faro-serrano/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/faro-serrano/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/mall-zofri-iquique/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/mall-zofri-iquique/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/mall-zofri-iquique/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/mall-zofri-iquique/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/mall-zofri-iquique/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/mall-zofri-iquique/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/mall-zofri-iquique/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/mall-zofri-iquique/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/mall-zofri-iquique/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/mall-zofri-iquique/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/mall-zofri-iquique/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/mall-zofri-iquique/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/mall-zofri-iquique/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/mall-zofri-iquique/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/mall-zofri-iquique/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/plaza-21-de-mayo-iquique/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/plaza-21-de-mayo-iquique/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/plaza-21-de-mayo-iquique/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/plaza-21-de-mayo-iquique/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/plaza-21-de-mayo-iquique/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/plaza-21-de-mayo-iquique/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/plaza-21-de-mayo-iquique/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/plaza-21-de-mayo-iquique/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/plaza-21-de-mayo-iquique/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/plaza-21-de-mayo-iquique/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/plaza-21-de-mayo-iquique/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/plaza-21-de-mayo-iquique/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/plaza-21-de-mayo-iquique/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/plaza-21-de-mayo-iquique/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/plaza-21-de-mayo-iquique/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/playa-huayquique/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/playa-huayquique/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/playa-huayquique/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/playa-huayquique/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/playa-huayquique/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/playa-huayquique/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/playa-huayquique/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/playa-huayquique/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/playa-huayquique/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/playa-huayquique/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/playa-huayquique/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/playa-huayquique/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/playa-huayquique/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/playa-huayquique/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/playa-huayquique/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/caleta-los-verdes/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/caleta-los-verdes/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/caleta-los-verdes/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/caleta-los-verdes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/caleta-los-verdes/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/caleta-los-verdes/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/caleta-los-verdes/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/caleta-los-verdes/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/caleta-los-verdes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/caleta-los-verdes/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/caleta-los-verdes/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/caleta-los-verdes/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/caleta-los-verdes/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/caleta-los-verdes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/caleta-los-verdes/" />
+  </url>
   <url><loc>https://iquiquereloj.com/es/alrededores/playa-chanavayita/</loc></url>
   <url><loc>https://iquiquereloj.com/es/alrededores/santuario-de-la-tirana/</loc></url>
   <url><loc>https://iquiquereloj.com/es/alrededores/geoglifos-de-pintados/</loc></url>
