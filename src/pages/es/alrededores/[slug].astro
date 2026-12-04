@@ -45,6 +45,7 @@ const schema = {
           <a class="underline" href="/es/#nearby">Alrededores de la Torre del Reloj</a>
           <h1 class="text-4xl sm:text-5xl font-semibold mt-3">{place.name}</h1>
           <p class="mt-4 text-lg">{place.intro}</p>
+          <a class="mt-3 inline-block underline" href="#visitor-reviews">Valoración y opiniones de visitantes</a>
           <p class="mt-4">{place.hours}</p>
           <a class="inline-block mt-5 rounded-full px-5 py-3 text-white font-semibold" style="background: var(--accent);" href={map}>Abrir en Google Maps</a>
         </div>
@@ -58,8 +59,22 @@ const schema = {
         </figure>
       </div>
     </header>
-    <section aria-labelledby="about-title" class="section-padding" style="background: var(--bg-tertiary);">
-      <div class="max-w-3xl mx-auto px-4">
+    <div class="section-padding max-w-3xl mx-auto px-4 space-y-8">
+      <section aria-labelledby="explore-title">
+        <h2 id="explore-title" class="text-2xl font-semibold mb-2">Explora el lugar</h2>
+        <p>{place.intro}</p>
+        <p class="mt-2 font-medium">{place.duration}.</p>
+      </section>
+      <section>
+        <h2 class="text-2xl font-semibold mb-2">Consejos para la visita</h2>
+        <p>{place.tips}</p>
+      </section>
+      <section>
+        <h2 class="text-2xl font-semibold mb-2">Puntos destacados</h2>
+        <p>{place.observe}</p>
+      </section>
+    <section aria-labelledby="about-title" class="my-6">
+      <div class="w-full">
         <div class="rounded-2xl border p-5 sm:p-8" style="background: var(--card-bg); border-color: var(--border-color);">
           <h2 id="about-title" class="text-2xl font-semibold mb-3">Acerca de {place.name}</h2>
           <p class="font-semibold">{place.manager}</p>
@@ -68,20 +83,16 @@ const schema = {
         </div>
       </div>
     </section>
-    <div class="section-padding max-w-3xl mx-auto px-4 space-y-8">
-      <section>
-        <h2 class="text-2xl font-semibold mb-2">Consejos para la visita</h2>
-        <p>{place.tips}</p>
-      </section>
-      <section>
-        <h2 class="text-2xl font-semibold mb-2">Qué observar</h2>
-        <p>{place.observe}</p>
-      </section>
       <section>
         <h2 class="text-2xl font-semibold mb-2">Información para la visita</h2>
         <dl class="divide-y divide-[var(--border-color)]">
           <div class="py-2"><dt class="font-semibold">Dirección</dt><dd>{place.address}</dd></div>
           <div class="py-2"><dt class="font-semibold">Zona</dt><dd>{areaLabel}</dd></div>
+          <div class="py-2"><dt class="font-semibold">Duración orientativa</dt><dd>{place.duration}</dd></div>
+          <div class="py-2"><dt class="font-semibold">Entorno y superficie</dt><dd>{place.surface}</dd></div>
+          <div class="py-2"><dt class="font-semibold">Gestión o información de acceso</dt><dd>{place.manager}</dd></div>
+          <div class="py-2"><dt class="font-semibold">Horario o acceso</dt><dd>{place.hours}</dd></div>
+          <div class="py-2"><dt class="font-semibold">Entrada</dt><dd>{place.price}</dd></div>
         </dl>
       </section>
       <section><h2 class="text-2xl font-semibold mb-2">Horario de visita</h2><p>{place.hours} {'visitSource' in place && <a class="underline" href={place.visitSource}>Horarios y condiciones de visita</a>}</p></section>
@@ -89,9 +100,10 @@ const schema = {
       <section><h2 class="text-2xl font-semibold mb-2">Cómo llegar</h2><p>{place.transport}</p></section>
       <section><h2 class="text-2xl font-semibold mb-2">{place.area === 'costa' || place.slug === 'cocha-resbaladero' ? 'Paisaje y entorno' : 'Historia y patrimonio'}</h2><p>{place.history}</p></section>
       <section><h2 class="text-2xl font-semibold mb-2">Recorrido a pie</h2><ol class="list-decimal pl-6 space-y-2">{place.route.map((step) => <li>{step}</li>)}</ol></section>
+      <section><h2 class="text-2xl font-semibold mb-2">Antes de la visita</h2><p>{place.advisory}</p></section>
       <section><h2 class="text-2xl font-semibold mb-2">Dónde tomar fotos</h2><p>{place.photoTip}</p></section>
       <section><h2 class="text-2xl font-semibold mb-2">Dónde alojarse</h2><p>{place.stay}</p></section>
-      <section><h2 class="text-2xl font-semibold mb-2">Opiniones de visitantes</h2><a class="underline" href={map}>Ver opiniones sobre {place.name} en Google Maps</a></section>
+      <section id="visitor-reviews"><h2 class="text-2xl font-semibold mb-2">Opiniones de visitantes</h2><p>En la ficha del lugar puedes consultar la valoración, las reseñas recientes y las fotos de otros visitantes.</p><a class="underline" href={map}>Ver opiniones sobre {place.name} en Google Maps</a></section>
       <section>
         <h2 class="text-2xl font-semibold mb-2">Preguntas frecuentes</h2>
         {place.faq.map(([question, answer]) => <details class="border-b border-[var(--border-color)] py-3"><summary class="cursor-pointer font-semibold">{question}</summary><p class="mt-2">{answer}</p></details>)}

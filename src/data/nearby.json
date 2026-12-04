@@ -44,6 +44,14 @@
       [
         "¿Conviene visitar el teatro antes o después del reloj?",
         "Puedes ver ambos en la misma vuelta por Plaza Prat. Si tienes entrada para una función, ordena el paseo según la hora indicada."
+      ],
+      [
+        "¿Por qué lado busco el acceso a la función?",
+        "Empieza por la fachada de calle Thompson y comprueba en la entrada del evento si indica otra puerta."
+      ],
+      [
+        "¿Qué puedo hacer si llego temprano?",
+        "Da una vuelta a Plaza Prat para ver la fachada completa y vuelve antes de la apertura de puertas."
       ]
     ],
     "image": "/nearby/teatro-municipal-de-iquique.webp",
@@ -53,7 +61,10 @@
     "photoPage": "Iquique_theater.jpg",
     "area": "puerto",
     "about": "En la época del salitre, el teatro llevó las funciones públicas al mismo borde de la plaza donde se concentraba la vida comercial. La reapertura de 2025 recuperó ese uso cultural en el casco histórico.",
-    "observe": "Desde el frente de la plaza, sigue con la vista las columnas hasta el frontón. Luego cambia de ángulo para distinguir la profundidad del pórtico."
+    "observe": "Desde el frente de la plaza, sigue con la vista las columnas hasta el frontón. Luego cambia de ángulo para distinguir la profundidad del pórtico.",
+    "duration": "15–25 min para el exterior; añade la duración de la función si tienes entrada",
+    "surface": "Cruces urbanos y plaza pavimentada",
+    "advisory": "Una función requiere el acceso indicado por el organizador; conserva el horario de apertura de puertas."
   },
   {
     "slug": "palacio-astoreca",
@@ -100,6 +111,14 @@
       [
         "¿Cuánto tiempo conviene reservar si solo veo el exterior?",
         "Basta una parada corta en la esquina dentro del paseo por Baquedano. Para ver una exposición, reserva un tramo aparte."
+      ],
+      [
+        "¿Qué esquina conviene guardar en el mapa?",
+        "Baquedano con Bernardo O’Higgins. Usa esa intersección para ver los dos frentes."
+      ],
+      [
+        "¿Vale la pena si la sala está cerrada?",
+        "Sí. La esquina permite comparar ambas fachadas y seguir por el paseo hacia el Museo Regional."
       ]
     ],
     "image": "/nearby/palacio-astoreca.webp",
@@ -109,7 +128,10 @@
     "photoPage": "PALACIO_ASTORECA_de_IQUIQUE.JPG",
     "area": "puerto",
     "about": "La antigua residencia permite ver cómo la prosperidad salitrera se reflejó también en espacios domésticos. Su uso actual como centro cultural permite acercarse al edificio a través de exposiciones.",
-    "observe": "En la esquina, fíjate en cómo se unen las dos fachadas. En las salas abiertas al público, compara el trabajo de la escalera con el ritmo de la balaustrada."
+    "observe": "En la esquina, fíjate en cómo se unen las dos fachadas. En las salas abiertas al público, compara el trabajo de la escalera con el ritmo de la balaustrada.",
+    "duration": "15–25 min para las fachadas; reserva más tiempo para una exposición",
+    "surface": "Veredas del centro; el interior incluye distintos niveles",
+    "advisory": "Consulta con el centro qué salas están abiertas y dónde se permiten fotos."
   },
   {
     "slug": "museo-regional-de-iquique",
@@ -156,6 +178,14 @@
       [
         "¿Qué conviene ver si tengo poco tiempo?",
         "Empieza por la arqueología regional y lee las cartelas de las piezas que más te interesen."
+      ],
+      [
+        "¿Dónde comienzo si viajo con niños?",
+        "Elige una sala y sus objetos más fácilmente reconocibles, como textiles o cerámica, y sigue las cartelas."
+      ],
+      [
+        "¿Puedo dejar la visita para después de caminar por el paseo?",
+        "Sí. Comprueba el cierre del museo y reserva un tramo propio para las salas, sin contar el paseo exterior."
       ]
     ],
     "image": "/nearby/museo-regional-de-iquique.webp",
@@ -165,7 +195,10 @@
     "license": "3.0",
     "area": "puerto",
     "about": "El museo reúne materiales que permiten leer Tarapacá a escala regional, desde su arqueología hasta la vida de sus poblaciones. Su ubicación en una casona del paseo enlaza esas colecciones con el centro histórico.",
-    "observe": "Compara las fechas de dos piezas antes de pasar a la vitrina siguiente. Al volver a la calle, observa cómo las ventanas altas y la fachada se alinean con las casas vecinas."
+    "observe": "Compara las fechas de dos piezas antes de pasar a la vitrina siguiente. Al volver a la calle, observa cómo las ventanas altas y la fachada se alinean con las casas vecinas.",
+    "duration": "45–75 min para las salas",
+    "surface": "Recorrido de museo en un edificio del centro",
+    "advisory": "Si necesitas un acceso adaptado específico, pregunta al museo antes de iniciar el circuito."
   },
   {
     "slug": "museo-corbeta-esmeralda",
@@ -212,6 +245,14 @@
       [
         "¿Qué hago si llego antes de mi turno?",
         "Ubica la boletería primero y mira la réplica desde el paseo público mientras esperas, sin bloquear el acceso."
+      ],
+      [
+        "¿Dónde espero al resto de mi grupo?",
+        "Acuerden encontrarse en la boletería del museo antes de entrar al recorrido."
+      ],
+      [
+        "¿Se puede combinar con el Muelle Prat?",
+        "Sí. Puedes caminar por el Paseo Almirante Lynch entre los dos puntos, dejando margen para el turno de visita."
       ]
     ],
     "image": "/nearby/museo-corbeta-esmeralda.webp",
@@ -222,7 +263,10 @@
     "visitSource": "https://www.museoesmeralda.cl/",
     "area": "puerto",
     "about": "El museo explica el combate de 1879 dentro de una reconstrucción a tamaño real. El recorrido guiado permite entender la organización de la embarcación a partir de sus espacios de trabajo y circulación.",
-    "observe": "Desde el paseo, distingue proa, cubierta y arboladura. A bordo, compara la altura de los mástiles con el espacio disponible para moverse bajo cubierta."
+    "observe": "Desde el paseo, distingue proa, cubierta y arboladura. A bordo, compara la altura de los mástiles con el espacio disponible para moverse bajo cubierta.",
+    "duration": "Unos 50 min de visita guiada, más el tiempo en boletería",
+    "surface": "Borde portuario y recorrido por una réplica naval",
+    "advisory": "Respeta las indicaciones del guía a bordo. Consulta al museo la modalidad de entrada si necesitas evitar tramos estrechos."
   },
   {
     "slug": "playa-cavancha",
@@ -269,6 +313,14 @@
       [
         "¿Puedo recorrer Cavancha sin bajar a la arena?",
         "Sí. Sigue la costanera pavimentada y usa los puntos abiertos del paseo para observar la bahía."
+      ],
+      [
+        "¿Qué hago si no quiero caminar sobre arena?",
+        "Recorre la costanera y observa la curva de la bahía desde el paseo."
+      ],
+      [
+        "¿En qué punto conviene dar la vuelta?",
+        "Usa el extremo que conecta con la península como referencia o regresa por el mismo acceso si quieres acortar el paseo."
       ]
     ],
     "image": "/nearby/playa-cavancha.webp",
@@ -278,7 +330,10 @@
     "license": "3.0",
     "area": "costa",
     "about": "Cavancha muestra el lado residencial y recreativo de la ciudad frente al Pacífico. La bahía curva reúne la arena y el paseo en un continuo que se recorre con el centro urbano siempre a la vista.",
-    "observe": "Desde la costanera, identifica cómo cambia la línea de arena al acercarte a la península. Distingue el paseo pavimentado de los accesos que bajan a la playa."
+    "observe": "Desde la costanera, identifica cómo cambia la línea de arena al acercarte a la península. Distingue el paseo pavimentado de los accesos que bajan a la playa.",
+    "duration": "30–60 min para costanera y playa",
+    "surface": "Paseo pavimentado con accesos a la arena",
+    "advisory": "Para actividades en el mar, consulta las banderas y las instrucciones de los salvavidas."
   },
   {
     "slug": "ex-aduana-de-iquique",
@@ -326,6 +381,14 @@
       [
         "¿Puedo visitar el Museo Naval en la Ex Aduana?",
         "Planifica la parada en la Ex Aduana como observación exterior. Consulta por separado la sede y las condiciones del Museo Naval antes de salir."
+      ],
+      [
+        "¿Se pueden apreciar los detalles durante la restauración?",
+        "Compara la vista desde la calle con la foto de archivo, sin acercarte a los cierres."
+      ],
+      [
+        "¿Qué punto enlazo después?",
+        "El antiguo Muelle de Pasajeros está en el mismo sector del frente portuario."
       ]
     ],
     "photoPage": "Edificio_de_la_Aduana._Iquique..jpg",
@@ -336,7 +399,10 @@
     "licenseType": "by-sa",
     "area": "puerto",
     "about": "La aduana se construyó en 1871 y enlaza dos historias del puerto: el control de mercancías y la memoria naval. El incendio de 2015 dañó el inmueble, que forma parte del programa de restauración patrimonial.",
-    "observe": "Reconoce el eje del torreón y la galería de la imagen histórica. Compáralos desde la vía pública con lo que permite ver el perímetro de obra."
+    "observe": "Reconoce el eje del torreón y la galería de la imagen histórica. Compáralos desde la vía pública con lo que permite ver el perímetro de obra.",
+    "duration": "15–25 min desde el perímetro público",
+    "surface": "Acera urbana junto a zona de obra",
+    "advisory": "Respeta los cierres de restauración y mantén libre la acera al tomar fotos."
   },
   {
     "slug": "muelle-prat-iquique",
@@ -384,6 +450,14 @@
       [
         "¿Cómo lo distingo de otros muelles de Iquique?",
         "Busca el antiguo embarcadero techado de pasajeros junto al extremo sur del Paseo Almirante Lynch."
+      ],
+      [
+        "¿El mapa apunta al muelle de Valparaíso?",
+        "El enlace usa Paseo Lynch e Iquique para localizar el antiguo muelle de pasajeros de esta ciudad."
+      ],
+      [
+        "¿Dónde continúo si el acceso al muelle está cerrado?",
+        "Sigue el tramo público del Paseo Almirante Lynch y observa el muelle desde allí."
       ]
     ],
     "photoSource": "https://www.bibliotecanacionaldigital.gob.cl/bnd/635/w3-article-611534.html",
@@ -392,7 +466,10 @@
     "image": "/nearby/muelle-prat-iquique.webp",
     "area": "puerto",
     "about": "El muelle de 1901 documenta la llegada de pasajeros al antiguo puerto. La cubierta protegía el embarque y la cercanía de la Gobernación Marítima situaba ese movimiento dentro del frente institucional.",
-    "observe": "Mira la línea de la cubierta y los pilotes que separan el tablero del agua. En la postal, ubica la Gobernación para entender cómo se llegaba a pie al embarcadero."
+    "observe": "Mira la línea de la cubierta y los pilotes que separan el tablero del agua. En la postal, ubica la Gobernación para entender cómo se llegaba a pie al embarcadero.",
+    "duration": "15–25 min de observación desde el paseo",
+    "surface": "Paseo peatonal junto al recinto portuario",
+    "advisory": "El recorrido exterior sigue el espacio público, por fuera de los sectores operativos."
   },
   {
     "slug": "estacion-ferrocarriles-salitreros",
@@ -440,6 +517,14 @@
       [
         "¿Por qué este conjunto se relaciona con Humberstone y Santa Laura?",
         "Explica el papel del ferrocarril en el traslado de personas y productos entre las salitreras de la pampa y el puerto."
+      ],
+      [
+        "¿Qué busco desde la esquina?",
+        "El pórtico bajo, sobre el que destaca la torre del reloj de la estación."
+      ],
+      [
+        "¿Cómo identifico la entrada histórica en el mapa?",
+        "Usa Sotomayor con Pasaje Estación como referencia para la observación exterior."
       ]
     ],
     "photoSource": "https://commons.wikimedia.org/wiki/File:Administracion_y_Estacion_del_Ferrocarril_de_Iquique.png",
@@ -448,7 +533,10 @@
     "alt": "Administración y estación del ferrocarril de Iquique hacia 1900",
     "area": "puerto",
     "about": "La salida del primer tren en 1871 conectó el puerto con la pampa. La estación, la administración y los talleres ocupaban un mismo recinto porque el viaje dependía también de la operación y el mantenimiento del ferrocarril.",
-    "observe": "Desde la calle, contrasta la línea horizontal del pórtico con la torre del reloj. En la foto histórica, busca dónde terminaba el edificio y comenzaba el espacio ferroviario."
+    "observe": "Desde la calle, contrasta la línea horizontal del pórtico con la torre del reloj. En la foto histórica, busca dónde terminaba el edificio y comenzaba el espacio ferroviario.",
+    "duration": "15–25 min para recorrer el exterior",
+    "surface": "Veredas urbanas frente al conjunto histórico",
+    "advisory": "Permanece en la vía pública y deja libres las entradas del recinto."
   },
   {
     "slug": "playa-brava-iquique",
@@ -496,6 +584,14 @@
       [
         "¿Qué plan conviene en Playa Brava si voy en familia?",
         "Haz el tramo por el paseo pavimentado y mantén a los niños fuera del agua. La clasificación de la playa es no apta para el baño."
+      ],
+      [
+        "¿Dónde hago el paseo con coche de bebé?",
+        "Usa el tramo pavimentado de la costanera y evita bajar a la arena si quieres un trayecto continuo."
+      ],
+      [
+        "¿Tiene sentido visitarla si no voy a bañarme?",
+        "Sí. El paseo permite ver el oleaje y la extensión de la costa desde el borde urbano."
       ]
     ],
     "photoPage": "Playa_Brava_-_panoramio.jpg",
@@ -506,7 +602,10 @@
     "licenseType": "by",
     "area": "costa",
     "about": "Más al sur que Cavancha, Playa Brava da frente a un tramo de mar abierto. La costanera permite recorrer esa diferencia de paisaje sin bajar a la orilla durante marejadas.",
-    "observe": "Mira la línea de espuma desde el paseo. La repetición de las olas y la extensión de la playa abierta se leen mejor en un encuadre horizontal."
+    "observe": "Mira la línea de espuma desde el paseo. La repetición de las olas y la extensión de la playa abierta se leen mejor en un encuadre horizontal.",
+    "duration": "30–45 min por el borde costero",
+    "surface": "Paseo pavimentado junto a una playa de mar abierto",
+    "advisory": "Playa no apta para el baño. Evita piedras mojadas y sigue las indicaciones durante marejadas."
   },
   {
     "slug": "cerro-dragon",
@@ -554,6 +653,14 @@
       [
         "¿Necesito subir para distinguir la forma del dragón?",
         "Puedes leer el contorno desde el borde urbano. Busca un encuadre amplio y evita abrir nuevas huellas."
+      ],
+      [
+        "¿Dónde veo la duna sin hacer una subida?",
+        "Busca un punto público del sector sur con vista al perfil de arena."
+      ],
+      [
+        "¿Qué hago si no se distingue bien el perfil?",
+        "Prueba desde un punto público con mejor distancia y luz lateral en vez de acercarte a la arena."
       ]
     ],
     "photoPage": "Cerro_Dragón,_Iquique,_I_región..jpg",
@@ -564,7 +671,10 @@
     "licenseType": "by-sa",
     "area": "costa",
     "about": "Cerro Dragón conserva una gran formación de arena junto a una ciudad construida entre el océano y el desierto. La figura alargada ayuda a distinguir el santuario del relieve rocoso que enmarca Iquique.",
-    "observe": "Compara el perfil bajo de los barrios con la cresta de arena. La luz lateral ayuda a ver dónde cambia la pendiente sin necesidad de pisar la duna."
+    "observe": "Compara el perfil bajo de los barrios con la cresta de arena. La luz lateral ayuda a ver dónde cambia la pendiente sin necesidad de pisar la duna.",
+    "duration": "20–40 min de observación desde el borde urbano",
+    "surface": "Calles del sector sur con perspectiva hacia el santuario",
+    "advisory": "Usa puntos públicos y accesos señalizados; evita abrir huellas o entrar con vehículos en la duna."
   },
   {
     "slug": "humberstone",
@@ -612,6 +722,14 @@
       [
         "¿Cómo divido el tiempo si visito las dos oficinas?",
         "Empieza por los espacios cívicos de Humberstone y reserva un segundo tramo para la planta industrial de Santa Laura."
+      ],
+      [
+        "¿Dónde compro el ticket si quiero visitar también Santa Laura?",
+        "Cómpralo en Humberstone y guárdalo para mostrarlo en la entrada de Santa Laura."
+      ],
+      [
+        "¿Qué parte priorizo en una primera visita?",
+        "Usa la plaza y el teatro para entender el poblado; después elige un tramo complementario con el plano."
       ]
     ],
     "photoPage": "Chile_Teatro_Humberstone_1.jpg",
@@ -623,7 +741,10 @@
     "visitSource": "https://museodelsalitre.cl/tarifas/",
     "area": "salitre",
     "about": "La visita a la antigua oficina permite leer una comunidad industrial a partir de su espacio público. Plaza y teatro servían a un poblado organizado alrededor del trabajo salitrero; hoy permiten reconstruir esa relación a pie.",
-    "observe": "Desde la plaza, mira la posición del teatro y de los edificios de servicio. Los espacios entre ellos ayudan a imaginar el recorrido diario dentro del poblado."
+    "observe": "Desde la plaza, mira la posición del teatro y de los edificios de servicio. Los espacios entre ellos ayudan a imaginar el recorrido diario dentro del poblado.",
+    "duration": "90–120 min orientativos para plaza, teatro y calles del poblado",
+    "surface": "Senderos del recinto patrimonial en la pampa",
+    "advisory": "Lleva agua potable y calzado cerrado. Recorre solo los sectores habilitados."
   },
   {
     "slug": "santa-laura",
@@ -671,6 +792,14 @@
       [
         "¿Qué parte de Santa Laura puedo entender en una parada corta?",
         "Empieza por la vista de la planta desde el circuito habilitado y sigue la explicación de molienda y lixiviación en las señales del museo."
+      ],
+      [
+        "¿Llego directo a Santa Laura si todavía no tengo entrada?",
+        "Haz primero la parada en Humberstone para comprar el ticket conjunto."
+      ],
+      [
+        "¿Qué detalle distingue este circuito del de Humberstone?",
+        "Aquí la planta de lixiviación y la molienda permiten seguir el proceso industrial del caliche."
       ]
     ],
     "photoPage": "Santa_Laura.JPG",
@@ -682,7 +811,10 @@
     "visitSource": "https://museodelsalitre.cl/tarifas/",
     "area": "salitre",
     "about": "Santa Laura conserva piezas que ayudan a entender la transformación del caliche antes de su expedición. La escala de la planta muestra por qué este recinto resulta complementario a la visita de la plaza y el teatro de Humberstone.",
-    "observe": "Desde el circuito habilitado, sigue la secuencia entre molienda y lixiviación tal como la indica el museo. Retrocede para captar la altura de las estructuras respecto del terreno."
+    "observe": "Desde el circuito habilitado, sigue la secuencia entre molienda y lixiviación tal como la indica el museo. Retrocede para captar la altura de las estructuras respecto del terreno.",
+    "duration": "45–75 min orientativos para el circuito industrial",
+    "surface": "Circuito de visita en terreno desértico",
+    "advisory": "Lleva tu propia agua y observa las estructuras desde los espacios señalizados."
   },
   {
     "slug": "catedral-de-iquique",
@@ -729,6 +861,14 @@
       [
         "¿Qué puedo combinar con una visita exterior?",
         "Regresa a Plaza Prat por calles del centro y suma el teatro o el Casino Español, ambos visibles desde la plaza."
+      ],
+      [
+        "¿Qué esquina ubico primero?",
+        "Obispo Labbé con Esmeralda, junto al acceso de la catedral."
+      ],
+      [
+        "¿Puedo ver las partes de madera desde fuera?",
+        "Empieza por la torre y la silueta de la cubierta; el espacio interior se recorre según el horario parroquial."
       ]
     ],
     "query": "Catedral Inmaculada Concepción de Iquique, Obispo Labbé 170, Chile",
@@ -739,7 +879,10 @@
     "licenseType": "by-sa",
     "alt": "Fachada de la Catedral de Iquique",
     "about": "El templo de la Inmaculada Concepción forma parte del conjunto de monumentos del centro. Desde Esmeralda, el trabajo de madera y la torre permiten relacionar su silueta con otras construcciones patrimoniales de la ciudad.",
-    "observe": "Comienza en el eje de la portada y luego cambia de ángulo para distinguir el cuerpo principal y el remate de la torre."
+    "observe": "Comienza en el eje de la portada y luego cambia de ángulo para distinguir el cuerpo principal y el remate de la torre.",
+    "duration": "15–25 min para la fachada y el entorno",
+    "surface": "Veredas y cruces alrededor de Obispo Labbé",
+    "advisory": "Si se celebra misa, deja libre la entrada y pide permiso antes de fotografiar el interior."
   },
   {
     "slug": "casino-espanol-iquique",
@@ -786,6 +929,14 @@
       [
         "¿La fotografía muestra una zona de acceso libre?",
         "La imagen corresponde al interior. Consulta al establecimiento las condiciones de entrada y recorre la fachada desde la plaza."
+      ],
+      [
+        "¿Qué edificios comparo desde la plaza?",
+        "Mira los arcos del Casino Español y después el frente de columnas del Teatro Municipal."
+      ],
+      [
+        "¿La fotografía del interior sirve de referencia para la fachada?",
+        "Muestra la galería interior. Para reconocer el acceso desde fuera, usa la fachada que da a Plaza Prat."
       ]
     ],
     "query": "Casino Español de Iquique, Plaza Arturo Prat, sector Baquedano, Iquique, Chile",
@@ -796,7 +947,10 @@
     "licenseType": "by-sa",
     "alt": "Escalera y galería decorada en el interior del Casino Español de Iquique",
     "about": "La sede del Casino Español forma parte del entorno histórico de Plaza Prat. La diferencia entre su ornamentación y las fachadas vecinas cuenta otra parte de la historia de las asociaciones que ocuparon el centro.",
-    "observe": "Observa el ritmo de los arcos desde la plaza. La foto del interior permite ver cómo la decoración continúa en la galería y la escalera."
+    "observe": "Observa el ritmo de los arcos desde la plaza. La foto del interior permite ver cómo la decoración continúa en la galería y la escalera.",
+    "duration": "15–25 min desde la plaza",
+    "surface": "Plaza y veredas junto a la entrada del establecimiento",
+    "advisory": "Consulta al establecimiento antes de planificar una visita interior."
   },
   {
     "slug": "iglesia-san-lorenzo-tarapaca",
@@ -843,6 +997,14 @@
       [
         "¿Cuándo planifico una visita tranquila a la plaza?",
         "Elige un día fuera de la fiesta y consulta el calendario parroquial si quieres pasar al interior."
+      ],
+      [
+        "¿Cómo cambia la parada durante la fiesta patronal?",
+        "La plaza recibe peregrinos y bailes. Deja libre su recorrido y consulta el programa antes de acercarte."
+      ],
+      [
+        "¿Qué puedo observar con el templo cerrado?",
+        "Desde la plaza se ven la nave y el campanario como partes del mismo conjunto."
       ]
     ],
     "query": "Iglesia de San Lorenzo de Tarapacá, Plaza del pueblo de Tarapacá, comuna de Huara, Chile",
@@ -851,7 +1013,10 @@
     "credit": "Consejo de Monumentos Nacionales",
     "alt": "Iglesia de San Lorenzo en el pueblo de Tarapacá",
     "about": "En el pueblo de Tarapacá, la iglesia de San Lorenzo es una referencia religiosa y espacial. La fiesta y sus bailes ocupan temporalmente la plaza y cambian el recorrido habitual alrededor del templo.",
-    "observe": "Desde la plaza, observa por separado la nave, el campanario y el espacio que deja libre la circulación de los fieles."
+    "observe": "Desde la plaza, observa por separado la nave, el campanario y el espacio que deja libre la circulación de los fieles.",
+    "duration": "20–35 min para el entorno de la plaza",
+    "surface": "Calles y plaza del pueblo en la quebrada",
+    "advisory": "En días festivos sigue el recorrido peatonal que marque la organización."
   },
   {
     "slug": "museo-militar-tarapaca",
@@ -898,6 +1063,14 @@
       [
         "¿Es el mismo museo que el de la corbeta?",
         "Son dos visitas diferentes. El Museo Militar está en Baquedano 1396; la corbeta se visita en el Paseo Almirante Lynch."
+      ],
+      [
+        "¿Cuál es la diferencia con el museo de la corbeta?",
+        "Aquí se recorre una colección militar en vitrinas; la corbeta se visita a bordo de una réplica naval."
+      ],
+      [
+        "¿Se puede unir al Museo Regional a pie?",
+        "Sí. Ambos quedan sobre Baquedano, en los números 1396 y 951 respectivamente."
       ]
     ],
     "query": "Museo Militar Tarapacá, Baquedano 1396, Iquique, Chile",
@@ -906,7 +1079,10 @@
     "credit": "Registro de Museos de Chile",
     "alt": "Edificio del Museo Militar Tarapacá",
     "about": "El museo ordena objetos militares de Tarapacá para seguir episodios de la historia regional. Los documentos ayudan a situar las piezas dentro del relato de la campaña.",
-    "observe": "Agrupa la visita por tipos de piezas: primero cartelas y documentos, luego uniformes y objetos. Así se entiende mejor qué aporta cada vitrina."
+    "observe": "Agrupa la visita por tipos de piezas: primero cartelas y documentos, luego uniformes y objetos. Así se entiende mejor qué aporta cada vitrina.",
+    "duration": "45–60 min orientativos para las vitrinas",
+    "surface": "Salas de museo en Baquedano",
+    "advisory": "Revisa el horario de días hábiles y consulta las condiciones de fotografía al ingresar."
   },
   {
     "slug": "faro-serrano",
@@ -953,6 +1129,14 @@
       [
         "¿El enlace de mapas marca un acceso al faro?",
         "Marca el faro como referencia geográfica. El recorrido propuesto utiliza el borde público de la bahía."
+      ],
+      [
+        "¿Me acerco por el pin del faro?",
+        "Úsalo para ubicar la torre en la península. Camina por el borde público y respeta los accesos controlados."
+      ],
+      [
+        "¿Cómo distingo la torre de otras estructuras del puerto?",
+        "Busca la silueta sobre la península Serrano, lejos del conjunto de grúas y edificios del muelle."
       ]
     ],
     "query": "Faro Serrano de Iquique, Península Serrano, puerto de Iquique, Chile",
@@ -961,7 +1145,10 @@
     "credit": "Consejo de Monumentos Nacionales de Chile",
     "alt": "Fotografía de archivo del antiguo Faro Serrano de Iquique",
     "about": "El antiguo faro fue una referencia de la navegación hacia el puerto. Observarlo desde la bahía muestra para qué servía su posición en la península, separado de los edificios del centro.",
-    "observe": "Usa como referencias la bocana y el perfil rocoso de Serrano. Con zoom, identifica la torre sin confundirla con las grúas portuarias."
+    "observe": "Usa como referencias la bocana y el perfil rocoso de Serrano. Con zoom, identifica la torre sin confundirla con las grúas portuarias.",
+    "duration": "15–25 min en el borde público de la bahía",
+    "surface": "Mirada a distancia desde el paseo urbano",
+    "advisory": "El punto del faro queda en el recinto portuario; la observación se hace desde áreas públicas."
   },
   {
     "slug": "mall-zofri-iquique",
@@ -1008,6 +1195,14 @@
       [
         "¿Cómo organizo una visita corta al mall?",
         "Elige de antemano los rubros que buscas y verifica su ubicación al entrar. Reserva el último tramo para volver al acceso acordado."
+      ],
+      [
+        "¿Qué hago al llegar con un grupo?",
+        "Acuerden un acceso reconocible como punto de encuentro antes de recorrer distintos módulos."
+      ],
+      [
+        "¿El acceso industrial sirve para visitar el mall?",
+        "Busca Mall ZOFRI y utiliza el acceso comercial para compradores."
       ]
     ],
     "query": "Mall ZOFRI de Iquique, Avenida Circunvalación, sector ZOFRI, Iquique, Chile",
@@ -1018,7 +1213,10 @@
     "licenseType": "by",
     "alt": "Acceso al centro comercial Mall ZOFRI",
     "about": "La Zona Franca le dio a Iquique una función comercial que va más allá de su historia salitrera. El mall concentra la visita de compradores en un recinto distinto del movimiento logístico y de carga.",
-    "observe": "Ubica primero el plano y los accesos; después compara módulos del mismo rubro dentro del circuito comercial."
+    "observe": "Ubica primero el plano y los accesos; después compara módulos del mismo rubro dentro del circuito comercial.",
+    "duration": "60–90 min si ya elegiste qué locales visitar",
+    "surface": "Pasillos y módulos del recinto comercial",
+    "advisory": "Averigua el horario del local específico y guarda la boleta y condiciones de garantía."
   },
   {
     "slug": "plaza-21-de-mayo-iquique",
@@ -1065,6 +1263,14 @@
       [
         "¿Se puede usar como final del paseo por el centro histórico?",
         "Sí. Desde Plaza Prat, sigue Baquedano hasta este extremo y elige después el regreso o la salida hacia la costa."
+      ],
+      [
+        "¿En qué dirección llego desde la Torre del Reloj?",
+        "Sigue el Paseo Baquedano hacia el sur hasta el extremo de la zona patrimonial."
+      ],
+      [
+        "¿Qué hago después si quiero seguir hacia la costa?",
+        "Elige la salida por calles públicas hacia el borde costero y cruza por los pasos señalizados."
       ]
     ],
     "query": "Plaza 21 de Mayo de Iquique, Extremo sur del Paseo Baquedano, Iquique, Chile",
@@ -1075,7 +1281,10 @@
     "licenseType": "by-sa",
     "alt": "Plaza 21 de Mayo en el centro de Iquique",
     "about": "La plaza cierra el extremo sur del paseo patrimonial. Sus monumentos llevan al espacio público la memoria del combate naval y dan un cierre distinto al que ofrece la Torre del Reloj en el extremo norte.",
-    "observe": "Lee los nombres y fechas de las placas desde los senderos. Fíjate en cómo se abre el perfil de Baquedano al llegar a la plaza."
+    "observe": "Lee los nombres y fechas de las placas desde los senderos. Fíjate en cómo se abre el perfil de Baquedano al llegar a la plaza.",
+    "duration": "15–25 min para recorrer las placas y senderos",
+    "surface": "Plaza urbana al sur de Baquedano",
+    "advisory": "Usa los cruces marcados y evita ocupar los desniveles junto a los monumentos para hacer fotos."
   },
   {
     "slug": "playa-huayquique",
@@ -1122,6 +1331,14 @@
       [
         "¿Qué parada ayuda a comparar ambos bordes de la ciudad?",
         "Combina Huayquique con Playa Brava y observa cómo cambia la relación entre la costanera, los edificios y la arena."
+      ],
+      [
+        "¿Puedo quedarme en la parte alta?",
+        "Sí. Observa desde el espacio público alto y conserva la vista del frente urbano."
+      ],
+      [
+        "¿Qué conviene identificar antes de bajar?",
+        "El acceso por el que vas a regresar y el tramo habilitado del borde seco."
       ]
     ],
     "query": "Playa Huayquique, Sector Huayquique, sur de Iquique, Chile",
@@ -1130,7 +1347,10 @@
     "credit": "Playa Huayquique Primera Línea",
     "alt": "Borde costero frente a Playa Huayquique",
     "about": "Huayquique permite ver cómo el frente urbano se va abriendo hacia la costa sur. Las diferencias de altura entre los accesos y la playa ofrecen una perspectiva distinta a la de los paseos del centro.",
-    "observe": "Desde arriba, busca la transición entre edificios, arena y mar. Si bajas por un acceso habilitado, compara cómo cambia el perfil al mirar hacia el norte."
+    "observe": "Desde arriba, busca la transición entre edificios, arena y mar. Si bajas por un acceso habilitado, compara cómo cambia el perfil al mirar hacia el norte.",
+    "duration": "25–45 min para mirar la costa y el acceso",
+    "surface": "Espacio público alto y accesos hacia la arena",
+    "advisory": "Elige accesos señalizados y lee los avisos sobre oleaje antes de bajar."
   },
   {
     "slug": "caleta-los-verdes",
@@ -1177,6 +1397,14 @@
       [
         "¿Dónde puedo hacer una parada sin entrar al área de pesca?",
         "Usa el paseo costero y sus áreas públicas. Deja libres rampas, embarques y zonas de varado."
+      ],
+      [
+        "¿Dónde miro la caleta sin interrumpir las faenas?",
+        "Quédate en el recorrido peatonal y elige un punto despejado del paseo hacia la bahía."
+      ],
+      [
+        "¿Puedo sumar una comida en la caleta?",
+        "Consulta antes el horario del local que elijas, especialmente si visitas fuera de las horas de almuerzo."
       ]
     ],
     "query": "Caleta Los Verdes, Ruta 1, sector Los Verdes, comuna de Iquique, Chile",
@@ -1185,7 +1413,10 @@
     "credit": "Cooperativa",
     "alt": "Paseo costero de Caleta Los Verdes",
     "about": "Los Verdes conserva un paisaje de trabajo pesquero que convive con el paseo costero. El tramo peatonal renovado acerca la vista de la bahía sin atravesar las áreas donde se realizan faenas.",
-    "observe": "Desde el paseo, identifica los sectores de descanso y los accesos que siguen reservados para actividad pesquera. Evita acercarte a los equipos de trabajo."
+    "observe": "Desde el paseo, identifica los sectores de descanso y los accesos que siguen reservados para actividad pesquera. Evita acercarte a los equipos de trabajo.",
+    "duration": "30–45 min para recorrer el paseo",
+    "surface": "Paseo peatonal junto a una caleta de trabajo",
+    "advisory": "Deja libres las rampas y zonas de varado o embarque."
   },
   {
     "slug": "playa-chanavayita",
@@ -1232,6 +1463,14 @@
       [
         "¿Es razonable hacer Chanavayita en la misma salida que Los Verdes?",
         "Ambas están al sur por Ruta 1. Haz paradas separadas en sus accesos señalizados y reserva margen para el regreso."
+      ],
+      [
+        "¿Cómo sé que estoy en el tramo peatonal de la caleta?",
+        "Busca el letrero de Chanavayita y sigue el paseo junto a la playa."
+      ],
+      [
+        "¿Conviene enlazar con Los Verdes?",
+        "Sí, si organizas las dos paradas desde Ruta 1 y dejas margen para volver a Iquique."
       ]
     ],
     "query": "Playa Chanavayita, Caleta Chanavayita, Ruta 1 al sur de Iquique, Chile",
@@ -1240,7 +1479,10 @@
     "credit": "Meteored",
     "alt": "Letrero y paseo de la playa de Chanavayita",
     "about": "En esta caleta habitada el paseo funciona como punto de encuentro junto a la playa. La guía elaborada por la escuela local ayuda a leer el lugar como un poblado costero con vida propia.",
-    "observe": "Usa el letrero para ubicar el tramo peatonal y mira hacia el mar para entender la posición de la playa respecto de las viviendas."
+    "observe": "Usa el letrero para ubicar el tramo peatonal y mira hacia el mar para entender la posición de la playa respecto de las viviendas.",
+    "duration": "30–45 min para el paseo y una parada frente a la playa",
+    "surface": "Paseo peatonal de un poblado costero",
+    "advisory": "Deja el vehículo en espacios habilitados fuera de la playa y lleva agua para el regreso."
   },
   {
     "slug": "santuario-de-la-tirana",
@@ -1287,6 +1529,14 @@
       [
         "¿Cómo evito cruzarme con la procesión si voy durante la fiesta?",
         "Consulta el programa y sigue los desvíos peatonales. Para fotografiar, busca un punto lateral sin bloquear el paso."
+      ],
+      [
+        "¿Dónde puedo esperar si se está celebrando una misa?",
+        "Quédate en la plaza sin bloquear la entrada y consulta después las condiciones de visita."
+      ],
+      [
+        "¿Desde dónde salen juntas las dos torres en la foto?",
+        "Aléjate hacia el frente de la plaza y deja espacio para incluir ambas torres y la portada."
       ]
     ],
     "query": "Santuario de Nuestra Señora del Carmen de La Tirana, Plaza de La Tirana, comuna de Pozo Almonte, Chile",
@@ -1297,7 +1547,10 @@
     "licenseType": "by-sa",
     "alt": "Santuario de La Tirana frente a la plaza",
     "about": "El santuario dedicado a la Virgen del Carmen organiza el centro del pueblo. En julio, el mismo espacio funciona como punto de encuentro para devotos, músicos y agrupaciones de bailes religiosos.",
-    "observe": "Desde la plaza, localiza las dos torres y la portada central. Observa dónde se abre el espacio que recibe a los grupos durante la fiesta."
+    "observe": "Desde la plaza, localiza las dos torres y la portada central. Observa dónde se abre el espacio que recibe a los grupos durante la fiesta.",
+    "duration": "20–35 min para la plaza y el exterior, fuera de actos litúrgicos",
+    "surface": "Plaza y calles del pueblo de La Tirana",
+    "advisory": "En julio consulta el programa y respeta los recorridos de peregrinos y de bailes religiosos."
   },
   {
     "slug": "geoglifos-de-pintados",
@@ -1344,6 +1597,14 @@
       [
         "¿Conviene recorrer Pintados y Cerro Unita como si fueran un solo sitio?",
         "Son conjuntos arqueológicos separados. Organiza el acceso a Pintados por Pases Parques y consulta por separado el acceso a Cerro Unita."
+      ],
+      [
+        "¿Qué hago si voy con poco tiempo?",
+        "Consulta el último ingreso y elige los miradores que abarca el circuito disponible ese día."
+      ],
+      [
+        "¿El acceso me lleva a Cerro Unita?",
+        "No. Pintados es un sector de la reserva Pampa del Tamarugal; Cerro Unita se visita por un acceso distinto."
       ]
     ],
     "query": "Geoglifos de Pintados, Sector Geoglifos de Pintados, Reserva Nacional Pampa del Tamarugal, Pozo Almonte, Chile",
@@ -1355,7 +1616,10 @@
     "alt": "Geoglifos sobre los cerros de Pintados",
     "visitSource": "https://www.pasesparques.cl/es/pozo-almonte-589/reserva-nacional-pampa-del-tamarugal-3436",
     "about": "Los paneles de Pintados dan una lectura amplia del antiguo uso de la pampa. La visita está organizada desde el suelo, donde se pueden comparar varias composiciones sin pisar la ladera.",
-    "observe": "Ubica primero las figuras de mayor tamaño; después busca los motivos geométricos entre ellas. El zoom ayuda a comparar formas desde el circuito."
+    "observe": "Ubica primero las figuras de mayor tamaño; después busca los motivos geométricos entre ellas. El zoom ayuda a comparar formas desde el circuito.",
+    "duration": "60–90 min orientativos según el circuito disponible",
+    "surface": "Miradores y recorridos señalizados en la reserva",
+    "advisory": "Lleva agua, cubre la cabeza y permanece en el circuito. Consulta el último ingreso en Pases Parques."
   },
   {
     "slug": "gigante-de-tarapaca",
@@ -1402,6 +1666,14 @@
       [
         "¿Cómo obtengo un encuadre más cercano sin acercarme al geoglifo?",
         "Usa el zoom desde el área delimitada. Conserva una toma amplia para mostrar la posición de la figura en Cerro Unita."
+      ],
+      [
+        "¿Puedo sacar la foto desde la ruta principal?",
+        "Usa un punto autorizado del recinto y evita detenerte en un tramo sin espacio seguro de parada."
+      ],
+      [
+        "¿Qué distancia conviene para que destaque la figura?",
+        "Mantente en el sector autorizado y alterna una foto amplia de la ladera con una toma con zoom."
       ]
     ],
     "query": "Gigante de Tarapacá, Cerro Unita, sector de Ruta 15-CH, comuna de Huara, Chile",
@@ -1412,7 +1684,10 @@
     "licenseType": "by-sa",
     "alt": "Geoglifo del Gigante de Tarapacá en Cerro Unita",
     "about": "La figura humana de Cerro Unita forma parte de un conjunto arqueológico de la pampa. La escala del dibujo se entiende al mirarlo desde el plano con parte de la ladera todavía en el campo visual.",
-    "observe": "Busca los trazos que rodean la cabeza sin perder de vista el contorno de la figura. Mira también las formas próximas desde el sector delimitado para visitantes."
+    "observe": "Busca los trazos que rodean la cabeza sin perder de vista el contorno de la figura. Mira también las formas próximas desde el sector delimitado para visitantes.",
+    "duration": "20–35 min de observación si el área está habilitada",
+    "surface": "Zona delimitada de visitantes al pie de una ladera arqueológica",
+    "advisory": "Evita cruzar cierres, ascender la ladera o abrir huellas. Observa desde la zona autorizada."
   },
   {
     "slug": "iglesia-san-andres-de-pica",
@@ -1459,6 +1734,14 @@
       [
         "¿Cuál parada del oasis conviene hacer primero?",
         "Si quieres consultar el horario del templo, empieza en la plaza de Pica y deja la Cocha Resbaladero para un segundo tramo."
+      ],
+      [
+        "¿Qué detalle se aprecia mejor desde el centro de la plaza?",
+        "La simetría de las dos torres y el eje de acceso entre ambas."
+      ],
+      [
+        "¿Puedo combinar la visita con Matilla?",
+        "Sí. Haz la plaza de Pica a pie y reserva un traslado separado hacia Matilla y su lagar."
       ]
     ],
     "query": "Iglesia de San Andrés de Pica, Plaza de Pica, comuna de Pica, Tarapacá, Chile",
@@ -1469,7 +1752,10 @@
     "licenseType": "by-sa",
     "alt": "Iglesia de San Andrés de Pica",
     "about": "La parroquia de San Andrés es una referencia del antiguo poblado del oasis. Su ubicación frente al espacio público permite leer la relación entre plaza, templo y calles centrales.",
-    "observe": "Desde el frente, compara las dos torres y el acceso principal. En diagonal, distingue la profundidad del volumen detrás de la fachada."
+    "observe": "Desde el frente, compara las dos torres y el acceso principal. En diagonal, distingue la profundidad del volumen detrás de la fachada.",
+    "duration": "15–30 min para la plaza y el exterior",
+    "surface": "Plaza del oasis frente a la parroquia",
+    "advisory": "Consulta los horarios de culto y pide permiso para fotos en el interior."
   },
   {
     "slug": "cocha-resbaladero",
@@ -1516,6 +1802,14 @@
       [
         "¿Qué hago si el día coincide con mantención?",
         "Revisa el calendario municipal antes de salir. Si el recinto está cerrado, puedes recorrer la plaza y la iglesia de San Andrés."
+      ],
+      [
+        "¿Dónde puedo fotografiar sin caminar por el borde mojado?",
+        "Busca una superficie seca desde la que se vean el agua y la pared rocosa."
+      ],
+      [
+        "¿Qué alternativa tengo durante una mantención?",
+        "Haz primero la plaza y la iglesia de Pica o combina la salida con la iglesia y el lagar de Matilla."
       ]
     ],
     "query": "Cocha Resbaladero de Pica, Sector Resbaladero, Pica, Tarapacá, Chile",
@@ -1526,7 +1820,10 @@
     "licenseType": "by-sa",
     "alt": "Cocha Resbaladero en el oasis de Pica",
     "about": "En Pica, el agua permite entender el contraste entre el oasis y el desierto. En el recinto, las pozas y el borde de roca dan una escala concreta a ese paisaje.",
-    "observe": "Observa desde una superficie seca cómo la pared rocosa delimita el agua. El reflejo muestra mejor la forma del recinto cuando la superficie está tranquila."
+    "observe": "Observa desde una superficie seca cómo la pared rocosa delimita el agua. El reflejo muestra mejor la forma del recinto cuando la superficie está tranquila.",
+    "duration": "45–75 min, según la visita que hagas dentro del recinto",
+    "surface": "Roca, zonas húmedas y pasos acondicionados",
+    "advisory": "Sigue el calendario de mantención y usa el acceso habilitado; evita correr sobre superficies mojadas."
   },
   {
     "slug": "iglesia-y-campanario-de-matilla",
@@ -1573,6 +1870,14 @@
       [
         "¿Se cuenta el campanario como una visita distinta?",
         "La iglesia y el campanario forman el mismo conjunto; la parada independiente más próxima de este recorrido es el lagar."
+      ],
+      [
+        "¿Dónde se ve que el campanario y la nave son cuerpos distintos?",
+        "Desde un lateral de la plaza, encuadra juntos la torre y el volumen bajo de la iglesia."
+      ],
+      [
+        "¿Queda a pie del lagar?",
+        "Sí. Localiza ambos lugares por separado y sigue las calles públicas del poblado."
       ]
     ],
     "query": "Iglesia y Campanario de Matilla, Plaza del pueblo de Matilla, comuna de Pica, Chile",
@@ -1581,7 +1886,10 @@
     "credit": "Consejo de Monumentos Nacionales",
     "alt": "Iglesia y campanario de Matilla",
     "about": "Iglesia y campanario forman un conjunto patrimonial en el centro del oasis. Su relación con la plaza permite observar cómo se abre el espacio público antes de continuar al lagar.",
-    "observe": "Sigue con la vista el encuentro de la torre con el volumen bajo del templo. Cambia de lado en la plaza para ver la separación entre ambos."
+    "observe": "Sigue con la vista el encuentro de la torre con el volumen bajo del templo. Cambia de lado en la plaza para ver la separación entre ambos.",
+    "duration": "15–25 min para la plaza y ambos volúmenes",
+    "surface": "Plaza y calles del pueblo de Matilla",
+    "advisory": "La plaza permite la vista exterior; respeta el paso de los fieles durante celebraciones."
   },
   {
     "slug": "lagar-de-matilla",
@@ -1628,6 +1936,14 @@
       [
         "¿Qué sentido tiene combinarlo con la iglesia de Matilla?",
         "La plaza y la iglesia muestran el centro cívico y religioso; el lagar muestra una actividad productiva del mismo poblado."
+      ],
+      [
+        "¿Qué tengo que buscar si está abierto?",
+        "Observa por separado los recipientes de almacenamiento y la prensa, que cumplían funciones distintas."
+      ],
+      [
+        "¿Puedo hacer la parada si llego fuera del horario de visita?",
+        "Puedes ver la entrada desde la calle y combinarla con un recorrido exterior por la plaza de Matilla."
       ]
     ],
     "query": "Lagar de Matilla, Casco histórico de Matilla, comuna de Pica, Chile",
@@ -1636,7 +1952,10 @@
     "credit": "Consejo de Monumentos Nacionales",
     "alt": "Recinto del Lagar de Matilla",
     "about": "El lagar remite a la producción de vino en el oasis y al uso agrícola del agua en un entorno desértico. El valor del recinto está en cómo se organizaban el prensado y el almacenamiento en espacios próximos.",
-    "observe": "Si el interior está abierto, distingue la función de la prensa de la de las tinajas. Desde la calle se aprecian los muros y la escala del conjunto."
+    "observe": "Si el interior está abierto, distingue la función de la prensa de la de las tinajas. Desde la calle se aprecian los muros y la escala del conjunto.",
+    "duration": "15–25 min para el exterior; añade tiempo si se abre el recinto",
+    "surface": "Calles del casco histórico y posible recorrido interior",
+    "advisory": "Coordina el acceso antes de salir. Si puedes entrar, evita tocar la prensa y las tinajas."
   },
   {
     "slug": "teatro-municipal-de-pisagua",
@@ -1683,6 +2002,14 @@
       [
         "¿Cómo encaja Pisagua en un itinerario desde Iquique?",
         "Dedica un tramo aparte a la costa norte. El desvío a Pisagua y el descenso al pueblo hacen que sea una salida diferente a las oficinas salitreras."
+      ],
+      [
+        "¿La parada incluye entrar en la sala?",
+        "El recorrido propuesto observa el teatro desde las calles públicas. Consulta a la municipalidad por actividades interiores."
+      ],
+      [
+        "¿Qué comparación ayuda a entender el tamaño del teatro?",
+        "Mira su volumen de madera desde una esquina y compáralo con las viviendas cercanas del antiguo puerto."
       ]
     ],
     "query": "Teatro Municipal de Pisagua, Casco histórico de Pisagua, comuna de Huara, Chile",
@@ -1693,6 +2020,9 @@
     "license": "3.0",
     "licenseType": "by-sa",
     "about": "La presencia de un teatro en el antiguo puerto habla de la vida urbana que acompañó al ciclo salitrero. El inmueble histórico permite leer esa etapa al lado de la vivienda y del borde marítimo.",
-    "observe": "Desde una esquina pública, compara la altura del cuerpo teatral con las construcciones cercanas. En la fotografía se distinguen los volúmenes de fachada y la estructura lateral."
+    "observe": "Desde una esquina pública, compara la altura del cuerpo teatral con las construcciones cercanas. En la fotografía se distinguen los volúmenes de fachada y la estructura lateral.",
+    "duration": "20–35 min para el exterior y las calles próximas",
+    "surface": "Calles del casco histórico de la localidad costera",
+    "advisory": "Respeta los cierres del edificio y organiza el regreso con margen de luz diurna."
   }
 ]

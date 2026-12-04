@@ -8,7 +8,7 @@
   "drawings": {
     "title": "Drawings and Illustrations of the Clock Tower",
     "subtitle": "A line illustration of the tower so you can recognise its silhouette before you visit.",
-    "intro": "This drawing sums up the anatomy of the Iquique Clock Tower: the Oregon pine body, the clock face that has marked the hours since 1877, and the domed top with its cross. It is a line illustration, useful for recognising the tower from anywhere in Plaza Arturo Prat or along the seafront.",
+    "intro": "This drawing sums up the anatomy of the Iquique Clock Tower: the Oregon pine body, the clock face that has marked the hours since 1879, and the domed top with its cross. It is a line illustration, useful for recognising the tower from anywhere in Plaza Arturo Prat or along the seafront.",
     "alt": "Drawing of the Clock Tower of Iquique",
     "caption": "Drawing of the Clock Tower of Iquique in Plaza Arturo Prat, Tarapacá Region.",
     "anatomyTitle": "Parts of the tower shown in the drawing",
@@ -19,7 +19,7 @@
       },
       {
         "name": "Clock face",
-        "text": "The public clock that has ordered life in the nitrate port since 1877."
+        "text": "The public clock that has ordered life in the nitrate port since 1879."
       },
       {
         "name": "Wooden body",
@@ -109,7 +109,11 @@
     "hours": "Plaza: free access",
     "openMaps": "View on Google Maps",
     "mapsUrl": "https://maps.app.goo.gl/sVrMdFfi1sb1wGQ3A",
-    "tags": ["Free entry", "Iquique historic centre", "Heritage symbol"],
+    "tags": [
+      "Free entry",
+      "Iquique historic centre",
+      "Heritage symbol"
+    ],
     "routeCta": {
       "label": "Plan Your Route",
       "href": "#transport"
@@ -265,10 +269,22 @@
     "timelineTitle": "Essential Timeline",
     "timelineSource": "Source: Consejo de Monumentos Nacionales de Chile — Torre-reloj de Iquique.",
     "timeline": [
-      { "year": "1877", "text": "The Clock Tower is built in Iquique during the nitrate boom, using Oregon pine brought in by sea." },
-      { "year": "1879", "text": "The tower is inaugurated as a public clock and ornament of the civic promenade." },
-      { "year": "1884", "text": "It is installed in the centre of Plaza Arturo Prat (then Plaza Prat), its current location." },
-      { "year": "1987", "text": "It is declared a Historic Monument of Chile by the Consejo de Monumentos Nacionales." }
+      {
+        "year": "1877",
+        "text": "The Clock Tower is built in Iquique during the nitrate boom, using Oregon pine brought in by sea."
+      },
+      {
+        "year": "1879",
+        "text": "The tower is inaugurated as a public clock and ornament of the civic promenade."
+      },
+      {
+        "year": "1884",
+        "text": "It is installed in the centre of Plaza Arturo Prat (then Plaza Prat), its current location."
+      },
+      {
+        "year": "1987",
+        "text": "It is declared a Historic Monument of Chile by the Consejo de Monumentos Nacionales."
+      }
     ]
   },
   "weather": {
@@ -366,18 +382,78 @@
     "neutral": "Neutral directory: we only describe the types of service available in the area. We do not promote, recommend or list any specific business.",
     "note": "Distances are indicative and measured on foot from Plaza Arturo Prat. Availability and opening hours may vary by season.",
     "items": [
-      { "icon": "🚻", "title": "Restrooms and public conveniences", "detail": "The square has no restrooms of its own. In the city centre there are public toilets and hospitality venues offer facilities to their customers. Carrying tissue or hand gel is a good idea.", "distance": "City centre, a few metres" },
-      { "icon": "🅿️", "title": "Parking", "detail": "On-street parking with meters and paid car parks in the historic centre. Demand is high in summer and at weekends; arriving early or walking in is usually quicker.", "distance": "Streets around the square" },
-      { "icon": "🍽️", "title": "Restaurants and cafés", "detail": "A varied offer of local, seafood and fast-food options, plus cafés, bakeries and ice-cream shops. Choices exist for different budgets and diets.", "distance": "Pedestrian promenade and nearby streets" },
-      { "icon": "🛏️", "title": "Accommodation", "detail": "Accommodation in several categories: hotels, guesthouses, residential hostels and tourist apartments. There is also supply along the seafront and near Cavancha Beach.", "distance": "City centre and seafront" },
-      { "icon": "🛒", "title": "Supermarkets and everyday shops", "detail": "Supermarkets, convenience stores, pharmacies and neighbourhood shops for essentials. The duty-free commercial zone is a few minutes away by vehicle.", "distance": "Central streets" },
-      { "icon": "⛽", "title": "Fuel and EV charging", "detail": "Petrol stations with liquid fuel and electric-vehicle charging points across the city. It is wise to check availability and connector type on arrival.", "distance": "City outskirts, by vehicle" },
-      { "icon": "🏧", "title": "ATMs and banking", "detail": "ATMs and bank branches in the city centre, with reduced hours at weekends. Carrying some cash is useful for small shops.", "distance": "City centre" },
-      { "icon": "🏥", "title": "Health and pharmacies", "detail": "Primary-care centres, private clinics and pharmacies, with on-call emergency rotas. In an emergency, contact the country's public emergency services.", "distance": "Centre and surroundings" },
-      { "icon": "🚰", "title": "Drinking water and shade", "detail": "Tap water is drinkable. Public fountains and shaded areas are limited, so carrying a refillable bottle and protecting yourself from the sun is recommended.", "distance": "In and around the square" },
-      { "icon": "📶", "title": "Connectivity and mobile signal", "detail": "Mobile coverage across the city and wifi in hospitality venues. Outdoor signal and reception inside older buildings can be irregular.", "distance": "Throughout the area" },
-      { "icon": "♿", "title": "Accessibility", "detail": "The square is flat and paved, navigable with wheelchairs and strollers, with adapted crossings on the surrounding streets. The wooden promenade may have slight gaps between boards.", "distance": "Square and pedestrian promenade" },
-      { "icon": "🚌", "title": "Public transport and taxis", "detail": "Urban bus stops, taxis and ride-hailing services on the nearby avenues. The historic centre is compact and best explored on foot.", "distance": "Nearby avenues" }
+      {
+        "icon": "🚻",
+        "title": "Restrooms and public conveniences",
+        "detail": "The square has no restrooms of its own. In the city centre there are public toilets and hospitality venues offer facilities to their customers. Carrying tissue or hand gel is a good idea.",
+        "distance": "City centre, a few metres"
+      },
+      {
+        "icon": "🅿️",
+        "title": "Parking",
+        "detail": "On-street parking with meters and paid car parks in the historic centre. Demand is high in summer and at weekends; arriving early or walking in is usually quicker.",
+        "distance": "Streets around the square"
+      },
+      {
+        "icon": "🍽️",
+        "title": "Restaurants and cafés",
+        "detail": "A varied offer of local, seafood and fast-food options, plus cafés, bakeries and ice-cream shops. Choices exist for different budgets and diets.",
+        "distance": "Pedestrian promenade and nearby streets"
+      },
+      {
+        "icon": "🛏️",
+        "title": "Accommodation",
+        "detail": "Accommodation in several categories: hotels, guesthouses, residential hostels and tourist apartments. There is also supply along the seafront and near Cavancha Beach.",
+        "distance": "City centre and seafront"
+      },
+      {
+        "icon": "🛒",
+        "title": "Supermarkets and everyday shops",
+        "detail": "Supermarkets, convenience stores, pharmacies and neighbourhood shops for essentials. The duty-free commercial zone is a few minutes away by vehicle.",
+        "distance": "Central streets"
+      },
+      {
+        "icon": "⛽",
+        "title": "Fuel and EV charging",
+        "detail": "Petrol stations with liquid fuel and electric-vehicle charging points across the city. It is wise to check availability and connector type on arrival.",
+        "distance": "City outskirts, by vehicle"
+      },
+      {
+        "icon": "🏧",
+        "title": "ATMs and banking",
+        "detail": "ATMs and bank branches in the city centre, with reduced hours at weekends. Carrying some cash is useful for small shops.",
+        "distance": "City centre"
+      },
+      {
+        "icon": "🏥",
+        "title": "Health and pharmacies",
+        "detail": "Primary-care centres, private clinics and pharmacies, with on-call emergency rotas. In an emergency, contact the country's public emergency services.",
+        "distance": "Centre and surroundings"
+      },
+      {
+        "icon": "🚰",
+        "title": "Drinking water and shade",
+        "detail": "Tap water is drinkable. Public fountains and shaded areas are limited, so carrying a refillable bottle and protecting yourself from the sun is recommended.",
+        "distance": "In and around the square"
+      },
+      {
+        "icon": "📶",
+        "title": "Connectivity and mobile signal",
+        "detail": "Mobile coverage across the city and wifi in hospitality venues. Outdoor signal and reception inside older buildings can be irregular.",
+        "distance": "Throughout the area"
+      },
+      {
+        "icon": "♿",
+        "title": "Accessibility",
+        "detail": "The square is flat and paved, navigable with wheelchairs and strollers, with adapted crossings on the surrounding streets. The wooden promenade may have slight gaps between boards.",
+        "distance": "Square and pedestrian promenade"
+      },
+      {
+        "icon": "🚌",
+        "title": "Public transport and taxis",
+        "detail": "Urban bus stops, taxis and ride-hailing services on the nearby avenues. The historic centre is compact and best explored on foot.",
+        "distance": "Nearby avenues"
+      }
     ],
     "practicalTitle": "Practical Notes Before You Set Off",
     "practical": [
@@ -444,10 +520,22 @@
     "mapsLabel": "Google Maps →",
     "mapsUrl": "https://maps.app.goo.gl/sVrMdFfi1sb1wGQ3A",
     "officialLinksList": [
-      { "name": "Municipality of Iquique", "url": "http://www.municipioiquique.cl/" },
-      { "name": "SERNATUR Chile Travel", "url": "https://www.chile.travel" },
-      { "name": "Regional Government of Tarapacá", "url": "https://www.goretarapaca.cl" },
-      { "name": "Undersecretary of Tourism of Chile", "url": "https://www.subturismo.gob.cl" }
+      {
+        "name": "Municipality of Iquique",
+        "url": "http://www.municipioiquique.cl/"
+      },
+      {
+        "name": "SERNATUR Chile Travel",
+        "url": "https://www.chile.travel"
+      },
+      {
+        "name": "Regional Government of Tarapacá",
+        "url": "https://www.goretarapaca.cl"
+      },
+      {
+        "name": "Undersecretary of Tourism of Chile",
+        "url": "https://www.subturismo.gob.cl"
+      }
     ],
     "disclaimer": "This is an independent, non-profit visitor information project. We are not affiliated with any government body or official institution.",
     "napTitle": "Official name & address",
@@ -525,16 +613,56 @@
     "amenities": {
       "title": "Facilities nearby",
       "items": [
-        { "icon": "🚻", "label": "Restrooms", "value": "Public and hospitality toilets in the city centre" },
-        { "icon": "🅿️", "label": "Parking", "value": "Metered streets and paid car parks downtown" },
-        { "icon": "🍽️", "label": "Food & drink", "value": "Restaurants, cafés and fast food on nearby streets" },
-        { "icon": "🛏️", "label": "Accommodation", "value": "Hotels, guesthouses and hostels in the centre and along the seafront" },
-        { "icon": "🛒", "label": "Shops & supermarkets", "value": "Supermarkets, convenience stores and local pharmacies" },
-        { "icon": "⛽", "label": "Fuel / EV", "value": "Fuel stations and EV charging points across the city" },
-        { "icon": "🏧", "label": "ATMs & banking", "value": "Cash machines and bank branches in the city centre" },
-        { "icon": "🏥", "label": "Health & pharmacies", "value": "Health centres and pharmacies with emergency rotas" },
-        { "icon": "♿", "label": "Accessibility", "value": "Level square and step-free promenade" },
-        { "icon": "📶", "label": "Connectivity", "value": "Mobile coverage and wifi in venues" }
+        {
+          "icon": "🚻",
+          "label": "Restrooms",
+          "value": "Public and hospitality toilets in the city centre"
+        },
+        {
+          "icon": "🅿️",
+          "label": "Parking",
+          "value": "Metered streets and paid car parks downtown"
+        },
+        {
+          "icon": "🍽️",
+          "label": "Food & drink",
+          "value": "Restaurants, cafés and fast food on nearby streets"
+        },
+        {
+          "icon": "🛏️",
+          "label": "Accommodation",
+          "value": "Hotels, guesthouses and hostels in the centre and along the seafront"
+        },
+        {
+          "icon": "🛒",
+          "label": "Shops & supermarkets",
+          "value": "Supermarkets, convenience stores and local pharmacies"
+        },
+        {
+          "icon": "⛽",
+          "label": "Fuel / EV",
+          "value": "Fuel stations and EV charging points across the city"
+        },
+        {
+          "icon": "🏧",
+          "label": "ATMs & banking",
+          "value": "Cash machines and bank branches in the city centre"
+        },
+        {
+          "icon": "🏥",
+          "label": "Health & pharmacies",
+          "value": "Health centres and pharmacies with emergency rotas"
+        },
+        {
+          "icon": "♿",
+          "label": "Accessibility",
+          "value": "Level square and step-free promenade"
+        },
+        {
+          "icon": "📶",
+          "label": "Connectivity",
+          "value": "Mobile coverage and wifi in venues"
+        }
       ]
     },
     "categories": [
@@ -605,20 +733,49 @@
     "attractionsTitle": "Nearby Attractions",
     "toursTitle": "Recommended Tours & Activities",
     "attractions": [
-      { "name": "Baquedano Promenade", "url": "http://www.municipioiquique.cl/" },
-      { "name": "Iquique Municipal Theatre", "url": "https://www.chile.travel" },
-      { "name": "Plaza Arturo Prat", "url": "http://www.municipioiquique.cl/" },
-      { "name": "Playa Cavancha", "url": "https://www.chile.travel" },
-      { "name": "Iquique Free Zone (Zofri)", "url": "https://www.goretarapaca.cl" }
+      {
+        "name": "Baquedano Promenade",
+        "url": "http://www.municipioiquique.cl/"
+      },
+      {
+        "name": "Iquique Municipal Theatre",
+        "url": "https://www.chile.travel"
+      },
+      {
+        "name": "Plaza Arturo Prat",
+        "url": "http://www.municipioiquique.cl/"
+      },
+      {
+        "name": "Playa Cavancha",
+        "url": "https://www.chile.travel"
+      },
+      {
+        "name": "Iquique Free Zone (Zofri)",
+        "url": "https://www.goretarapaca.cl"
+      }
     ],
     "tours": [
-      { "name": "Historic-centre heritage tour", "url": "https://www.chile.travel" },
-      { "name": "Seafront walk to Playa Cavancha", "url": "http://www.municipioiquique.cl/" },
-      { "name": "Visit to the Free Zone (Zofri)", "url": "https://www.goretarapaca.cl" }
+      {
+        "name": "Historic-centre heritage tour",
+        "url": "https://www.chile.travel"
+      },
+      {
+        "name": "Seafront walk to Playa Cavancha",
+        "url": "http://www.municipioiquique.cl/"
+      },
+      {
+        "name": "Visit to the Free Zone (Zofri)",
+        "url": "https://www.goretarapaca.cl"
+      }
     ]
   },
   "entity": {
-    "breadcrumb": ["Torre del Reloj", "Iquique", "Tarapacá", "Chile"],
+    "breadcrumb": [
+      "Torre del Reloj",
+      "Iquique",
+      "Tarapacá",
+      "Chile"
+    ],
     "schemaDescription": "Comprehensive visitor guide to Torre del Reloj in Iquique, Tarapacá, Chile.",
     "welcome": "Welcome to Torre del Reloj, widely recognized as the central Iquique Clock Tower. Located in the heart of Iquique, Tarapacá, Chile, this destination serves as a primary hub for travelers visiting the region.",
     "nearby": "When visiting Torre del Reloj, visitors can easily explore surrounding historical landmarks and points of interest, including Paseo Baquedano and Teatro Municipal de Iquique.",
@@ -636,13 +793,34 @@
     "intro": "This independent project gathers information cross-checked against official and reference public sources. Follow the links for up-to-date details.",
     "officialPortal": "Chile / Tarapacá Official Tourism Portal",
     "items": [
-      { "name": "Municipality of Iquique", "url": "http://www.municipioiquique.cl/" },
-      { "name": "SERNATUR – Chile Travel (official tourism)", "url": "https://www.chile.travel" },
-      { "name": "Regional Government of Tarapacá", "url": "https://www.goretarapaca.cl" },
-      { "name": "Undersecretary of Tourism of Chile", "url": "https://www.subturismo.gob.cl" },
-      { "name": "Council of National Monuments of Chile", "url": "https://www.monumentos.gob.cl/sites/default/files/decretos/decreto_9_del_23-02-2024.pdf" },
-      { "name": "Google Maps – Clock Tower, Iquique", "url": "https://maps.app.goo.gl/sVrMdFfi1sb1wGQ3A" },
-      { "name": "Open-Meteo – open weather data", "url": "https://open-meteo.com/" }
+      {
+        "name": "Municipality of Iquique",
+        "url": "http://www.municipioiquique.cl/"
+      },
+      {
+        "name": "SERNATUR – Chile Travel (official tourism)",
+        "url": "https://www.chile.travel"
+      },
+      {
+        "name": "Regional Government of Tarapacá",
+        "url": "https://www.goretarapaca.cl"
+      },
+      {
+        "name": "Undersecretary of Tourism of Chile",
+        "url": "https://www.subturismo.gob.cl"
+      },
+      {
+        "name": "Council of National Monuments of Chile",
+        "url": "https://www.monumentos.gob.cl/sites/default/files/decretos/decreto_9_del_23-02-2024.pdf"
+      },
+      {
+        "name": "Google Maps – Clock Tower, Iquique",
+        "url": "https://maps.app.goo.gl/sVrMdFfi1sb1wGQ3A"
+      },
+      {
+        "name": "Open-Meteo – open weather data",
+        "url": "https://open-meteo.com/"
+      }
     ]
   }
 }
