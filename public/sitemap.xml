@@ -145,8 +145,48 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/playa-cavancha/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/playa-cavancha/" />
   </url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/ex-aduana-de-iquique/</loc></url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/muelle-prat-iquique/</loc></url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/ex-aduana-de-iquique/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/ex-aduana-de-iquique/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/ex-aduana-de-iquique/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/ex-aduana-de-iquique/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/ex-aduana-de-iquique/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/ex-aduana-de-iquique/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/ex-aduana-de-iquique/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/ex-aduana-de-iquique/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/ex-aduana-de-iquique/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/ex-aduana-de-iquique/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/ex-aduana-de-iquique/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/ex-aduana-de-iquique/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/ex-aduana-de-iquique/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/ex-aduana-de-iquique/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/ex-aduana-de-iquique/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/muelle-prat-iquique/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/muelle-prat-iquique/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/muelle-prat-iquique/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/muelle-prat-iquique/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/muelle-prat-iquique/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/muelle-prat-iquique/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/muelle-prat-iquique/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/muelle-prat-iquique/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/muelle-prat-iquique/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/muelle-prat-iquique/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/muelle-prat-iquique/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/muelle-prat-iquique/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/muelle-prat-iquique/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/muelle-prat-iquique/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/muelle-prat-iquique/" />
+  </url>
   <url><loc>https://iquiquereloj.com/es/alrededores/estacion-ferrocarriles-salitreros/</loc></url>
   <url><loc>https://iquiquereloj.com/es/alrededores/playa-brava-iquique/</loc></url>
   <url><loc>https://iquiquereloj.com/es/alrededores/cerro-dragon/</loc></url>

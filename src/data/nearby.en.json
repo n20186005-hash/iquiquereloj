@@ -411,5 +411,123 @@
         "Yes. Walk between them along Paseo Almirante Lynch and allow time to reach your scheduled tour."
       ]
     ]
+  },
+  {
+    "slug": "ex-aduana-de-iquique",
+    "name": "Former Iquique Customs House",
+    "intro": "Approach along Aníbal Pinto to see where the former customs house stands between the harbour and the historic centre.",
+    "manager": "The National Cultural Heritage Service is responsible for the site. The Ministry of Public Works’ Architecture Directorate leads the restoration project.",
+    "hours": "View the exterior from the public street and respect the worksite barriers.",
+    "price": "Free exterior viewing.",
+    "transport": "From Plaza Arturo Prat, follow Aníbal Pinto towards the harbour. Search by the full name of the former customs house to distinguish it from active customs offices.",
+    "history": "Built in 1871, the building became a Historic Monument in 1971. The tower and exterior gallery show the period’s architecture. A fire in 2015 damaged the building and led to a restoration project.",
+    "tips": "Look from the public pavement. Observe the boundaries marked by site panels and barriers.",
+    "photoTip": "From the opposite pavement, find an angle that includes the main building and its roofline. The archival photo shows it before the fire.",
+    "stay": "Staying in the historic centre puts Plaza Prat and the old harbourfront on the same walking route.",
+    "alt": "Former Iquique Customs House before the 2015 fire",
+    "about": "The customs house links two strands of harbour history: oversight of incoming goods and Iquique’s naval history. The building was damaged by fire in 2015 and is now part of a heritage restoration programme.",
+    "observe": "Identify the tower and gallery in the archival image, then compare them with what is visible from the street outside the worksite.",
+    "duration": "15–25 minutes for exterior viewing",
+    "surface": "City pavement alongside a worksite",
+    "advisory": "Respect the restoration barriers and leave the pavement clear when taking photos.",
+    "route": [
+      "Start at Plaza Arturo Prat.",
+      "Follow Aníbal Pinto towards the harbour and view the former customs house from the public perimeter.",
+      "Continue to the public section of Paseo Lynch nearest the pier.",
+      "Follow the open public path towards the old passenger pier."
+    ],
+    "faq": [
+      [
+        "Where is the former customs house?",
+        "On Aníbal Pinto, with no street number, near Iquique’s old passenger pier."
+      ],
+      [
+        "How do I visit?",
+        "Plan to see the exterior from the public street."
+      ],
+      [
+        "What does the photo show?",
+        "The building before the fire of 2015."
+      ],
+      [
+        "Do I need a ticket?",
+        "Viewing the exterior from the street is free."
+      ],
+      [
+        "What is next door?",
+        "The old passenger pier on the harbourfront."
+      ],
+      [
+        "Can I visit the Naval Museum in the former customs house?",
+        "Plan this stop as an exterior visit. Check the Naval Museum’s location and visiting arrangements separately before leaving."
+      ],
+      [
+        "Can I see the details during restoration?",
+        "Compare the street view with the archival photo without approaching the barriers."
+      ],
+      [
+        "What should I see next?",
+        "The old passenger pier is on the same stretch of harbourfront."
+      ]
+    ]
+  },
+  {
+    "slug": "muelle-prat-iquique",
+    "name": "Iquique’s Old Passenger Pier",
+    "intro": "Find the historic pier beside the former customs house, then continue along Iquique’s harbourfront.",
+    "manager": "For access and port operations notices, consult Empresa Portuaria Iquique.",
+    "hours": "View from the public promenade. Follow signs and respect port closures.",
+    "price": "Free exterior viewing. Ask boat operators about departures.",
+    "transport": "From the former customs house, walk towards the waterfront. Set your destination to Iquique and use Paseo Almirante Lynch as your landmark.",
+    "history": "Opened in 1901, the covered pier combined an Oregon pine structure with metal supports. The old postcard shows its relationship to the Maritime Governor’s Office.",
+    "tips": "Stay in the public areas of the promenade. Check access arrangements on site if you plan to board a boat.",
+    "photoTip": "From the public promenade, frame the canopy and pilings with the harbour behind them.",
+    "stay": "Stay in the historic centre to see the pier, former customs house and Plaza Prat in one walk.",
+    "alt": "Archival postcard of the Maritime Governor’s Office and passenger pier in Iquique",
+    "about": "The pier shows how passengers arrived at the old port. Its roof sheltered people boarding, and the nearby Maritime Governor’s Office put that traffic beside the port’s civic buildings.",
+    "observe": "Look at the line of the roof and the pilings lifting the deck from the water. Find the Maritime Governor’s Office in the postcard to see how passengers approached the pier on foot.",
+    "duration": "15–25 minutes for viewing from the promenade",
+    "surface": "Public footpath alongside the port",
+    "advisory": "The route stays on the public promenade, outside operational parts of the harbour.",
+    "route": [
+      "Follow Aníbal Pinto to the former customs house.",
+      "Find the south end of Paseo Almirante Lynch and view the pier from the public area.",
+      "Before continuing to the museum, look back towards the former customs house to see how both buildings sit on the waterfront.",
+      "Follow the waterfront towards the Esmeralda Corvette Museum."
+    ],
+    "faq": [
+      [
+        "Is this the same Muelle Prat as in Valparaíso?",
+        "This historic pier is in Iquique, beside Paseo Almirante Lynch."
+      ],
+      [
+        "When did the pier open?",
+        "In 1901."
+      ],
+      [
+        "Where can I see it?",
+        "From the public section of Paseo Almirante Lynch."
+      ],
+      [
+        "What can I see in the photo?",
+        "The pier and Maritime Governor’s Office in a postcard held by Chile’s National Library."
+      ],
+      [
+        "Where can I continue the walk?",
+        "Follow Paseo Almirante Lynch towards the Esmeralda Corvette Museum."
+      ],
+      [
+        "How can I tell it from other Iquique piers?",
+        "Look for the old roofed passenger pier at the southern end of Paseo Almirante Lynch."
+      ],
+      [
+        "Does the map point to the pier in Valparaíso?",
+        "The map uses Paseo Lynch and Iquique to find this city’s historic passenger pier."
+      ],
+      [
+        "Where can I walk if the pier entrance is closed?",
+        "Follow the public stretch of Paseo Almirante Lynch and see the pier from there."
+      ]
+    ]
   }
 ]
