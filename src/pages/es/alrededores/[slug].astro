@@ -1,0 +1,71 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import NearbyLinks from '../../../components/NearbyLinks.astro';
+import nearby from '../../../data/nearby.json';
+
+export function getStaticPaths() {
+  return nearby.map((place) => ({ params: { slug: place.slug }, props: { place } }));
+}
+
+const { place } = Astro.props;
+const path = `alrededores/${place.slug}`;
+const url = new URL(`/es/${path}/`, Astro.site).href;
+const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.query)}`;
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristAttraction',
+  '@id': `${url}#attraction`,
+  name: place.name,
+  description: place.intro,
+  address: place.address,
+  image: place.image,
+  url,
+  hasMap: map,
+};
+---
+<BaseLayout title={`${place.name} · Qué ver y cómo llegar | Iquique`} description={place.intro} path={path} nearbyPlace={place}>
+  <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+  <article>
+    <header class="section-padding" style="background: var(--bg-tertiary);">
+      <div class="max-w-5xl mx-auto px-4 grid gap-8 md:grid-cols-2 items-center">
+        <div>
+          <a class="underline" href="/es/#nearby">Alrededores de la Torre del Reloj</a>
+          <h1 class="text-4xl sm:text-5xl font-semibold mt-3">{place.name}</h1>
+          <p class="mt-4 text-lg">{place.intro}</p>
+          <p class="mt-4">{place.hours}</p>
+          <a class="inline-block mt-5 rounded-full px-5 py-3 text-white font-semibold" style="background: var(--accent);" href={map}>Abrir en Google Maps</a>
+        </div>
+        <figure>
+          <img class="rounded-2xl w-full aspect-[4/3] object-contain" src={place.image} alt={place.alt} fetchpriority="high" />
+          <figcaption class="mt-2 text-sm">{place.alt} · <a class="underline" href={`https://commons.wikimedia.org/wiki/File:${place.photoPage}`}>{place.credit}</a> · <a class="underline" href={`https://creativecommons.org/licenses/by-sa/${place.license}/`}>CC BY-SA {place.license}</a></figcaption>
+        </figure>
+      </div>
+    </header>
+    <div class="section-padding max-w-3xl mx-auto px-4 space-y-8">
+      <section>
+        <h2 class="text-2xl font-semibold mb-2">Quién gestiona el lugar</h2>
+        <p>{place.manager} <a class="underline" href={place.source}>Fuente institucional</a></p>
+      </section>
+      <section>
+        <h2 class="text-2xl font-semibold mb-2">Información para la visita</h2>
+        <dl class="divide-y divide-[var(--border-color)]">
+          <div class="py-2"><dt class="font-semibold">Dirección</dt><dd>{place.address}</dd></div>
+          <div class="py-2"><dt class="font-semibold">Horario</dt><dd>{place.hours}</dd></div>
+          <div class="py-2"><dt class="font-semibold">Entrada</dt><dd>{place.price}</dd></div>
+        </dl>
+      </section>
+      <section><h2 class="text-2xl font-semibold mb-2">Historia y arquitectura</h2><p>{place.history}</p></section>
+      <section><h2 class="text-2xl font-semibold mb-2">Cómo llegar</h2><p>{place.transport}</p></section>
+      <section><h2 class="text-2xl font-semibold mb-2">Recorrido a pie</h2><ol class="list-decimal pl-6 space-y-2">{place.route.map((step) => <li>{step}</li>)}</ol></section>
+      <section><h2 class="text-2xl font-semibold mb-2">Consejos para la visita</h2><p>{place.tips}</p></section>
+      <section><h2 class="text-2xl font-semibold mb-2">Dónde tomar fotos</h2><p>{place.photoTip}</p></section>
+      <section><h2 class="text-2xl font-semibold mb-2">Dónde alojarse</h2><p>{place.stay}</p></section>
+      <section><h2 class="text-2xl font-semibold mb-2">Opiniones de visitantes</h2><a class="underline" href={map}>Ver opiniones sobre {place.name} en Google Maps</a></section>
+      <section>
+        <h2 class="text-2xl font-semibold mb-2">Preguntas frecuentes</h2>
+        {place.faq.map(([question, answer]) => <details class="border-b border-[var(--border-color)] py-3"><summary class="cursor-pointer font-semibold">{question}</summary><p class="mt-2">{answer}</p></details>)}
+      </section>
+    </div>
+  </article>
+  <NearbyLinks exclude={place.slug} />
+</BaseLayout>

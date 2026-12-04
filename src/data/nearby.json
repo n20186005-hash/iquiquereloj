@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "paseo-baquedano",
+    "name": "Paseo Baquedano",
+    "address": "Calle Baquedano, entre Plaza Arturo Prat y Plaza 21 de Mayo, Iquique",
+    "query": "Paseo Baquedano, Iquique, Tarapacá, Chile",
+    "intro": "Recorre a pie el eje de las antiguas casonas salitreras, desde la Torre del Reloj hasta la Plaza 21 de Mayo.",
+    "manager": "Municipalidad de Iquique, espacio público. El Consejo de Monumentos Nacionales protege el conjunto como Zona Típica.",
+    "source": "https://www.monumentos.gob.cl/sites/default/files/decretos/decreto_9_del_23-02-2024.pdf",
+    "hours": "Paseo público de libre acceso. Cada museo y comercio tiene su propio horario.",
+    "price": "Gratis para recorrer la calle.",
+    "transport": "Desde la Torre del Reloj, cruza Plaza Arturo Prat hacia el inicio de Baquedano y sigue hacia el sur. Si llegas en taxi, pide bajar junto a Plaza Prat.",
+    "history": "Las casas de uno a tres pisos conservan la escala del barrio que creció al ritmo del comercio salitrero. Desde la vereda de enfrente se aprecian mejor los contrastes de color entre molduras y fachadas y la continuidad de los balcones.",
+    "tips": "Haz el recorrido de día si quieres combinarlo con el museo. Lleva agua y cruza las calles transversales por las esquinas.",
+    "photoTip": "Enmarca varias fachadas desde una esquina y usa la calle como línea de fuga. A media tarde busca el lado de la cuadra que recibe luz lateral.",
+    "stay": "El centro histórico permite regresar a pie después de la visita. Cavancha funciona como base para combinar patrimonio y playa.",
+    "route": [
+      "Empieza en Plaza Arturo Prat y mira hacia el comienzo del paseo.",
+      "Sigue a pie hasta Baquedano 951, donde está el Museo Regional.",
+      "Continúa por el paseo hasta Plaza 21 de Mayo."
+    ],
+    "faq": [
+      [
+        "¿Dónde empieza?",
+        "En el extremo norte, junto a Plaza Arturo Prat."
+      ],
+      [
+        "¿Hay que pagar?",
+        "La calle se recorre gratis. Los espacios interiores tienen sus propias condiciones."
+      ],
+      [
+        "¿Qué dirección sigo desde el reloj?",
+        "Toma calle Baquedano hacia el sur."
+      ],
+      [
+        "¿Qué detalles conviene mirar?",
+        "Los balcones, los marcos de las ventanas y las molduras de las casas de madera."
+      ],
+      [
+        "¿Dónde puedo sumar una visita bajo techo?",
+        "En el Museo Regional, en Baquedano 951, dentro de su horario de atención."
+      ]
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Avenida_o_Paseo_Baquedano%2C_Iquique%2C_Chile.jpg/960px-Avenida_o_Paseo_Baquedano%2C_Iquique%2C_Chile.jpg",
+    "alt": "Fachadas del Paseo Baquedano en Iquique",
+    "credit": "Carlos Teixidor Cadenas",
+    "license": "4.0",
+    "photoPage": "Avenida_o_Paseo_Baquedano,_Iquique,_Chile.jpg"
+  },
+  {
+    "slug": "teatro-municipal-de-iquique",
+    "name": "Teatro Municipal de Iquique",
+    "address": "Calle Thompson, frente a Plaza Arturo Prat, Iquique",
+    "query": "Teatro Municipal de Iquique, Thompson, Iquique, Chile",
+    "intro": "Mira la fachada de madera que da a Plaza Prat y planifica la visita interior alrededor de la cartelera del teatro.",
+    "manager": "Municipalidad de Iquique. Consulta su agenda cultural para funciones y actividades.",
+    "source": "https://www.municipioiquique.cl/noticias/general/detalle/1138/x",
+    "hours": "El exterior se aprecia desde Plaza Prat. Consulta la programación municipal para el acceso al interior.",
+    "price": "Vista exterior gratuita. Consulta el anuncio de la función para entradas.",
+    "transport": "Desde el reloj cruza la plaza hacia calle Thompson. Si llegas en transporte urbano, toma Plaza Arturo Prat como referencia para el último tramo a pie.",
+    "history": "El teatro forma parte del conjunto patrimonial de la época salitrera. La fachada ordena el acceso con columnas y un frontón que se distinguen desde la plaza. Tras la restauración, el teatro reabrió en 2025.",
+    "tips": "Pasa primero por la plaza para ver la fachada completa. Si tienes entrada a una actividad, revisa la hora de acceso que indica el organizador.",
+    "photoTip": "Desde el borde de la plaza puedes encuadrar el frontón y las columnas sin inclinar tanto la cámara. Acércate después para fotografiar las molduras.",
+    "stay": "El centro permite combinar una función con el paseo a pie por Baquedano. Si te alojas en Cavancha, organiza el regreso después de la función.",
+    "route": [
+      "Ubícate junto a la Torre del Reloj.",
+      "Cruza Plaza Prat hacia la fachada del teatro en calle Thompson.",
+      "Vuelve por el borde de la plaza al inicio del Paseo Baquedano."
+    ],
+    "faq": [
+      [
+        "¿Dónde queda?",
+        "En calle Thompson frente a Plaza Arturo Prat."
+      ],
+      [
+        "¿Puedo ver la fachada sin entrada?",
+        "Sí, se ve desde el espacio público de la plaza."
+      ],
+      [
+        "¿Dónde consulto el acceso a una función?",
+        "En la cartelera anunciada por la municipalidad o por el organizador."
+      ],
+      [
+        "¿Cuándo reabrió el teatro?",
+        "En 2025, después de la restauración."
+      ],
+      [
+        "¿Qué queda a pocos pasos?",
+        "La Torre del Reloj y el inicio del Paseo Baquedano."
+      ]
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Iquique_theater.jpg/960px-Iquique_theater.jpg",
+    "alt": "Fachada histórica del Teatro Municipal de Iquique",
+    "credit": "Fabolu",
+    "license": "3.0",
+    "photoPage": "Iquique_theater.jpg"
+  },
+  {
+    "slug": "palacio-astoreca",
+    "name": "Palacio Astoreca",
+    "address": "Bernardo O’Higgins, esquina con Paseo Baquedano, Iquique",
+    "query": "Palacio Astoreca, Iquique, Tarapacá, Chile",
+    "intro": "La esquina de O’Higgins y Baquedano reúne una casona de la época salitrera y un centro dedicado a exposiciones culturales.",
+    "manager": "Universidad Arturo Prat, a través de su Centro de Extensión Cultural.",
+    "source": "https://www.registromuseoschile.cl/663/w3-article-50717.html",
+    "hours": "Consulta el horario de la exposición en la ficha del centro antes de entrar.",
+    "price": "El Registro de Museos de Chile indica ingreso gratuito.",
+    "transport": "Sal de Plaza Prat por Baquedano y baja por el paseo hasta Bernardo O’Higgins. Usa el nombre del palacio como destino si vas en taxi.",
+    "history": "La antigua residencia forma parte del conjunto protegido del casco histórico. En el interior, la escalera y la balaustrada del segundo piso muestran el uso decorativo de la madera en una casa de la época salitrera.",
+    "tips": "Detente en la esquina para ver los dos frentes. Si hay una muestra abierta, pregunta en el acceso qué salas se pueden recorrer y dónde se permiten fotos.",
+    "photoTip": "Toma la fachada desde la vereda de enfrente. En el interior, cuando esté permitido, encuadra la escalera en diagonal para que se vea la balaustrada del segundo piso.",
+    "stay": "Alojarte en el centro deja el palacio y el Museo Regional dentro del mismo paseo a pie. Cavancha conviene si tu segundo plan del día es la playa.",
+    "route": [
+      "Entra a Baquedano desde Plaza Prat.",
+      "Detente frente a la esquina con O’Higgins para observar el volumen de la casona.",
+      "Entra si hay una exposición abierta o continúa al Museo Regional de Iquique."
+    ],
+    "faq": [
+      [
+        "¿Quién gestiona el centro cultural?",
+        "La Universidad Arturo Prat."
+      ],
+      [
+        "¿Dónde está el palacio?",
+        "En la esquina de Bernardo O’Higgins y Paseo Baquedano, en el centro de Iquique."
+      ],
+      [
+        "¿La entrada tiene costo?",
+        "El Registro de Museos de Chile indica que el ingreso es gratuito."
+      ],
+      [
+        "¿Qué vale la pena mirar dentro?",
+        "La escalera y la balaustrada que rodea el segundo piso, si están incluidas en el recorrido."
+      ],
+      [
+        "¿Cómo lo combino con la Torre del Reloj?",
+        "Empieza en Plaza Prat y sigue por Baquedano hacia el sur hasta O’Higgins."
+      ]
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/PALACIO_ASTORECA_de_IQUIQUE.JPG/960px-PALACIO_ASTORECA_de_IQUIQUE.JPG",
+    "alt": "Escalera y balaustrada del segundo piso del Palacio Astoreca",
+    "credit": "Claudio Alonso",
+    "license": "3.0",
+    "photoPage": "PALACIO_ASTORECA_de_IQUIQUE.JPG"
+  }
+]

@@ -1,0 +1,17 @@
+---
+import nearby from '../data/nearby.json';
+const { exclude } = Astro.props;
+---
+<section id="nearby" class="section-padding" style="background: var(--bg-secondary);">
+  <div class="max-w-5xl mx-auto px-4">
+    <h2 class="font-display text-3xl font-semibold mb-5">Qué visitar cerca de la Torre del Reloj</h2>
+    <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {nearby.filter((place) => place.slug !== exclude).map((place) => (
+        <li class="rounded-2xl border p-5" style="background: var(--card-bg); border-color: var(--border-color);">
+          <a class="font-semibold underline" style="color: var(--accent);" href={`/es/alrededores/${place.slug}/`}>{place.name}</a>
+          <p class="mt-2 text-sm" style="color: var(--text-secondary);">{place.intro}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

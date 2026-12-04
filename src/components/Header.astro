@@ -8,7 +8,7 @@ const common = messages.common;
 const currentPath = Astro.url.pathname;
 
 // keep the same page route (e.g. /es/privacy-policy) when switching language
-const pageSeg = Astro.url.pathname.split('/').filter(Boolean).slice(1).join('/');
+const pageSeg = Astro.props.switchToHome ? '' : Astro.url.pathname.split('/').filter(Boolean).slice(1).join('/');
 const switchTo = (l: string) => (pageSeg ? `/${l}/${pageSeg}` : `/${l}`);
 ---
 
