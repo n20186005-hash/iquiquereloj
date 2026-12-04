@@ -17,6 +17,7 @@
     "route": [
       "Ubícate junto a la Torre del Reloj.",
       "Cruza Plaza Prat hacia la fachada del teatro en calle Thompson.",
+      "Antes de cruzar a calle Thompson, mira de frente el teatro desde el borde de la plaza.",
       "Vuelve por el borde de la plaza al inicio del Paseo Baquedano."
     ],
     "faq": [
@@ -39,14 +40,20 @@
       [
         "¿Qué queda a pocos pasos?",
         "La Torre del Reloj y el inicio del Paseo Baquedano."
+      ],
+      [
+        "¿Conviene visitar el teatro antes o después del reloj?",
+        "Puedes ver ambos en la misma vuelta por Plaza Prat. Si tienes entrada para una función, ordena el paseo según la hora indicada."
       ]
     ],
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Iquique_theater.jpg/960px-Iquique_theater.jpg",
+    "image": "/nearby/teatro-municipal-de-iquique.webp",
     "alt": "Fachada histórica del Teatro Municipal de Iquique",
     "credit": "Fabolu",
     "license": "3.0",
     "photoPage": "Iquique_theater.jpg",
-    "area": "puerto"
+    "area": "puerto",
+    "about": "En la época del salitre, el teatro llevó las funciones públicas al mismo borde de la plaza donde se concentraba la vida comercial. La reapertura de 2025 recuperó ese uso cultural en el casco histórico.",
+    "observe": "Desde el frente de la plaza, sigue con la vista las columnas hasta el frontón. Luego cambia de ángulo para distinguir la profundidad del pórtico."
   },
   {
     "slug": "palacio-astoreca",
@@ -66,6 +73,7 @@
     "route": [
       "Entra a Baquedano desde Plaza Prat.",
       "Detente frente a la esquina con O’Higgins para observar el volumen de la casona.",
+      "Antes de entrar al centro cultural, mira los dos frentes desde las esquinas de la vereda opuesta.",
       "Entra si hay una exposición abierta o continúa al Museo Regional de Iquique."
     ],
     "faq": [
@@ -88,14 +96,20 @@
       [
         "¿Cómo lo combino con la Torre del Reloj?",
         "Empieza en Plaza Prat y sigue por Baquedano hacia el sur hasta O’Higgins."
+      ],
+      [
+        "¿Cuánto tiempo conviene reservar si solo veo el exterior?",
+        "Basta una parada corta en la esquina dentro del paseo por Baquedano. Para ver una exposición, reserva un tramo aparte."
       ]
     ],
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/PALACIO_ASTORECA_de_IQUIQUE.JPG/960px-PALACIO_ASTORECA_de_IQUIQUE.JPG",
+    "image": "/nearby/palacio-astoreca.webp",
     "alt": "Escalera y balaustrada del segundo piso del Palacio Astoreca",
     "credit": "Claudio Alonso",
     "license": "3.0",
     "photoPage": "PALACIO_ASTORECA_de_IQUIQUE.JPG",
-    "area": "puerto"
+    "area": "puerto",
+    "about": "La antigua residencia permite ver cómo la prosperidad salitrera se reflejó también en espacios domésticos. Su uso actual como centro cultural permite acercarse al edificio a través de exposiciones.",
+    "observe": "En la esquina, fíjate en cómo se unen las dos fachadas. En las salas abiertas al público, compara el trabajo de la escalera con el ritmo de la balaustrada."
   },
   {
     "slug": "museo-regional-de-iquique",
@@ -115,6 +129,7 @@
     "route": [
       "Parte en Plaza Arturo Prat.",
       "Entra al Paseo Baquedano y sigue hasta el 951.",
+      "Busca el zaguán en Baquedano 951 y confirma en recepción qué salas están abiertas ese día.",
       "Después de recorrer las salas, vuelve al paseo y continúa hacia el Palacio Astoreca."
     ],
     "faq": [
@@ -137,14 +152,20 @@
       [
         "¿Hay accesos adaptados?",
         "El museo indica accesos adaptados a los principales espacios de exhibición y baños accesibles."
+      ],
+      [
+        "¿Qué conviene ver si tengo poco tiempo?",
+        "Empieza por la arqueología regional y lee las cartelas de las piezas que más te interesen."
       ]
     ],
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Museo_Regional_de_Iquique.JPG/960px-Museo_Regional_de_Iquique.JPG",
+    "image": "/nearby/museo-regional-de-iquique.webp",
     "photoPage": "Museo_Regional_de_Iquique.JPG",
     "credit": "Mircalla22",
     "alt": "Fachada del Museo Regional de Iquique en el Paseo Baquedano",
     "license": "3.0",
-    "area": "puerto"
+    "area": "puerto",
+    "about": "El museo reúne materiales que permiten leer Tarapacá a escala regional, desde su arqueología hasta la vida de sus poblaciones. Su ubicación en una casona del paseo enlaza esas colecciones con el centro histórico.",
+    "observe": "Compara las fechas de dos piezas antes de pasar a la vitrina siguiente. Al volver a la calle, observa cómo las ventanas altas y la fachada se alinean con las casas vecinas."
   },
   {
     "slug": "museo-corbeta-esmeralda",
@@ -164,6 +185,7 @@
     "route": [
       "Llega al Paseo Almirante Lynch y ubica la boletería.",
       "Reúnete con el grupo para empezar el recorrido guiado.",
+      "Antes de entrar al grupo, observa desde el paseo el perfil completo para reconocer dónde comienza el recorrido.",
       "Al salir, mira el perfil del barco desde el paseo antes de volver al centro."
     ],
     "faq": [
@@ -186,15 +208,21 @@
       [
         "¿Dónde está la boletería?",
         "En el recinto del museo, sobre el Paseo Almirante Lynch."
+      ],
+      [
+        "¿Qué hago si llego antes de mi turno?",
+        "Ubica la boletería primero y mira la réplica desde el paseo público mientras esperas, sin bloquear el acceso."
       ]
     ],
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Museo_corbeta_esmeralda_iquique.JPG/960px-Museo_corbeta_esmeralda_iquique.JPG",
+    "image": "/nearby/museo-corbeta-esmeralda.webp",
     "photoPage": "Museo_corbeta_esmeralda_iquique.JPG",
     "credit": "Richardfotografias",
     "alt": "Réplica de la corbeta Esmeralda en el museo del puerto de Iquique",
     "license": "3.0",
     "visitSource": "https://www.museoesmeralda.cl/",
-    "area": "puerto"
+    "area": "puerto",
+    "about": "El museo explica el combate de 1879 dentro de una reconstrucción a tamaño real. El recorrido guiado permite entender la organización de la embarcación a partir de sus espacios de trabajo y circulación.",
+    "observe": "Desde el paseo, distingue proa, cubierta y arboladura. A bordo, compara la altura de los mástiles con el espacio disponible para moverse bajo cubierta."
   },
   {
     "slug": "playa-cavancha",
@@ -214,6 +242,7 @@
     "route": [
       "Entra desde la costanera y localiza la señalización de la playa.",
       "Camina por el paseo siguiendo la curva de la bahía.",
+      "Elige un acceso a la arena junto al paseo y úsalo como referencia para volver.",
       "Da la vuelta cuando llegues al extremo que conecta con la península."
     ],
     "faq": [
@@ -236,14 +265,20 @@
       [
         "¿Puedo ir después de ver el reloj?",
         "Sí. Conecta la visita al centro histórico con la costanera en dirección sur."
+      ],
+      [
+        "¿Puedo recorrer Cavancha sin bajar a la arena?",
+        "Sí. Sigue la costanera pavimentada y usa los puntos abiertos del paseo para observar la bahía."
       ]
     ],
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Cavancha.jpg/960px-Cavancha.jpg",
+    "image": "/nearby/playa-cavancha.webp",
     "photoPage": "Cavancha.jpg",
     "credit": "Eliasluco",
     "alt": "Bahía y arena de Playa Cavancha en Iquique",
     "license": "3.0",
-    "area": "costa"
+    "area": "costa",
+    "about": "Cavancha muestra el lado residencial y recreativo de la ciudad frente al Pacífico. La bahía curva reúne la arena y el paseo en un continuo que se recorre con el centro urbano siempre a la vista.",
+    "observe": "Desde la costanera, identifica cómo cambia la línea de arena al acercarte a la península. Distingue el paseo pavimentado de los accesos que bajan a la playa."
   },
   {
     "slug": "ex-aduana-de-iquique",
@@ -264,6 +299,7 @@
     "route": [
       "Parte en Plaza Arturo Prat.",
       "Sigue Aníbal Pinto hacia el puerto y observa la Ex Aduana desde el perímetro público.",
+      "Después de la Ex Aduana, continúa al punto público del Paseo Lynch más próximo al muelle.",
       "Continúa hacia el antiguo Muelle de Pasajeros por el espacio habilitado."
     ],
     "faq": [
@@ -286,15 +322,21 @@
       [
         "¿Qué lugar queda al lado?",
         "El antiguo Muelle de Pasajeros, en el borde portuario."
+      ],
+      [
+        "¿Puedo visitar el Museo Naval en la Ex Aduana?",
+        "Planifica la parada en la Ex Aduana como observación exterior. Consulta por separado la sede y las condiciones del Museo Naval antes de salir."
       ]
     ],
     "photoPage": "Edificio_de_la_Aduana._Iquique..jpg",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Edificio_de_la_Aduana._Iquique..jpg/960px-Edificio_de_la_Aduana._Iquique..jpg",
+    "image": "/nearby/ex-aduana-de-iquique.webp",
     "credit": "Paodurang",
     "alt": "Ex Aduana de Iquique antes del incendio de 2015",
     "license": "3.0",
     "licenseType": "by-sa",
-    "area": "puerto"
+    "area": "puerto",
+    "about": "La aduana se construyó en 1871 y enlaza dos historias del puerto: el control de mercancías y la memoria naval. El incendio de 2015 dañó el inmueble, que forma parte del programa de restauración patrimonial.",
+    "observe": "Reconoce el eje del torreón y la galería de la imagen histórica. Compáralos desde la vía pública con lo que permite ver el perímetro de obra."
   },
   {
     "slug": "muelle-prat-iquique",
@@ -315,6 +357,7 @@
     "route": [
       "Llega al sector de la Ex Aduana por Aníbal Pinto.",
       "Ubica el extremo sur del Paseo Almirante Lynch y observa el muelle desde el área pública.",
+      "Antes de seguir al museo, vuelve la vista hacia el sector de la Ex Aduana para situar ambos edificios en el borde portuario.",
       "Sigue la costanera hacia el Museo Corbeta Esmeralda."
     ],
     "faq": [
@@ -337,13 +380,19 @@
       [
         "¿Cómo sigo el recorrido?",
         "Camina por Paseo Almirante Lynch hacia el Museo Corbeta Esmeralda."
+      ],
+      [
+        "¿Cómo lo distingo de otros muelles de Iquique?",
+        "Busca el antiguo embarcadero techado de pasajeros junto al extremo sur del Paseo Almirante Lynch."
       ]
     ],
     "photoSource": "https://www.bibliotecanacionaldigital.gob.cl/bnd/635/w3-article-611534.html",
     "credit": "Biblioteca Nacional Digital de Chile",
     "alt": "Postal histórica de la Gobernación Marítima y el Muelle de Pasajeros de Iquique",
-    "image": "https://www.bibliotecanacionaldigital.gob.cl/bnd/635/articles-611534_thumbnail.jpg",
-    "area": "puerto"
+    "image": "/nearby/muelle-prat-iquique.webp",
+    "area": "puerto",
+    "about": "El muelle de 1901 documenta la llegada de pasajeros al antiguo puerto. La cubierta protegía el embarque y la cercanía de la Gobernación Marítima situaba ese movimiento dentro del frente institucional.",
+    "observe": "Mira la línea de la cubierta y los pilotes que separan el tablero del agua. En la postal, ubica la Gobernación para entender cómo se llegaba a pie al embarcadero."
   },
   {
     "slug": "estacion-ferrocarriles-salitreros",
@@ -364,6 +413,7 @@
     "route": [
       "Ve a Sotomayor esquina Pasaje Estación.",
       "Busca desde la vía pública el pórtico y el remate con reloj.",
+      "Sitúate en la esquina de Sotomayor con Pasaje Estación y observa desde el lado público del cruce.",
       "Regresa hacia el casco histórico por las calles públicas."
     ],
     "faq": [
@@ -386,13 +436,19 @@
       [
         "¿En qué detalles me fijo en la fachada?",
         "En la fila de columnas del pórtico y en la torre que sobresale por encima de la cubierta."
+      ],
+      [
+        "¿Por qué este conjunto se relaciona con Humberstone y Santa Laura?",
+        "Explica el papel del ferrocarril en el traslado de personas y productos entre las salitreras de la pampa y el puerto."
       ]
     ],
     "photoSource": "https://commons.wikimedia.org/wiki/File:Administracion_y_Estacion_del_Ferrocarril_de_Iquique.png",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Administracion_y_Estacion_del_Ferrocarril_de_Iquique.png",
+    "image": "/nearby/estacion-ferrocarriles-salitreros.webp",
     "credit": "Archivo histórico vía Wikimedia Commons",
     "alt": "Administración y estación del ferrocarril de Iquique hacia 1900",
-    "area": "puerto"
+    "area": "puerto",
+    "about": "La salida del primer tren en 1871 conectó el puerto con la pampa. La estación, la administración y los talleres ocupaban un mismo recinto porque el viaje dependía también de la operación y el mantenimiento del ferrocarril.",
+    "observe": "Desde la calle, contrasta la línea horizontal del pórtico con la torre del reloj. En la foto histórica, busca dónde terminaba el edificio y comenzaba el espacio ferroviario."
   },
   {
     "slug": "playa-brava-iquique",
@@ -413,6 +469,7 @@
     "route": [
       "Entra por el paseo desde avenida Arturo Prat.",
       "Sigue por el tramo pavimentado frente al mar.",
+      "Haz una pausa en un punto despejado del paseo, manteniendo distancia del agua y las defensas costeras.",
       "Regresa por la avenida o continúa por la costanera señalizada."
     ],
     "faq": [
@@ -435,15 +492,21 @@
       [
         "¿Desde dónde se puede fotografiar el oleaje?",
         "Desde el paseo, manteniendo distancia del agua y las rocas."
+      ],
+      [
+        "¿Qué plan conviene en Playa Brava si voy en familia?",
+        "Haz el tramo por el paseo pavimentado y mantén a los niños fuera del agua. La clasificación de la playa es no apta para el baño."
       ]
     ],
     "photoPage": "Playa_Brava_-_panoramio.jpg",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Playa_Brava_-_panoramio.jpg/960px-Playa_Brava_-_panoramio.jpg",
+    "image": "/nearby/playa-brava-iquique.webp",
     "credit": "eliaszafe",
     "alt": "Oleaje y costa de Playa Brava en Iquique",
     "license": "3.0",
     "licenseType": "by",
-    "area": "costa"
+    "area": "costa",
+    "about": "Más al sur que Cavancha, Playa Brava da frente a un tramo de mar abierto. La costanera permite recorrer esa diferencia de paisaje sin bajar a la orilla durante marejadas.",
+    "observe": "Mira la línea de espuma desde el paseo. La repetición de las olas y la extensión de la playa abierta se leen mejor en un encuadre horizontal."
   },
   {
     "slug": "cerro-dragon",
@@ -464,6 +527,7 @@
     "route": [
       "Orienta el mapa hacia el santuario desde el sector sur.",
       "Ubica el perfil de la duna desde la vía pública.",
+      "Desde una calle pública del sector sur, identifica el eje norte-sur antes de continuar a la costanera.",
       "Completa el recorrido hacia el borde costero sin cruzar áreas cerradas."
     ],
     "faq": [
@@ -486,15 +550,21 @@
       [
         "¿Cuándo se distingue mejor el relieve?",
         "La luz lateral de la mañana o la tarde marca las crestas y pendientes."
+      ],
+      [
+        "¿Necesito subir para distinguir la forma del dragón?",
+        "Puedes leer el contorno desde el borde urbano. Busca un encuadre amplio y evita abrir nuevas huellas."
       ]
     ],
     "photoPage": "Cerro_Dragón,_Iquique,_I_región..jpg",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Cerro_Drag%C3%B3n%2C_Iquique%2C_I_regi%C3%B3n..jpg/960px-Cerro_Drag%C3%B3n%2C_Iquique%2C_I_regi%C3%B3n..jpg",
+    "image": "/nearby/cerro-dragon.webp",
     "credit": "Paodurang",
     "alt": "Lomo y colas de arena de Cerro Dragón, Iquique",
     "license": "3.0",
     "licenseType": "by-sa",
-    "area": "costa"
+    "area": "costa",
+    "about": "Cerro Dragón conserva una gran formación de arena junto a una ciudad construida entre el océano y el desierto. La figura alargada ayuda a distinguir el santuario del relieve rocoso que enmarca Iquique.",
+    "observe": "Compara el perfil bajo de los barrios con la cresta de arena. La luz lateral ayuda a ver dónde cambia la pendiente sin necesidad de pisar la duna."
   },
   {
     "slug": "humberstone",
@@ -515,6 +585,7 @@
     "route": [
       "Compra la entrada en Humberstone y recoge el plano del recorrido.",
       "Camina hacia la plaza y el teatro por los senderos habilitados.",
+      "Al pasar por la plaza, ubica en el plano del museo el tramo habilitado que te devuelve a boletería o salida.",
       "Vuelve a la salida para continuar a Santa Laura por su acceso señalizado."
     ],
     "faq": [
@@ -537,16 +608,22 @@
       [
         "¿Qué pasa el 1 de enero?",
         "El sitio cierra al público."
+      ],
+      [
+        "¿Cómo divido el tiempo si visito las dos oficinas?",
+        "Empieza por los espacios cívicos de Humberstone y reserva un segundo tramo para la planta industrial de Santa Laura."
       ]
     ],
     "photoPage": "Chile_Teatro_Humberstone_1.jpg",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Chile_Teatro_Humberstone_1.jpg/960px-Chile_Teatro_Humberstone_1.jpg",
+    "image": "/nearby/humberstone.webp",
     "credit": "Pablo Trincado",
     "alt": "Teatro situado en el recinto de Humberstone",
     "license": "2.0",
     "licenseType": "by",
     "visitSource": "https://museodelsalitre.cl/tarifas/",
-    "area": "salitre"
+    "area": "salitre",
+    "about": "La visita a la antigua oficina permite leer una comunidad industrial a partir de su espacio público. Plaza y teatro servían a un poblado organizado alrededor del trabajo salitrero; hoy permiten reconstruir esa relación a pie.",
+    "observe": "Desde la plaza, mira la posición del teatro y de los edificios de servicio. Los espacios entre ellos ayudan a imaginar el recorrido diario dentro del poblado."
   },
   {
     "slug": "santa-laura",
@@ -567,6 +644,7 @@
     "route": [
       "Compra la entrada en Humberstone.",
       "Trasládate al acceso señalizado de Santa Laura y presenta el ticket.",
+      "Haz una pausa en un punto habilitado desde el que se vea la planta completa y continúa por el recorrido señalizado.",
       "Sigue el recorrido habilitado para observar la planta desde distintos ángulos."
     ],
     "faq": [
@@ -589,16 +667,22 @@
       [
         "¿Puedo entrar en las estructuras cerradas?",
         "El recorrido se realiza por las zonas que habilita el museo."
+      ],
+      [
+        "¿Qué parte de Santa Laura puedo entender en una parada corta?",
+        "Empieza por la vista de la planta desde el circuito habilitado y sigue la explicación de molienda y lixiviación en las señales del museo."
       ]
     ],
     "photoPage": "Santa_Laura.JPG",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Santa_Laura.JPG",
+    "image": "/nearby/santa-laura.webp",
     "credit": "MicroondasDelSur",
     "alt": "Planta industrial de la Oficina Salitrera Santa Laura",
     "license": "3.0",
     "licenseType": "by-sa",
     "visitSource": "https://museodelsalitre.cl/tarifas/",
-    "area": "salitre"
+    "area": "salitre",
+    "about": "Santa Laura conserva piezas que ayudan a entender la transformación del caliche antes de su expedición. La escala de la planta muestra por qué este recinto resulta complementario a la visita de la plaza y el teatro de Humberstone.",
+    "observe": "Desde el circuito habilitado, sigue la secuencia entre molienda y lixiviación tal como la indica el museo. Retrocede para captar la altura de las estructuras respecto del terreno."
   },
   {
     "slug": "catedral-de-iquique",
@@ -618,6 +702,7 @@
     "route": [
       "Sal de Plaza Prat hacia calle Tarapacá.",
       "Gira por Obispo Labbé hasta la esquina de Esmeralda.",
+      "Desde Obispo Labbé con Esmeralda, detente en la esquina opuesta para encuadrar el conjunto.",
       "Usa los cruces para ver la fachada y la torre desde la vereda opuesta."
     ],
     "faq": [
@@ -640,6 +725,10 @@
       [
         "¿Cómo se combina con el reloj?",
         "Haz ambos puntos a pie por el centro histórico."
+      ],
+      [
+        "¿Qué puedo combinar con una visita exterior?",
+        "Regresa a Plaza Prat por calles del centro y suma el teatro o el Casino Español, ambos visibles desde la plaza."
       ]
     ],
     "query": "Catedral Inmaculada Concepción de Iquique, Obispo Labbé 170, Chile",
@@ -648,7 +737,9 @@
     "credit": "Paodurang",
     "license": "3.0",
     "licenseType": "by-sa",
-    "alt": "Fachada de la Catedral de Iquique"
+    "alt": "Fachada de la Catedral de Iquique",
+    "about": "El templo de la Inmaculada Concepción forma parte del conjunto de monumentos del centro. Desde Esmeralda, el trabajo de madera y la torre permiten relacionar su silueta con otras construcciones patrimoniales de la ciudad.",
+    "observe": "Comienza en el eje de la portada y luego cambia de ángulo para distinguir el cuerpo principal y el remate de la torre."
   },
   {
     "slug": "casino-espanol-iquique",
@@ -668,6 +759,7 @@
     "route": [
       "Empieza frente a la Torre del Reloj.",
       "Acércate al borde de la plaza del lado de Baquedano.",
+      "Compara el Casino con el frente del Teatro Municipal antes de seguir por Baquedano.",
       "Mira los detalles del acceso antes de seguir hacia el paseo."
     ],
     "faq": [
@@ -690,6 +782,10 @@
       [
         "¿Qué queda cerca?",
         "La Torre del Reloj y el Paseo Baquedano."
+      ],
+      [
+        "¿La fotografía muestra una zona de acceso libre?",
+        "La imagen corresponde al interior. Consulta al establecimiento las condiciones de entrada y recorre la fachada desde la plaza."
       ]
     ],
     "query": "Casino Español de Iquique, Plaza Arturo Prat, sector Baquedano, Iquique, Chile",
@@ -698,7 +794,9 @@
     "credit": "Roberto Araya Barckhahn",
     "license": "3.0",
     "licenseType": "by-sa",
-    "alt": "Escalera y galería decorada en el interior del Casino Español de Iquique"
+    "alt": "Escalera y galería decorada en el interior del Casino Español de Iquique",
+    "about": "La sede del Casino Español forma parte del entorno histórico de Plaza Prat. La diferencia entre su ornamentación y las fachadas vecinas cuenta otra parte de la historia de las asociaciones que ocuparon el centro.",
+    "observe": "Observa el ritmo de los arcos desde la plaza. La foto del interior permite ver cómo la decoración continúa en la galería y la escalera."
   },
   {
     "slug": "iglesia-san-lorenzo-tarapaca",
@@ -718,6 +816,7 @@
     "route": [
       "Llega al pueblo de Tarapacá.",
       "Ubica la plaza y observa el campanario.",
+      "Cruza la plaza por el perímetro público y mira el conjunto sin cortar el paso hacia la iglesia.",
       "Acércate al acceso del templo solo si está habilitado."
     ],
     "faq": [
@@ -740,13 +839,19 @@
       [
         "¿Cambia el acceso durante la fiesta?",
         "Sigue la circulación y el programa anunciado para esos días."
+      ],
+      [
+        "¿Cuándo planifico una visita tranquila a la plaza?",
+        "Elige un día fuera de la fiesta y consulta el calendario parroquial si quieres pasar al interior."
       ]
     ],
     "query": "Iglesia de San Lorenzo de Tarapacá, Plaza del pueblo de Tarapacá, comuna de Huara, Chile",
     "image": "/nearby/iglesia-san-lorenzo-tarapaca.webp",
     "photoSource": "https://www.chilepatrimonios.gob.cl/ficha?doi=01PMN-1843",
     "credit": "Consejo de Monumentos Nacionales",
-    "alt": "Iglesia de San Lorenzo en el pueblo de Tarapacá"
+    "alt": "Iglesia de San Lorenzo en el pueblo de Tarapacá",
+    "about": "En el pueblo de Tarapacá, la iglesia de San Lorenzo es una referencia religiosa y espacial. La fiesta y sus bailes ocupan temporalmente la plaza y cambian el recorrido habitual alrededor del templo.",
+    "observe": "Desde la plaza, observa por separado la nave, el campanario y el espacio que deja libre la circulación de los fieles."
   },
   {
     "slug": "museo-militar-tarapaca",
@@ -766,6 +871,7 @@
     "route": [
       "Camina hacia el sur por Baquedano.",
       "Identifica la entrada del número 1396.",
+      "Al salir, vuelve hacia Baquedano y compara la fachada del inmueble con el perfil del paseo.",
       "Revisa las vitrinas y usa las cartelas para seguir la cronología."
     ],
     "faq": [
@@ -788,13 +894,19 @@
       [
         "¿Hay otro museo cerca?",
         "El Museo Regional queda en Baquedano 951."
+      ],
+      [
+        "¿Es el mismo museo que el de la corbeta?",
+        "Son dos visitas diferentes. El Museo Militar está en Baquedano 1396; la corbeta se visita en el Paseo Almirante Lynch."
       ]
     ],
     "query": "Museo Militar Tarapacá, Baquedano 1396, Iquique, Chile",
     "image": "/nearby/museo-militar-tarapaca.webp",
     "photoSource": "https://www.registromuseoschile.cl/663/w3-article-126779.html",
     "credit": "Registro de Museos de Chile",
-    "alt": "Edificio del Museo Militar Tarapacá"
+    "alt": "Edificio del Museo Militar Tarapacá",
+    "about": "El museo ordena objetos militares de Tarapacá para seguir episodios de la historia regional. Los documentos ayudan a situar las piezas dentro del relato de la campaña.",
+    "observe": "Agrupa la visita por tipos de piezas: primero cartelas y documentos, luego uniformes y objetos. Así se entiende mejor qué aporta cada vitrina."
   },
   {
     "slug": "faro-serrano",
@@ -814,6 +926,7 @@
     "route": [
       "Llega al borde público de la bahía.",
       "Orienta la vista hacia la península Serrano.",
+      "Desde el Paseo Lynch elige una visual abierta; quédate en el espacio público aunque el pin señale el recinto portuario.",
       "Continúa por el paseo portuario público."
     ],
     "faq": [
@@ -836,13 +949,19 @@
       [
         "¿Qué otra parada queda en el puerto?",
         "El antiguo Muelle de Pasajeros."
+      ],
+      [
+        "¿El enlace de mapas marca un acceso al faro?",
+        "Marca el faro como referencia geográfica. El recorrido propuesto utiliza el borde público de la bahía."
       ]
     ],
     "query": "Faro Serrano de Iquique, Península Serrano, puerto de Iquique, Chile",
     "image": "/nearby/faro-serrano.webp",
     "photoSource": "https://www.monumentos.gob.cl/monumentos/monumentos-historicos/antiguo-faro-de-iquique",
     "credit": "Consejo de Monumentos Nacionales de Chile",
-    "alt": "Fotografía de archivo del antiguo Faro Serrano de Iquique"
+    "alt": "Fotografía de archivo del antiguo Faro Serrano de Iquique",
+    "about": "El antiguo faro fue una referencia de la navegación hacia el puerto. Observarlo desde la bahía muestra para qué servía su posición en la península, separado de los edificios del centro.",
+    "observe": "Usa como referencias la bocana y el perfil rocoso de Serrano. Con zoom, identifica la torre sin confundirla con las grúas portuarias."
   },
   {
     "slug": "mall-zofri-iquique",
@@ -862,6 +981,7 @@
     "route": [
       "Llega al acceso comercial señalizado.",
       "Consulta un plano o pregunta por el módulo que buscas.",
+      "Antes de entrar en los pasillos, guarda el nombre o número del acceso donde vas a encontrarte con tu grupo.",
       "Regresa por el acceso acordado para tu transporte."
     ],
     "faq": [
@@ -884,6 +1004,10 @@
       [
         "¿Qué conviene guardar después de comprar?",
         "La boleta y las condiciones de garantía."
+      ],
+      [
+        "¿Cómo organizo una visita corta al mall?",
+        "Elige de antemano los rubros que buscas y verifica su ubicación al entrar. Reserva el último tramo para volver al acceso acordado."
       ]
     ],
     "query": "Mall ZOFRI de Iquique, Avenida Circunvalación, sector ZOFRI, Iquique, Chile",
@@ -892,7 +1016,9 @@
     "credit": "Christian Córdova",
     "license": "2.0",
     "licenseType": "by",
-    "alt": "Acceso al centro comercial Mall ZOFRI"
+    "alt": "Acceso al centro comercial Mall ZOFRI",
+    "about": "La Zona Franca le dio a Iquique una función comercial que va más allá de su historia salitrera. El mall concentra la visita de compradores en un recinto distinto del movimiento logístico y de carga.",
+    "observe": "Ubica primero el plano y los accesos; después compara módulos del mismo rubro dentro del circuito comercial."
   },
   {
     "slug": "plaza-21-de-mayo-iquique",
@@ -912,6 +1038,7 @@
     "route": [
       "Recorre Baquedano hacia el sur.",
       "Entra a la plaza desde el paseo.",
+      "Para cerrar el recorrido, mira hacia el norte por Baquedano antes de elegir el regreso hacia Plaza Prat o la costanera.",
       "Lee las placas de los monumentos y regresa por la vereda."
     ],
     "faq": [
@@ -934,6 +1061,10 @@
       [
         "¿Por dónde llego desde la torre?",
         "Sigue el Paseo Baquedano hacia el sur."
+      ],
+      [
+        "¿Se puede usar como final del paseo por el centro histórico?",
+        "Sí. Desde Plaza Prat, sigue Baquedano hasta este extremo y elige después el regreso o la salida hacia la costa."
       ]
     ],
     "query": "Plaza 21 de Mayo de Iquique, Extremo sur del Paseo Baquedano, Iquique, Chile",
@@ -942,7 +1073,9 @@
     "credit": "Evansbadboy",
     "license": "3.0",
     "licenseType": "by-sa",
-    "alt": "Plaza 21 de Mayo en el centro de Iquique"
+    "alt": "Plaza 21 de Mayo en el centro de Iquique",
+    "about": "La plaza cierra el extremo sur del paseo patrimonial. Sus monumentos llevan al espacio público la memoria del combate naval y dan un cierre distinto al que ofrece la Torre del Reloj en el extremo norte.",
+    "observe": "Lee los nombres y fechas de las placas desde los senderos. Fíjate en cómo se abre el perfil de Baquedano al llegar a la plaza."
   },
   {
     "slug": "playa-huayquique",
@@ -950,7 +1083,7 @@
     "area": "costa",
     "address": "Sector Huayquique, sur de Iquique",
     "source": "https://www.sernatur.cl/wp-content/uploads/2018/09/I-REGION-DE-TARAPACA.pdf#page=19",
-    "manager": "Capitanía de Puerto de Iquique para condiciones marítimas. Atiende la señalización del sector.",
+    "manager": "La Capitanía de Puerto de Iquique informa sobre las condiciones marítimas. Para el uso del paseo y de la playa, sigue la señalización local.",
     "intro": "Sigue la costa hacia el sur para ver la transición entre el borde urbano de Iquique y la playa de Huayquique.",
     "hours": "Recorrido diurno por el espacio público. Consulta en el lugar las condiciones marítimas.",
     "price": "Acceso libre al espacio público.",
@@ -962,6 +1095,7 @@
     "route": [
       "Llega al acceso público del sector Huayquique.",
       "Recorre el borde seco en el tramo habilitado.",
+      "Identifica el acceso de vuelta antes de bajar; sigue el tramo público si prefieres ver la playa desde arriba.",
       "Regresa al punto de llegada por el mismo acceso."
     ],
     "faq": [
@@ -984,13 +1118,19 @@
       [
         "¿Qué nombre uso en el mapa?",
         "Playa Huayquique, Iquique."
+      ],
+      [
+        "¿Qué parada ayuda a comparar ambos bordes de la ciudad?",
+        "Combina Huayquique con Playa Brava y observa cómo cambia la relación entre la costanera, los edificios y la arena."
       ]
     ],
     "query": "Playa Huayquique, Sector Huayquique, sur de Iquique, Chile",
     "image": "/nearby/playa-huayquique.webp",
     "photoSource": "https://apt-playa-huayquique.hotelsiquique.com/es/",
     "credit": "Playa Huayquique Primera Línea",
-    "alt": "Borde costero frente a Playa Huayquique"
+    "alt": "Borde costero frente a Playa Huayquique",
+    "about": "Huayquique permite ver cómo el frente urbano se va abriendo hacia la costa sur. Las diferencias de altura entre los accesos y la playa ofrecen una perspectiva distinta a la de los paseos del centro.",
+    "observe": "Desde arriba, busca la transición entre edificios, arena y mar. Si bajas por un acceso habilitado, compara cómo cambia el perfil al mirar hacia el norte."
   },
   {
     "slug": "caleta-los-verdes",
@@ -998,7 +1138,7 @@
     "area": "costa",
     "address": "Ruta 1, sector Los Verdes, comuna de Iquique",
     "source": "https://www.sernatur.cl/wp-content/uploads/2018/09/I-REGION-DE-TARAPACA.pdf#page=8",
-    "manager": "Capitanía de Puerto de Iquique para condiciones marítimas. Atiende la señalización del sector.",
+    "manager": "La Capitanía de Puerto de Iquique informa sobre las condiciones marítimas. Para el uso del paseo y de la playa, sigue la señalización local.",
     "intro": "Haz una parada en el paseo costero de Los Verdes para ver la bahía de trabajo de una caleta de pescadores.",
     "hours": "Recorrido diurno por el espacio público. Consulta en el lugar las condiciones marítimas.",
     "price": "Acceso libre al espacio público.",
@@ -1010,6 +1150,7 @@
     "route": [
       "Toma el desvío a Caleta Los Verdes.",
       "Sigue el paseo costero por el tramo peatonal.",
+      "Recorre el borde de color del paseo hasta un punto abierto hacia la bahía y vuelve por el tramo peatonal.",
       "Regresa por el paseo dejando libres los accesos de faena."
     ],
     "faq": [
@@ -1032,13 +1173,19 @@
       [
         "¿Qué pongo en el mapa?",
         "Caleta Los Verdes, comuna de Iquique."
+      ],
+      [
+        "¿Dónde puedo hacer una parada sin entrar al área de pesca?",
+        "Usa el paseo costero y sus áreas públicas. Deja libres rampas, embarques y zonas de varado."
       ]
     ],
     "query": "Caleta Los Verdes, Ruta 1, sector Los Verdes, comuna de Iquique, Chile",
     "image": "/nearby/caleta-los-verdes.webp",
     "photoSource": "https://www.cooperativa.cl/noticias/pais/region-de-tarapaca/asi-luce-la-nueva-cara-de-caleta-los-verdes-en-iquique/2020-11-06/113130.html",
     "credit": "Cooperativa",
-    "alt": "Paseo costero de Caleta Los Verdes"
+    "alt": "Paseo costero de Caleta Los Verdes",
+    "about": "Los Verdes conserva un paisaje de trabajo pesquero que convive con el paseo costero. El tramo peatonal renovado acerca la vista de la bahía sin atravesar las áreas donde se realizan faenas.",
+    "observe": "Desde el paseo, identifica los sectores de descanso y los accesos que siguen reservados para actividad pesquera. Evita acercarte a los equipos de trabajo."
   },
   {
     "slug": "playa-chanavayita",
@@ -1046,7 +1193,7 @@
     "area": "costa",
     "address": "Caleta Chanavayita, Ruta 1 al sur de Iquique",
     "source": "https://slepiquique.gob.cl/educacion-publica-iquique/estudiantes-de-escuela-caleta-chanavayita-lanzan-guia-turistica-2025/",
-    "manager": "Capitanía de Puerto de Iquique para condiciones marítimas. Atiende la señalización del sector.",
+    "manager": "La Capitanía de Puerto de Iquique informa sobre las condiciones marítimas. Para el uso del paseo y de la playa, sigue la señalización local.",
     "intro": "Entra desde Ruta 1 para ver la playa de Chanavayita, el paseo y el poblado costero que la acompaña.",
     "hours": "Recorrido diurno por el espacio público. Consulta en el lugar las condiciones marítimas.",
     "price": "Acceso libre al espacio público.",
@@ -1058,6 +1205,7 @@
     "route": [
       "Entra a Chanavayita por el acceso desde Ruta 1.",
       "Ubica el letrero del paseo costero.",
+      "Desde el letrero, sigue el paseo hacia un punto despejado y vuelve por la misma zona peatonal.",
       "Continúa por la zona peatonal y regresa al acceso."
     ],
     "faq": [
@@ -1080,21 +1228,27 @@
       [
         "¿Cómo decido si puedo entrar al agua?",
         "Consulta las condiciones y la señalización local."
+      ],
+      [
+        "¿Es razonable hacer Chanavayita en la misma salida que Los Verdes?",
+        "Ambas están al sur por Ruta 1. Haz paradas separadas en sus accesos señalizados y reserva margen para el regreso."
       ]
     ],
     "query": "Playa Chanavayita, Caleta Chanavayita, Ruta 1 al sur de Iquique, Chile",
     "image": "/nearby/playa-chanavayita.webp",
     "photoSource": "https://www.meteored.cl/noticias/actualidad/la-joya-escondida-del-norte-de-chile-con-playas-tranquilas-y-sabor-costero-a-solo-minutos-de-iquique.html",
     "credit": "Meteored",
-    "alt": "Letrero y paseo de la playa de Chanavayita"
+    "alt": "Letrero y paseo de la playa de Chanavayita",
+    "about": "En esta caleta habitada el paseo funciona como punto de encuentro junto a la playa. La guía elaborada por la escuela local ayuda a leer el lugar como un poblado costero con vida propia.",
+    "observe": "Usa el letrero para ubicar el tramo peatonal y mira hacia el mar para entender la posición de la playa respecto de las viviendas."
   },
   {
     "slug": "santuario-de-la-tirana",
     "name": "Santuario de Nuestra Señora del Carmen de La Tirana",
     "area": "pampa",
     "address": "Plaza de La Tirana, comuna de Pozo Almonte",
-    "source": "https://www.sfgp.gob.cl/unidad-de-fomento-del-patrimonio/publicaciones/espacios-patrimoniales-autonomia-e-inventiva-en-dos",
-    "manager": "Para el acceso al templo y el calendario litúrgico, consulta al Santuario de La Tirana.",
+    "source": "https://www.iglesiadeiquique.cl/nuestra-se%C3%B1ora-del-carmen-de-la-tirana",
+    "manager": "El Santuario de Nuestra Señora del Carmen forma parte de la Diócesis de Iquique. El equipo del santuario informa sobre el culto y el acceso al templo.",
     "intro": "La plaza y la fachada del santuario dan escala al espacio donde se reúnen los bailes religiosos de La Tirana.",
     "hours": "Exterior visible desde la plaza. Consulta el horario de culto para entrar.",
     "price": "Vista exterior gratuita.",
@@ -1106,6 +1260,7 @@
     "route": [
       "Llega al pueblo de La Tirana.",
       "Acércate a la plaza por una calle habilitada.",
+      "Antes de acercarte a la entrada, revisa si hay un sector reservado para los bailes o la circulación de peregrinos.",
       "Observa el templo y consulta allí por el ingreso."
     ],
     "faq": [
@@ -1128,6 +1283,10 @@
       [
         "¿Qué puedo ver desde la plaza?",
         "La fachada y las torres del santuario."
+      ],
+      [
+        "¿Cómo evito cruzarme con la procesión si voy durante la fiesta?",
+        "Consulta el programa y sigue los desvíos peatonales. Para fotografiar, busca un punto lateral sin bloquear el paso."
       ]
     ],
     "query": "Santuario de Nuestra Señora del Carmen de La Tirana, Plaza de La Tirana, comuna de Pozo Almonte, Chile",
@@ -1136,7 +1295,9 @@
     "credit": "Cuidro",
     "license": "4.0",
     "licenseType": "by-sa",
-    "alt": "Santuario de La Tirana frente a la plaza"
+    "alt": "Santuario de La Tirana frente a la plaza",
+    "about": "El santuario dedicado a la Virgen del Carmen organiza el centro del pueblo. En julio, el mismo espacio funciona como punto de encuentro para devotos, músicos y agrupaciones de bailes religiosos.",
+    "observe": "Desde la plaza, localiza las dos torres y la portada central. Observa dónde se abre el espacio que recibe a los grupos durante la fiesta."
   },
   {
     "slug": "geoglifos-de-pintados",
@@ -1156,6 +1317,7 @@
     "route": [
       "Confirma el ingreso en Pases Parques antes de salir.",
       "Entra por el acceso señalizado de Pintados.",
+      "Usa la señalización del primer mirador para identificar el panel de referencia antes de avanzar.",
       "Recorre los miradores habilitados sin pisar la ladera."
     ],
     "faq": [
@@ -1178,6 +1340,10 @@
       [
         "¿Qué ayuda a distinguir los paneles?",
         "Binoculares o zoom desde los miradores."
+      ],
+      [
+        "¿Conviene recorrer Pintados y Cerro Unita como si fueran un solo sitio?",
+        "Son conjuntos arqueológicos separados. Organiza el acceso a Pintados por Pases Parques y consulta por separado el acceso a Cerro Unita."
       ]
     ],
     "query": "Geoglifos de Pintados, Sector Geoglifos de Pintados, Reserva Nacional Pampa del Tamarugal, Pozo Almonte, Chile",
@@ -1187,7 +1353,9 @@
     "license": "2.0",
     "licenseType": "by",
     "alt": "Geoglifos sobre los cerros de Pintados",
-    "visitSource": "https://www.pasesparques.cl/es/pozo-almonte-589/reserva-nacional-pampa-del-tamarugal-3436"
+    "visitSource": "https://www.pasesparques.cl/es/pozo-almonte-589/reserva-nacional-pampa-del-tamarugal-3436",
+    "about": "Los paneles de Pintados dan una lectura amplia del antiguo uso de la pampa. La visita está organizada desde el suelo, donde se pueden comparar varias composiciones sin pisar la ladera.",
+    "observe": "Ubica primero las figuras de mayor tamaño; después busca los motivos geométricos entre ellas. El zoom ayuda a comparar formas desde el circuito."
   },
   {
     "slug": "gigante-de-tarapaca",
@@ -1207,6 +1375,7 @@
     "route": [
       "Infórmate sobre el acceso antes de salir de Huara.",
       "Llega por el desvío señalizado si está habilitado.",
+      "Si el circuito está abierto, detente únicamente en el punto autorizado y evita acercarte a los cierres.",
       "Observa desde el área de visitantes y vuelve por el camino autorizado."
     ],
     "faq": [
@@ -1229,6 +1398,10 @@
       [
         "¿Qué llevo para verlo mejor?",
         "Binoculares o cámara con zoom."
+      ],
+      [
+        "¿Cómo obtengo un encuadre más cercano sin acercarme al geoglifo?",
+        "Usa el zoom desde el área delimitada. Conserva una toma amplia para mostrar la posición de la figura en Cerro Unita."
       ]
     ],
     "query": "Gigante de Tarapacá, Cerro Unita, sector de Ruta 15-CH, comuna de Huara, Chile",
@@ -1237,7 +1410,9 @@
     "credit": "Emilio Erazo-Fischer",
     "license": "2.0",
     "licenseType": "by-sa",
-    "alt": "Geoglifo del Gigante de Tarapacá en Cerro Unita"
+    "alt": "Geoglifo del Gigante de Tarapacá en Cerro Unita",
+    "about": "La figura humana de Cerro Unita forma parte de un conjunto arqueológico de la pampa. La escala del dibujo se entiende al mirarlo desde el plano con parte de la ladera todavía en el campo visual.",
+    "observe": "Busca los trazos que rodean la cabeza sin perder de vista el contorno de la figura. Mira también las formas próximas desde el sector delimitado para visitantes."
   },
   {
     "slug": "iglesia-san-andres-de-pica",
@@ -1257,6 +1432,7 @@
     "route": [
       "Llega a la plaza de Pica.",
       "Observa la fachada desde el espacio peatonal de la plaza.",
+      "Da una vuelta corta por la plaza para encontrar un ángulo lateral del edificio antes de volver al acceso.",
       "Consulta el acceso si quieres recorrer el interior."
     ],
     "faq": [
@@ -1279,6 +1455,10 @@
       [
         "¿Con qué visita se combina?",
         "Con la Cocha Resbaladero o el pueblo de Matilla."
+      ],
+      [
+        "¿Cuál parada del oasis conviene hacer primero?",
+        "Si quieres consultar el horario del templo, empieza en la plaza de Pica y deja la Cocha Resbaladero para un segundo tramo."
       ]
     ],
     "query": "Iglesia de San Andrés de Pica, Plaza de Pica, comuna de Pica, Tarapacá, Chile",
@@ -1287,7 +1467,9 @@
     "credit": "The Guru",
     "license": "4.0",
     "licenseType": "by-sa",
-    "alt": "Iglesia de San Andrés de Pica"
+    "alt": "Iglesia de San Andrés de Pica",
+    "about": "La parroquia de San Andrés es una referencia del antiguo poblado del oasis. Su ubicación frente al espacio público permite leer la relación entre plaza, templo y calles centrales.",
+    "observe": "Desde el frente, compara las dos torres y el acceso principal. En diagonal, distingue la profundidad del volumen detrás de la fachada."
   },
   {
     "slug": "cocha-resbaladero",
@@ -1307,6 +1489,7 @@
     "route": [
       "Consulta el horario municipal.",
       "Llega a la entrada del recinto Resbaladero.",
+      "Al entrar, identifica el área seca de circulación y el punto por el que volverás a la salida.",
       "Recorre las áreas habilitadas según la señalización del día."
     ],
     "faq": [
@@ -1329,6 +1512,10 @@
       [
         "¿Qué visita puedo sumar antes?",
         "La iglesia de San Andrés, junto a la plaza de Pica."
+      ],
+      [
+        "¿Qué hago si el día coincide con mantención?",
+        "Revisa el calendario municipal antes de salir. Si el recinto está cerrado, puedes recorrer la plaza y la iglesia de San Andrés."
       ]
     ],
     "query": "Cocha Resbaladero de Pica, Sector Resbaladero, Pica, Tarapacá, Chile",
@@ -1337,7 +1524,9 @@
     "credit": "Juan Villalobos",
     "license": "4.0",
     "licenseType": "by-sa",
-    "alt": "Cocha Resbaladero en el oasis de Pica"
+    "alt": "Cocha Resbaladero en el oasis de Pica",
+    "about": "En Pica, el agua permite entender el contraste entre el oasis y el desierto. En el recinto, las pozas y el borde de roca dan una escala concreta a ese paisaje.",
+    "observe": "Observa desde una superficie seca cómo la pared rocosa delimita el agua. El reflejo muestra mejor la forma del recinto cuando la superficie está tranquila."
   },
   {
     "slug": "iglesia-y-campanario-de-matilla",
@@ -1357,6 +1546,7 @@
     "route": [
       "Llega a Matilla desde Pica.",
       "Acércate a la plaza y observa iglesia y campanario.",
+      "Después de fotografiar el conjunto, localiza el camino público hacia el Lagar de Matilla.",
       "Continúa al lagar histórico siguiendo las calles públicas."
     ],
     "faq": [
@@ -1379,13 +1569,19 @@
       [
         "¿Qué parada queda cerca?",
         "El Lagar de Matilla."
+      ],
+      [
+        "¿Se cuenta el campanario como una visita distinta?",
+        "La iglesia y el campanario forman el mismo conjunto; la parada independiente más próxima de este recorrido es el lagar."
       ]
     ],
     "query": "Iglesia y Campanario de Matilla, Plaza del pueblo de Matilla, comuna de Pica, Chile",
     "image": "/nearby/iglesia-y-campanario-de-matilla.webp",
     "photoSource": "https://www.chilepatrimonios.gob.cl/ficha?doi=03FTP-27027",
     "credit": "Consejo de Monumentos Nacionales",
-    "alt": "Iglesia y campanario de Matilla"
+    "alt": "Iglesia y campanario de Matilla",
+    "about": "Iglesia y campanario forman un conjunto patrimonial en el centro del oasis. Su relación con la plaza permite observar cómo se abre el espacio público antes de continuar al lagar.",
+    "observe": "Sigue con la vista el encuentro de la torre con el volumen bajo del templo. Cambia de lado en la plaza para ver la separación entre ambos."
   },
   {
     "slug": "lagar-de-matilla",
@@ -1405,6 +1601,7 @@
     "route": [
       "Ubica la plaza de Matilla.",
       "Sigue hacia el lagar por las calles públicas.",
+      "Sitúate frente al acceso para ver la señal del recinto antes de preguntar por la visita interior.",
       "Comprueba en la entrada las condiciones de visita antes de pasar."
     ],
     "faq": [
@@ -1427,13 +1624,19 @@
       [
         "¿Qué otra visita hago a pie?",
         "La iglesia y el campanario de Matilla."
+      ],
+      [
+        "¿Qué sentido tiene combinarlo con la iglesia de Matilla?",
+        "La plaza y la iglesia muestran el centro cívico y religioso; el lagar muestra una actividad productiva del mismo poblado."
       ]
     ],
     "query": "Lagar de Matilla, Casco histórico de Matilla, comuna de Pica, Chile",
     "image": "/nearby/lagar-de-matilla.webp",
     "photoSource": "https://www.monumentos.gob.cl/monumentos/monumentos-historicos/lagar-de-matilla",
     "credit": "Consejo de Monumentos Nacionales",
-    "alt": "Recinto del Lagar de Matilla"
+    "alt": "Recinto del Lagar de Matilla",
+    "about": "El lagar remite a la producción de vino en el oasis y al uso agrícola del agua en un entorno desértico. El valor del recinto está en cómo se organizaban el prensado y el almacenamiento en espacios próximos.",
+    "observe": "Si el interior está abierto, distingue la función de la prensa de la de las tinajas. Desde la calle se aprecian los muros y la escala del conjunto."
   },
   {
     "slug": "teatro-municipal-de-pisagua",
@@ -1453,6 +1656,7 @@
     "route": [
       "Toma el acceso señalizado hacia el pueblo de Pisagua.",
       "Ubica el teatro y observa su fachada desde la calle.",
+      "Antes de volver a Ruta 5, da una vuelta breve por una calle pública del casco histórico para situar el teatro en el antiguo puerto.",
       "Continúa por los tramos públicos del casco histórico."
     ],
     "faq": [
@@ -1475,6 +1679,10 @@
       [
         "¿Cómo llego desde Iquique?",
         "Sal hacia el norte por Ruta 5 y toma el desvío señalizado a Pisagua."
+      ],
+      [
+        "¿Cómo encaja Pisagua en un itinerario desde Iquique?",
+        "Dedica un tramo aparte a la costa norte. El desvío a Pisagua y el descenso al pueblo hacen que sea una salida diferente a las oficinas salitreras."
       ]
     ],
     "query": "Teatro Municipal de Pisagua, Casco histórico de Pisagua, comuna de Huara, Chile",
@@ -1483,6 +1691,8 @@
     "credit": "Stgozuniga",
     "alt": "Teatro Municipal de Pisagua",
     "license": "3.0",
-    "licenseType": "by-sa"
+    "licenseType": "by-sa",
+    "about": "La presencia de un teatro en el antiguo puerto habla de la vida urbana que acompañó al ciclo salitrero. El inmueble histórico permite leer esa etapa al lado de la vivienda y del borde marítimo.",
+    "observe": "Desde una esquina pública, compara la altura del cuerpo teatral con las construcciones cercanas. En la fotografía se distinguen los volúmenes de fachada y la estructura lateral."
   }
 ]
