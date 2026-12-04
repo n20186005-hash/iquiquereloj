@@ -219,12 +219,12 @@
       {
         "id": "history",
         "title": "Orígenes (1877)",
-        "content": "La Torre del Reloj se construyó en 1877, en plena fiebre del salitre, cuando Iquique era el principal puerto de exportación de nitrato de Chile y una de las ciudades más prósperas del Pacífico sur. Se inauguró en 1879 como reloj público y ornamento del paseo cívico, y en 1884 fue instalada en el centro de la Plaza Arturo Prat (entonces Plaza Prat), donde hoy se levanta. En el desierto la madera escaseaba; por eso se importó pino de Oregón (Oregon pine) en los barcos que venían cargados de salitre. Su estilo morisco reflejaba la moda exótica y elegante de la élite salitrera."
+        "content": "La Torre del Reloj se construyó en 1877, en plena fiebre del salitre, cuando Iquique era uno de los principales puertos de exportación de salitre del Pacífico y una de las ciudades más prósperas del Pacífico sur. Se inauguró en 1879 como reloj público y ornamento del paseo cívico, y en 1889 fue instalada en el centro de la Plaza Arturo Prat (entonces Plaza Prat), donde hoy se levanta. En el desierto la madera escaseaba; por eso se importó pino de Oregón (Oregon pine) en los barcos que venían cargados de salitre. Su estilo morisco reflejaba la moda exótica y elegante de la élite salitrera."
       },
       {
         "id": "meaning",
         "title": "¿Por qué aquí?",
-        "content": "En 1884 la torre se instaló en el centro de la Plaza Arturo Prat porque el casco histórico era el corazón social y comercial de Iquique. Desde allí, la gente regulaba su día con el reloj público y la plaza se convertía en el escenario de la vida ciudadana: paseos, encuentros y celebraciones. Simbólicamente, la torre de madera es el contraste perfecto entre el desierto de Atacama y la ambición cosmopolita del puerto salitrero."
+        "content": "En 1889 la torre se instaló en el centro de la Plaza Arturo Prat porque el casco histórico era el corazón social y comercial de Iquique. Desde allí, la gente regulaba su día con el reloj público y la plaza se convertía en el escenario de la vida ciudadana: paseos, encuentros y celebraciones. Simbólicamente, la torre de madera es el contraste perfecto entre el desierto de Atacama y la ambición cosmopolita del puerto salitrero."
       },
       {
         "id": "legend",
@@ -267,7 +267,7 @@
     "timeline": [
       { "year": "1877", "text": "Se construye la Torre del Reloj en Iquique, durante el auge del salitre, con pino de Oregón traído por mar." },
       { "year": "1879", "text": "La torre se inaugura como reloj público y ornamento del paseo cívico." },
-      { "year": "1884", "text": "Se instala en el centro de la Plaza Arturo Prat (entonces Plaza Prat), su ubicación actual." },
+      { "year": "1889", "text": "Se instala en el centro de la Plaza Arturo Prat (entonces Plaza Prat), su ubicación actual." },
       { "year": "1987", "text": "Es declarada Monumento Histórico de Chile por el Consejo de Monumentos Nacionales." }
     ]
   },

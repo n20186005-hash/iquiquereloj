@@ -11,7 +11,8 @@ const currentPath = Astro.url.pathname;
 const pageSeg = Astro.url.pathname.split('/').filter(Boolean).slice(1).join('/');
 const nearbyLanguages: readonly string[] | undefined = Astro.props.nearbyLanguages;
 const switchTo = (l: string) => pageSeg && (!nearbyLanguages || nearbyLanguages.includes(l)) ? `/${l}/${pageSeg}/` : `/${l}/`;
-const switchLabel = (l: string) => nearbyLanguages && !nearbyLanguages.includes(l) ? `${languages[l]} · Inicio` : languages[l];
+const homeLabels: Record<string, string> = { es: 'Inicio', en: 'Home', zh: '首页', arn: 'Inicio' };
+const switchLabel = (l: string) => nearbyLanguages && !nearbyLanguages.includes(l) ? `${languages[l]} · ${homeLabels[l]}` : languages[l];
 ---
 
 <header class="sticky top-0 z-50 backdrop-blur" style="background: color-mix(in srgb, var(--bg-primary) 85%, transparent); border-bottom: 1px solid var(--border-color);">
@@ -46,7 +47,7 @@ const switchLabel = (l: string) => nearbyLanguages && !nearbyLanguages.includes(
         </button>
         <div class="hidden absolute right-0 mt-2 w-40 rounded-xl border bg-[var(--card-bg)] shadow-lg overflow-hidden" style="border-color: var(--border-color);" data-lang-dropdown>
           {languagesList.map((l) => (
-            <a href={switchTo(l)} class="block px-4 py-2 text-sm hover:bg-white/10" style="color: var(--text-primary);">
+            <a href={switchTo(l)} hreflang={l} class="block px-4 py-2 text-sm hover:bg-white/10" style="color: var(--text-primary);">
               {switchLabel(l)}
             </a>
           ))}
@@ -78,7 +79,7 @@ const switchLabel = (l: string) => nearbyLanguages && !nearbyLanguages.includes(
       <p class="text-xs uppercase tracking-[0.18em] mb-3" style="color: var(--text-muted);">{common.changeLanguage}</p>
       <div class="grid grid-cols-2 gap-2">
         {languagesList.map((l) => (
-          <a href={switchTo(l)} class="rounded-lg px-3 py-2 text-sm border hover:opacity-80" style="border-color: var(--border-color); color: var(--text-primary);">
+          <a href={switchTo(l)} hreflang={l} class="rounded-lg px-3 py-2 text-sm border hover:opacity-80" style="border-color: var(--border-color); color: var(--text-primary);">
             {switchLabel(l)}
           </a>
         ))}
