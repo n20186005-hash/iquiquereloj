@@ -481,13 +481,193 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/caleta-los-verdes/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/caleta-los-verdes/" />
   </url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/playa-chanavayita/</loc></url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/santuario-de-la-tirana/</loc></url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/geoglifos-de-pintados/</loc></url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/gigante-de-tarapaca/</loc></url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/iglesia-san-andres-de-pica/</loc></url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/cocha-resbaladero/</loc></url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/iglesia-y-campanario-de-matilla/</loc></url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/lagar-de-matilla/</loc></url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/teatro-municipal-de-pisagua/</loc></url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/playa-chanavayita/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/playa-chanavayita/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/playa-chanavayita/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/playa-chanavayita/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/playa-chanavayita/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/playa-chanavayita/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/playa-chanavayita/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/playa-chanavayita/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/playa-chanavayita/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/playa-chanavayita/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/playa-chanavayita/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/playa-chanavayita/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/playa-chanavayita/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/playa-chanavayita/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/playa-chanavayita/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/santuario-de-la-tirana/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/santuario-de-la-tirana/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/santuario-de-la-tirana/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/santuario-de-la-tirana/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/santuario-de-la-tirana/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/santuario-de-la-tirana/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/santuario-de-la-tirana/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/santuario-de-la-tirana/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/santuario-de-la-tirana/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/santuario-de-la-tirana/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/santuario-de-la-tirana/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/santuario-de-la-tirana/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/santuario-de-la-tirana/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/santuario-de-la-tirana/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/santuario-de-la-tirana/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/geoglifos-de-pintados/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/geoglifos-de-pintados/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/geoglifos-de-pintados/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/geoglifos-de-pintados/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/geoglifos-de-pintados/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/geoglifos-de-pintados/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/geoglifos-de-pintados/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/geoglifos-de-pintados/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/geoglifos-de-pintados/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/geoglifos-de-pintados/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/geoglifos-de-pintados/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/geoglifos-de-pintados/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/geoglifos-de-pintados/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/geoglifos-de-pintados/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/geoglifos-de-pintados/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/gigante-de-tarapaca/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/gigante-de-tarapaca/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/gigante-de-tarapaca/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/gigante-de-tarapaca/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/gigante-de-tarapaca/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/gigante-de-tarapaca/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/gigante-de-tarapaca/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/gigante-de-tarapaca/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/gigante-de-tarapaca/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/gigante-de-tarapaca/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/gigante-de-tarapaca/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/gigante-de-tarapaca/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/gigante-de-tarapaca/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/gigante-de-tarapaca/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/gigante-de-tarapaca/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/iglesia-san-andres-de-pica/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/iglesia-san-andres-de-pica/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/iglesia-san-andres-de-pica/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/iglesia-san-andres-de-pica/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/iglesia-san-andres-de-pica/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/iglesia-san-andres-de-pica/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/iglesia-san-andres-de-pica/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/iglesia-san-andres-de-pica/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/iglesia-san-andres-de-pica/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/iglesia-san-andres-de-pica/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/iglesia-san-andres-de-pica/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/iglesia-san-andres-de-pica/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/iglesia-san-andres-de-pica/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/iglesia-san-andres-de-pica/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/iglesia-san-andres-de-pica/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/cocha-resbaladero/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/cocha-resbaladero/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/cocha-resbaladero/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/cocha-resbaladero/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/cocha-resbaladero/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/cocha-resbaladero/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/cocha-resbaladero/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/cocha-resbaladero/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/cocha-resbaladero/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/cocha-resbaladero/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/cocha-resbaladero/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/cocha-resbaladero/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/cocha-resbaladero/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/cocha-resbaladero/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/cocha-resbaladero/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/iglesia-y-campanario-de-matilla/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/iglesia-y-campanario-de-matilla/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/iglesia-y-campanario-de-matilla/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/iglesia-y-campanario-de-matilla/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/iglesia-y-campanario-de-matilla/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/iglesia-y-campanario-de-matilla/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/iglesia-y-campanario-de-matilla/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/iglesia-y-campanario-de-matilla/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/iglesia-y-campanario-de-matilla/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/iglesia-y-campanario-de-matilla/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/iglesia-y-campanario-de-matilla/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/iglesia-y-campanario-de-matilla/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/iglesia-y-campanario-de-matilla/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/iglesia-y-campanario-de-matilla/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/iglesia-y-campanario-de-matilla/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/lagar-de-matilla/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/lagar-de-matilla/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/lagar-de-matilla/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/lagar-de-matilla/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/lagar-de-matilla/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/lagar-de-matilla/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/lagar-de-matilla/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/lagar-de-matilla/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/lagar-de-matilla/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/lagar-de-matilla/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/lagar-de-matilla/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/lagar-de-matilla/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/lagar-de-matilla/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/lagar-de-matilla/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/lagar-de-matilla/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/teatro-municipal-de-pisagua/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/teatro-municipal-de-pisagua/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/teatro-municipal-de-pisagua/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/teatro-municipal-de-pisagua/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/teatro-municipal-de-pisagua/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/teatro-municipal-de-pisagua/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/teatro-municipal-de-pisagua/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/teatro-municipal-de-pisagua/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/teatro-municipal-de-pisagua/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/teatro-municipal-de-pisagua/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/teatro-municipal-de-pisagua/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/teatro-municipal-de-pisagua/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/teatro-municipal-de-pisagua/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/teatro-municipal-de-pisagua/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/teatro-municipal-de-pisagua/" />
+  </url>
 </urlset>

@@ -1237,5 +1237,536 @@
         "Check the opening times of the restaurant you choose, particularly outside lunch hours."
       ]
     ]
+  },
+  {
+    "slug": "playa-chanavayita",
+    "name": "Chanavayita Beach",
+    "intro": "Turn off Route 1 for Chanavayita’s beach, promenade and coastal village.",
+    "manager": "The Iquique Harbour Master’s Office provides updates on sea conditions. Follow local signs when using the promenade and beach.",
+    "hours": "Visit public areas by day and check sea conditions on site.",
+    "price": "Public areas are free to access.",
+    "transport": "Follow Route 1 south from Iquique to the Chanavayita turnoff. The village sign marks the promenade.",
+    "history": "Chanavayita is a working coastal village with shops and neighbourhood gathering places next to the beach. A visitor guide produced by the local school describes the village’s ties to the sea.",
+    "tips": "Carry water, plan your return and keep vehicles off the sand and out of working areas.",
+    "photoTip": "Frame the village sign and the bay together from the promenade.",
+    "stay": "Base yourself in Iquique for a day visiting the villages to the south.",
+    "alt": "Chanavayita Beach sign and promenade",
+    "about": "The promenade is a village meeting place beside the beach. The local school’s guide shows how residents use this stretch of coast.",
+    "observe": "Locate the pedestrian path at the sign and look seawards to see how the beach sits relative to the houses.",
+    "duration": "30–45 minutes for the promenade and a stop overlooking the beach",
+    "surface": "Pedestrian promenade in a coastal village",
+    "advisory": "Park in designated spaces outside the beach and carry water for the return.",
+    "route": [
+      "Enter Chanavayita from Route 1.",
+      "Find the sign on the seafront promenade.",
+      "Follow the promenade to a clear viewpoint and retrace the pedestrian section.",
+      "Stay in the pedestrian area on your way back to the village entrance."
+    ],
+    "faq": [
+      [
+        "Is the beach in the city of Iquique?",
+        "It is in the commune of Iquique, south of the urban area, in Chanavayita village."
+      ],
+      [
+        "Which road leads there?",
+        "Take Route 1 southbound."
+      ],
+      [
+        "Where can I take a recognisable photo?",
+        "Use the village sign on the promenade."
+      ],
+      [
+        "Can I park on the sand?",
+        "Use marked spaces off the beach."
+      ],
+      [
+        "How do I decide whether to enter the water?",
+        "Check sea conditions and local signs."
+      ],
+      [
+        "Can I visit Los Verdes on the same outing?",
+        "Both villages lie south along Route 1. Use their separate signposted turnoffs and leave time for the return."
+      ],
+      [
+        "How do I find the pedestrian stretch?",
+        "Look for the Chanavayita sign and follow the path along the beach."
+      ],
+      [
+        "How should I plan the two stops together?",
+        "Plan both stops from Route 1 and budget enough time to drive back to Iquique."
+      ]
+    ]
+  },
+  {
+    "slug": "santuario-de-la-tirana",
+    "name": "Sanctuary of Our Lady of Mount Carmel, La Tirana",
+    "intro": "The square and sanctuary façade frame the space where La Tirana’s religious dance groups gather.",
+    "manager": "The sanctuary belongs to the Diocese of Iquique. Sanctuary staff provide information on services and entry.",
+    "hours": "View the exterior from the square. Check service times before entering.",
+    "price": "Free exterior viewing.",
+    "transport": "From Pozo Almonte take the signposted turnoff to La Tirana and head to the village square.",
+    "history": "The sanctuary is dedicated to Our Lady of Mount Carmel. Pilgrims and religious dance groups gather in the square during the July festival.",
+    "tips": "During the festival keep entrances clear and use the pedestrian routes designated by organisers.",
+    "photoTip": "Photograph from across the square and leave room for both towers.",
+    "stay": "Use Iquique as a base for a day trip into the pampa.",
+    "alt": "La Tirana sanctuary facing the village square",
+    "about": "The sanctuary anchors the village centre. In July, the space around it becomes a meeting point for worshippers, musicians and religious dancers.",
+    "observe": "From the square, find the two towers and the central portal. Look for the open area where groups gather during the festival.",
+    "duration": "20–35 minutes for the square and exterior outside services",
+    "surface": "Village square and streets of La Tirana",
+    "advisory": "Check July’s programme and respect the routes used by pilgrims and dance groups.",
+    "route": [
+      "Arrive in the village of La Tirana.",
+      "Approach the square along an open street.",
+      "Check for areas reserved for dancers or pilgrims before nearing the entrance.",
+      "View the sanctuary and ask at the site about entry."
+    ],
+    "faq": [
+      [
+        "Who is the sanctuary dedicated to?",
+        "Our Lady of Mount Carmel."
+      ],
+      [
+        "When is the main festival?",
+        "In July, around the 16th."
+      ],
+      [
+        "Where is it?",
+        "On La Tirana’s square in the commune of Pozo Almonte."
+      ],
+      [
+        "What should I do if there is a procession?",
+        "Keep clear of the procession route and follow the organisers’ instructions."
+      ],
+      [
+        "What can I see from the square?",
+        "The sanctuary façade and towers."
+      ],
+      [
+        "How can I avoid crossing a procession during the festival?",
+        "Use the programme and pedestrian diversions. Find a spot to the side for photographs."
+      ],
+      [
+        "Where can I wait during Mass?",
+        "Wait in the square, keep the entrance clear and ask about visiting afterwards."
+      ],
+      [
+        "Where can I fit both towers in a single photo?",
+        "Step back across the square to include both towers and the central portal."
+      ]
+    ]
+  },
+  {
+    "slug": "geoglifos-de-pintados",
+    "name": "Pintados Geoglyphs",
+    "intro": "Follow the visitor circuit to see geometric, animal and human figures on the Pintados hillside.",
+    "manager": "Chile’s National Forestry Corporation (CONAF) oversees the site. Consult Pases Parques for entry arrangements.",
+    "hours": "Consult Pases Parques for opening days, hours and last entry.",
+    "price": "See Pases Parques for current admission prices for this sector.",
+    "transport": "From Pozo Almonte take Route 5 south to the signposted Pintados Geoglyphs entrance.",
+    "history": "The drawings are arranged in panels across the reserve’s hillside. Compare how their scale and shapes change from one panel to the next.",
+    "tips": "Bring water and sun protection, and stay on authorised paths and viewpoints.",
+    "photoTip": "Use zoom at the viewpoints, and take a wide shot to show the setting of the hillside.",
+    "stay": "Use Iquique as a base for a day trip into the pampa.",
+    "alt": "Geoglyphs on the Pintados hills",
+    "about": "The panels offer a view of how people once used the pampa. At ground level the circuit lets you compare several compositions while preserving the slope.",
+    "observe": "Find the largest figures first and then pick out the geometric designs between them. Use zoom to compare shapes from the circuit.",
+    "duration": "Allow roughly 60–90 minutes depending on the open circuit.",
+    "surface": "Signposted paths and viewpoints in the reserve",
+    "advisory": "Carry water, wear a hat and stay on the circuit. Check last entry through Pases Parques.",
+    "route": [
+      "Check Pases Parques before setting out.",
+      "Enter at the signposted Pintados access.",
+      "Use the signs at the first viewpoint to identify the reference panel before continuing.",
+      "Continue through the designated viewpoints and keep off the hillside."
+    ],
+    "faq": [
+      [
+        "Where do I check opening times?",
+        "Use the Pintados Geoglyphs listing for the reserve on Pases Parques."
+      ],
+      [
+        "Can visitors climb the slope?",
+        "View the figures from the authorised circuit."
+      ],
+      [
+        "What kinds of figures are there?",
+        "The panels include human, animal and geometric designs."
+      ],
+      [
+        "How do I get there from Pozo Almonte?",
+        "Take Route 5 south and follow the signs for the entrance."
+      ],
+      [
+        "What helps make out the panels?",
+        "Bring binoculars or use zoom from the viewpoints."
+      ],
+      [
+        "Can I visit Pintados and Cerro Unita as one site?",
+        "They are separate archaeological sites. Arrange Pintados entry through Pases Parques and check Cerro Unita access separately."
+      ],
+      [
+        "What if I have little time?",
+        "Check last entry and focus on viewpoints along the circuit open that day."
+      ],
+      [
+        "Does this entrance lead to Cerro Unita?",
+        "Pintados is a sector of the Pampa del Tamarugal reserve. Cerro Unita has a separate access road."
+      ]
+    ]
+  },
+  {
+    "slug": "gigante-de-tarapaca",
+    "name": "Giant of Tarapacá",
+    "intro": "Look for the human figure on Cerro Unita from the visitor area. Against the slope, you can trace its silhouette and the lines radiating from its head.",
+    "manager": "The Ministry of National Assets oversees the state-owned land, and the National Monuments Council is responsible for archaeological protection.",
+    "hours": "Check access arrangements and local notices before leaving. View the figure from within the marked area.",
+    "price": "Check visitor access arrangements before travelling.",
+    "transport": "From Huara take Route 15-CH inland and use only the open, signposted access.",
+    "history": "The Giant, also called Tunupa, belongs to the pre-Hispanic archaeological complex on Cerro Unita. Its scale is clear from level ground when you keep part of the hillside in view.",
+    "tips": "Stay within the visitor boundary. Keep off the slope and behind the fence to protect the fragile surface supporting the geoglyphs.",
+    "photoTip": "Use zoom from the designated area and leave room in the frame for some of the slope.",
+    "stay": "Base yourself in Iquique for a day trip to the pampa.",
+    "alt": "Giant of Tarapacá geoglyph on Cerro Unita",
+    "about": "The human figure belongs to a wider archaeological group in the pampa. Looking from level ground with the slope in view puts the figure into scale.",
+    "observe": "Follow the lines around the head while keeping the outline in view. Look for nearby shapes from the marked visitor area.",
+    "duration": "20–35 minutes for viewing when the visitor area is open",
+    "surface": "Marked visitor area at the foot of an archaeological hillside",
+    "advisory": "Remain in the authorised area and keep clear of closures, slopes and unmarked ground.",
+    "route": [
+      "Check access before leaving Huara.",
+      "Follow the marked turnoff when it is open.",
+      "If the circuit is open, stop at the designated point and keep away from barriers.",
+      "View the figure from the visitor area and return by the designated road."
+    ],
+    "faq": [
+      [
+        "Where is it?",
+        "On Cerro Unita in the commune of Huara."
+      ],
+      [
+        "What does the figure depict?",
+        "A human figure with lines radiating around the head."
+      ],
+      [
+        "Can I climb the slope?",
+        "Stay within the marked visitor area."
+      ],
+      [
+        "Does it have another name?",
+        "It is also known as the Atacama Giant or Tunupa."
+      ],
+      [
+        "What should I bring for a better view?",
+        "Binoculars or a camera with zoom."
+      ],
+      [
+        "How can I get a closer image while keeping my distance?",
+        "Use zoom from the marked area and keep one wide shot to show where the figure sits on Cerro Unita."
+      ],
+      [
+        "Can I photograph from the main road?",
+        "Use an authorised spot at the site and avoid stopping where there is no safe pull-off."
+      ],
+      [
+        "What distance makes the figure stand out?",
+        "Stay within the authorised area and alternate a wide view of the slope with a zoomed-in shot."
+      ]
+    ]
+  },
+  {
+    "slug": "iglesia-san-andres-de-pica",
+    "name": "San Andrés Church, Pica",
+    "intro": "From the oasis square, the church’s pale façade and twin towers draw the eye.",
+    "manager": "San Andrés Parish of Pica, Diocese of Iquique.",
+    "hours": "Check with the parish for worship and indoor visiting times.",
+    "price": "Free exterior viewing.",
+    "transport": "Head into central Pica and set the square and San Andrés Parish as your destination.",
+    "history": "The church is a designated Historic Monument and part of the oasis’s heritage. Compare the centre line of the entrance with the symmetry of the towers.",
+    "tips": "If a service is in progress, leave indoor photography for another time. Walk around the square to see the façade from different sides.",
+    "photoTip": "Stand opposite the entrance and step back until both towers fit in your frame.",
+    "stay": "Stay in Pica to spread out your visits to the oasis churches and the pool.",
+    "alt": "San Andrés Church in Pica",
+    "about": "San Andrés Parish is a landmark of the old oasis settlement. From the public square you can see how the church relates to the square and the streets at the centre.",
+    "observe": "Compare the towers and entrance from the front, then look diagonally to see the depth behind the façade.",
+    "duration": "15–30 minutes for the square and exterior",
+    "surface": "Oasis square in front of the parish church",
+    "advisory": "Check service times and ask permission for indoor photography.",
+    "route": [
+      "Arrive at the square in Pica.",
+      "View the façade from the pedestrian area.",
+      "Make a short loop around the square for a side view before returning to the entrance.",
+      "Ask about entry if you want to visit the interior."
+    ],
+    "faq": [
+      [
+        "Where is the church?",
+        "By the village square in Pica."
+      ],
+      [
+        "Who is the church dedicated to?",
+        "Saint Andrew."
+      ],
+      [
+        "Who provides service times?",
+        "San Andrés Parish in Pica."
+      ],
+      [
+        "Where can I see both towers together?",
+        "From across the square."
+      ],
+      [
+        "What else can I visit nearby?",
+        "Cocha Resbaladero or the village of Matilla."
+      ],
+      [
+        "Which oasis stop should I make first?",
+        "Start with Pica’s square to check church hours, then continue to Cocha Resbaladero."
+      ],
+      [
+        "What detail is clearest from the centre of the square?",
+        "The symmetry of the towers and the entrance axis between them."
+      ],
+      [
+        "Can I combine this visit with Matilla?",
+        "Yes. Visit Pica’s square on foot and plan a separate transfer to Matilla and its winepress."
+      ]
+    ]
+  },
+  {
+    "slug": "cocha-resbaladero",
+    "name": "Cocha Resbaladero, Pica",
+    "intro": "At the municipal pool, see how water from the oasis emerges beside the rock walls.",
+    "manager": "Municipality of Pica.",
+    "hours": "Check the municipal listing for maintenance dates and opening times.",
+    "price": "Check the current municipal admission price for your visit date.",
+    "transport": "From central Pica, follow the Cocha Resbaladero signs to the entrance of the municipal grounds.",
+    "history": "The pool is part of the oasis’s waterscape. From the designated edge you can see the rock, water levels and areas set up for visitors.",
+    "tips": "Follow site signs and walk slowly over wet surfaces. Check the maintenance calendar before leaving.",
+    "photoTip": "From a dry area, frame the rocks and their reflection and leave water access clear.",
+    "stay": "Stay in Pica to spread out your visits to the oasis churches and the pool.",
+    "alt": "Cocha Resbaladero in the Pica oasis",
+    "about": "Water makes the contrast between Pica’s oasis and the surrounding desert visible. Inside the grounds, the pools and rock edge show that landscape at close range.",
+    "observe": "From dry ground, see how the rock wall contains the water. When the surface is still, the reflection shows the shape of the enclosure.",
+    "duration": "45–75 minutes depending on how you spend your time inside",
+    "surface": "Rock, wet areas and designated walkways",
+    "advisory": "Check maintenance dates, use the open entrance and walk on wet surfaces.",
+    "route": [
+      "Check the municipal opening hours.",
+      "Go to the entrance of the Resbaladero grounds.",
+      "Find the dry walking area and note the way back to the exit.",
+      "Visit the areas open that day, following signs."
+    ],
+    "faq": [
+      [
+        "What is a cocha?",
+        "In Pica it means a pool or body of water in the oasis."
+      ],
+      [
+        "Where can I check maintenance dates?",
+        "On the official Municipality of Pica listing."
+      ],
+      [
+        "Where is the entrance?",
+        "In the Resbaladero area, reached by following signs from central Pica."
+      ],
+      [
+        "What should I watch for underfoot?",
+        "Walk on wet surfaces and follow the designated route."
+      ],
+      [
+        "What can I visit beforehand?",
+        "San Andrés Church beside the main square in Pica."
+      ],
+      [
+        "What if maintenance falls on my visit day?",
+        "Check the municipal calendar before leaving. If the grounds are closed, visit Pica’s square and San Andrés Church."
+      ],
+      [
+        "Where can I photograph without walking on the wet edge?",
+        "Find a dry spot with a clear view of the water and rock face."
+      ],
+      [
+        "What other stops work during a maintenance closure?",
+        "Start at Pica’s square and church, or pair the outing with Matilla’s church and historic winepress."
+      ]
+    ]
+  },
+  {
+    "slug": "iglesia-y-campanario-de-matilla",
+    "name": "Matilla Church and Bell Tower",
+    "intro": "Stop in Matilla’s square to see the Church of Saint Anthony of Padua and the bell tower beside it.",
+    "manager": "Ask the parish community about services and access to the interior.",
+    "hours": "View the exterior from the square. Check the worship calendar for entry.",
+    "price": "Free exterior viewing.",
+    "transport": "Take the road from Pica to Matilla and look for the church by the village square.",
+    "history": "The church and bell tower together are a designated Historic Monument. Walking across the square reveals the two volumes and the low profile of the surrounding village.",
+    "tips": "Visit during daylight to see the materials and proportions. Give worshippers room during ceremonies.",
+    "photoTip": "Use a wide frame from the square to include the tower and the church front.",
+    "stay": "Stay in Pica to spread out your visits to the oasis churches and the pool.",
+    "alt": "Matilla church and bell tower",
+    "about": "The church and tower form a heritage ensemble in the oasis centre. Watch how the square opens up around them before continuing to the winepress.",
+    "observe": "Follow the line where the tower meets the low church volume. Cross the square to see the gap between them.",
+    "duration": "15–25 minutes for the square and both buildings",
+    "surface": "Village square and streets of Matilla",
+    "advisory": "View the exterior from the square and give worshippers clear passage during services.",
+    "route": [
+      "Travel from Pica to Matilla.",
+      "Approach the square and observe the church and tower.",
+      "After taking a photo, locate the public route towards the Matilla Winepress.",
+      "Continue to the historic winepress along village streets."
+    ],
+    "faq": [
+      [
+        "Who is the church dedicated to?",
+        "Saint Anthony of Padua."
+      ],
+      [
+        "Where can I see the bell tower?",
+        "From the square, next to the church."
+      ],
+      [
+        "Can I go inside?",
+        "Check visiting times with the parish community."
+      ],
+      [
+        "How much does it cost to see the exterior?",
+        "Viewing from the square is free."
+      ],
+      [
+        "What can I visit nearby?",
+        "The Matilla Winepress."
+      ],
+      [
+        "Do the church and tower count as two stops?",
+        "They form one ensemble. The winepress is the closest separate stop on this route."
+      ],
+      [
+        "Where can I see the tower and nave as distinct volumes?",
+        "From the side of the square, frame the tower next to the low roofline of the church."
+      ],
+      [
+        "Can I walk to the winepress?",
+        "Yes. Locate the two stops separately and follow the public streets between them."
+      ]
+    ]
+  },
+  {
+    "slug": "lagar-de-matilla",
+    "name": "Matilla Winepress",
+    "intro": "At the old winepress, the storage jars and press show how the village once made wine in the oasis.",
+    "manager": "Consult the Municipality of Pica’s heritage information for visiting arrangements.",
+    "hours": "Ask the Municipality of Pica before planning a visit inside.",
+    "price": "Free exterior viewing.",
+    "transport": "From Matilla’s square, look for the Matilla Winepress by name. The church and winepress are separate stops within the village.",
+    "history": "The winepress preserves evidence of wine production in the oasis. The storage jars and grape-pressing tools show successive stages of the work.",
+    "tips": "When the site is open, start with the work area and then look at the vessels. Keep your hands off the objects.",
+    "photoTip": "For an exterior photo, frame the entrance with the street walls. Follow site signs when photographing inside.",
+    "stay": "Stay in Pica to spread out your visits to the oasis churches and the pool.",
+    "alt": "Historic winepress grounds in Matilla",
+    "about": "The site reflects winemaking and the agricultural use of water in a desert oasis. The layout shows how pressing and storage were organised in adjoining spaces.",
+    "observe": "If the interior is open, compare the press with the large storage jars. From the street, take in the walls and the scale of the compound.",
+    "duration": "15–25 minutes for the exterior, plus time inside when open",
+    "surface": "Historic village streets and indoor areas when open",
+    "advisory": "Arrange entry before setting out. Inside, keep clear of the press and jars.",
+    "route": [
+      "Find Matilla’s square.",
+      "Continue to the winepress along public streets.",
+      "Read the site sign opposite the entrance before asking about an interior visit.",
+      "Check entry arrangements at the door before proceeding."
+    ],
+    "faq": [
+      [
+        "What is a lagar?",
+        "It is a workspace where grapes are pressed."
+      ],
+      [
+        "What survives at Matilla?",
+        "The site includes large jars and components used for pressing."
+      ],
+      [
+        "Is it in Pica or Matilla?",
+        "It is in the village of Matilla, part of the commune of Pica."
+      ],
+      [
+        "Where do I check opening arrangements?",
+        "Ask the Municipality of Pica."
+      ],
+      [
+        "What other site can I visit on foot?",
+        "The Matilla church and bell tower."
+      ],
+      [
+        "Why pair it with the Matilla church?",
+        "The square and church show the village’s civic and religious centre. The winepress shows how residents made a living."
+      ],
+      [
+        "What should I look for if it is open?",
+        "Look at the vessels and press separately. One group was for storage, the other for pressing grapes."
+      ],
+      [
+        "Is it worth stopping outside visiting hours?",
+        "You can view the entrance from the street and combine it with an exterior walk around Matilla’s square."
+      ]
+    ]
+  },
+  {
+    "slug": "teatro-municipal-de-pisagua",
+    "name": "Pisagua Municipal Theatre",
+    "intro": "As you descend to the old port of Pisagua, look for the wooden theatre. It gives a sense of the town’s size during the nitrate boom.",
+    "manager": "Contact the Municipality of Huara about visits and activities.",
+    "hours": "View the exterior from the public street.",
+    "price": "Free exterior viewing.",
+    "transport": "Take the signposted turnoff for Pisagua from Route 5. In town, navigate using the theatre’s full name.",
+    "history": "The theatre is part of the old nitrate port’s heritage and was designated a Historic Monument in 1977. Its timber façade shows another side of the nitrate economy alongside the extraction buildings of the pampa.",
+    "tips": "Travel the northern coast in daylight, view the theatre from public areas and keep clear of closed sections.",
+    "photoTip": "Choose an oblique street angle to capture the theatre’s volume and the town’s profile.",
+    "stay": "Base yourself in Iquique for a day trip to Pisagua.",
+    "alt": "Pisagua Municipal Theatre",
+    "about": "The old port’s theatre reflects the urban life built around the nitrate trade. Look at it alongside the houses and waterfront to see how those activities shaped the town.",
+    "observe": "From a public corner, compare the theatre’s height with nearby buildings. A photograph from there captures the front and the structure of the side wall.",
+    "duration": "20–35 minutes for the exterior and nearby streets",
+    "surface": "Historic streets in the coastal town",
+    "advisory": "Respect closures and leave enough daylight for the return trip.",
+    "route": [
+      "Take the signposted access towards Pisagua.",
+      "Find the theatre and view its façade from the street.",
+      "Before returning to Route 5, take a short walk on a public street in the old town to see how the theatre fits into the port.",
+      "Return along the public streets of the historic centre."
+    ],
+    "faq": [
+      [
+        "Which town is it in?",
+        "Pisagua, in the commune of Huara."
+      ],
+      [
+        "Can I enter the theatre freely?",
+        "The suggested visit is from the street. Ask the municipality about activities inside."
+      ],
+      [
+        "When did it become a monument?",
+        "In 1977."
+      ],
+      [
+        "What should I look for?",
+        "Look at the timber structure alongside the houses of the old port."
+      ],
+      [
+        "How do I get there from Iquique?",
+        "Head north on Route 5 and follow the signposted turnoff for Pisagua."
+      ],
+      [
+        "How does Pisagua fit into an Iquique itinerary?",
+        "Set aside a separate outing for the north coast. The turnoff and descent to Pisagua make this a different trip from the nitrate works."
+      ],
+      [
+        "Does the stop include the auditorium?",
+        "The suggested route views the theatre from public streets. Check with the municipality for indoor events."
+      ],
+      [
+        "How can I judge the scale of the theatre?",
+        "From a street corner, compare its wooden volume with the old port’s neighbouring houses."
+      ]
+    ]
   }
 ]
