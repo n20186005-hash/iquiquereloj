@@ -4,6 +4,7 @@ import Hero from '../../components/Hero.astro';
 import EntitySeo from '../../components/EntitySeo.astro';
 import Intro from '../../components/Intro.astro';
 import Weather from '../../components/Weather.astro';
+import NearbyLinks from '../../components/NearbyLinks.astro';
 import PlazaPrat from '../../components/PlazaPrat.astro';
 import Transport from '../../components/Transport.astro';
 import Facilities from '../../components/Facilities.astro';
@@ -22,7 +23,7 @@ export function getStaticPaths() {
   return languagesList.map((lang) => ({ params: { lang } }));
 }
 
-const { messages } = getI18n(Astro.url);
+const { lang, messages } = getI18n(Astro.url);
 ---
 
 <BaseLayout title={messages.meta.title} description={messages.meta.description} path="">
@@ -30,6 +31,7 @@ const { messages } = getI18n(Astro.url);
   <EntitySeo />
   <Intro />
   <PlazaPrat />
+  {lang === 'es' && <NearbyLinks />}
   <Transport />
   <Facilities />
   <InfoSection />

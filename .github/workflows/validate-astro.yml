@@ -2,6 +2,8 @@ name: Validate Astro site
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 jobs:
   build:
@@ -23,7 +25,11 @@ jobs:
           import xml.etree.ElementTree as ET
           root=ET.parse('dist/sitemap.xml').getroot()
           urls=[v.text for v in root.findall('{http://www.sitemaps.org/schemas/sitemap/0.9}url/{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
-          assert len(urls)==4,urls
+          assert len(urls)==len(set(urls)),urls
+          assert all(f'https://iquiquereloj.com/{lang}/' in urls for lang in ('es','en','zh','arn')),urls
+          from pathlib import Path
+          from urllib.parse import urlparse
+          assert all((Path('dist') / urlparse(url).path.strip('/') / 'index.html').is_file() for url in urls),urls
           assert all(x.endswith('/') for x in urls),urls
           assert all(not any(t in x for t in ('privacy-policy','terms-of-service','cookie-settings')) for x in urls)
           print('Canonical sitemap URLs:',urls)

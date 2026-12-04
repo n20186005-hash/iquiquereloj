@@ -8,8 +8,10 @@ const common = messages.common;
 const currentPath = Astro.url.pathname;
 
 // keep the same page route (e.g. /es/privacy-policy) when switching language
-const pageSeg = Astro.url.pathname.split('/').filter(Boolean).slice(1).join('/');
-const switchTo = (l: string) => (pageSeg ? `/${l}/${pageSeg}` : `/${l}`);
+const pageSeg = Astro.props.switchToHome ? '' : Astro.url.pathname.split('/').filter(Boolean).slice(1).join('/');
+const switchTo = (l: string) => Astro.props.switchToHome && l === lang ? Astro.url.pathname : (pageSeg ? `/${l}/${pageSeg}` : `/${l}/`);
+const overviewLabels: Record<string, string> = { en: 'English · homepage', zh: '中文 · 首页', arn: 'Mapudungun · Inicio' };
+const switchLabel = (l: string) => Astro.props.switchToHome && l !== lang ? overviewLabels[l] ?? languages[l] : languages[l];
 ---
 
 <header class="sticky top-0 z-50 backdrop-blur" style="background: color-mix(in srgb, var(--bg-primary) 85%, transparent); border-bottom: 1px solid var(--border-color);">
@@ -45,7 +47,7 @@ const switchTo = (l: string) => (pageSeg ? `/${l}/${pageSeg}` : `/${l}`);
         <div class="hidden absolute right-0 mt-2 w-40 rounded-xl border bg-[var(--card-bg)] shadow-lg overflow-hidden" style="border-color: var(--border-color);" data-lang-dropdown>
           {languagesList.map((l) => (
             <a href={switchTo(l)} class="block px-4 py-2 text-sm hover:bg-white/10" style="color: var(--text-primary);">
-              {languages[l]}
+              {switchLabel(l)}
             </a>
           ))}
         </div>
@@ -77,7 +79,7 @@ const switchTo = (l: string) => (pageSeg ? `/${l}/${pageSeg}` : `/${l}`);
       <div class="grid grid-cols-2 gap-2">
         {languagesList.map((l) => (
           <a href={switchTo(l)} class="rounded-lg px-3 py-2 text-sm border hover:opacity-80" style="border-color: var(--border-color); color: var(--text-primary);">
-            {languages[l]}
+            {switchLabel(l)}
           </a>
         ))}
       </div>
