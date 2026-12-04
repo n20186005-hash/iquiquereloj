@@ -4,6 +4,7 @@ import Hero from '../../components/Hero.astro';
 import EntitySeo from '../../components/EntitySeo.astro';
 import Intro from '../../components/Intro.astro';
 import Weather from '../../components/Weather.astro';
+import { nearbyLanguages, type GuideLocale } from '../../data/nearby-locales';
 import NearbyLinks from '../../components/NearbyLinks.astro';
 import PlazaPrat from '../../components/PlazaPrat.astro';
 import Transport from '../../components/Transport.astro';
@@ -31,7 +32,7 @@ const { lang, messages } = getI18n(Astro.url);
   <EntitySeo />
   <Intro />
   <PlazaPrat />
-  {lang === 'es' && <NearbyLinks />}
+  {(nearbyLanguages as readonly string[]).includes(lang) && <NearbyLinks lang={lang as GuideLocale} />}
   <Transport />
   <Facilities />
   <InfoSection />

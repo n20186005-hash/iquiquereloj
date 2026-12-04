@@ -1,14 +1,8 @@
 ---
-import nearby from '../data/nearby.json';
-const { exclude } = Astro.props;
-const areas = [
-  { id: 'puerto', title: 'Casco histórico y puerto' },
-  { id: 'costa', title: 'Costanera y dunas de Iquique' },
-  { id: 'salitre', title: 'Oficinas salitreras de la pampa' },
-  { id: 'pampa', title: 'Pampa y geoglifos' },
-  { id: 'oasis', title: 'Oasis de Pica y Matilla' },
-  { id: 'costa-norte', title: 'Costa norte de Tarapacá' },
-];
+import { areas as localizedAreas, labels, placesFor } from '../data/nearby-locales';
+const { exclude, lang = 'es' } = Astro.props;
+const nearby = placesFor(lang);
+const areas = Object.entries(localizedAreas[lang]).map(([id, title]) => ({ id, title }));
 const localArea = nearby.find((place) => place.slug === exclude)?.area;
 const groups = areas
   .filter(({ id }) => !localArea || id === localArea)
@@ -17,14 +11,14 @@ const groups = areas
 ---
 <section id="nearby" class="section-padding" style="background: var(--bg-secondary);">
   <div class="max-w-5xl mx-auto px-4">
-    <h2 class="font-display text-3xl font-semibold mb-5">Qué visitar cerca de la Torre del Reloj</h2>
+    <h2 class="font-display text-3xl font-semibold mb-5">{labels[lang].list}</h2>
     {groups.map(({ title, places }) => (
       <div class="mt-8">
         <h3 class="font-display text-xl font-semibold mb-3">{title}</h3>
         <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {places.map((place) => (
             <li class="rounded-2xl border p-5" style="background: var(--card-bg); border-color: var(--border-color);">
-              <a class="font-semibold underline" style="color: var(--accent);" href={`/es/alrededores/${place.slug}/`}>{place.name}</a>
+              <a class="font-semibold underline" style="color: var(--accent);" href={`/${lang}/alrededores/${place.slug}/`}>{place.name}</a>
               <p class="mt-2 text-sm" style="color: var(--text-secondary);">{place.intro}</p>
             </li>
           ))}

@@ -1,0 +1,179 @@
+[
+  {
+    "slug": "playa-cavancha",
+    "name": "Cavancha Beach",
+    "intro": "Leave the historic centre behind and follow Iquique’s Pacific waterfront around Cavancha Bay.",
+    "manager": "For beach services and notices, consult the Municipality of Iquique and signs at the beach access.",
+    "hours": "The outdoor promenade is freely accessible. Follow the signs for beach services and water activities.",
+    "price": "Beach access is free. Independent operators set their own prices.",
+    "transport": "From Plaza Prat, follow the waterfront south to Cavancha Beach. If taking a taxi, name the beach and the point on the promenade where you want to get out.",
+    "history": "The curve of the bay brings the beach, promenade and buildings of Cavancha into one view. The waterfront is a change of scenery from the narrow streets of the historic centre.",
+    "tips": "Start on the paved promenade if you want to walk by the sea. Read the flags and follow beach staff instructions before entering the water.",
+    "photoTip": "Look for a point on the waterfront where you can frame the curve of the sand. Late in the day, leave room between the horizon and silhouettes along the promenade.",
+    "stay": "Stay near the Cavancha waterfront if you want to divide your time between the sea and the historic centre.",
+    "route": [
+      "Enter from the waterfront and find the beach signs.",
+      "Follow the promenade around the curve of the bay.",
+      "Choose a beach access beside the promenade and use it as a landmark for your return.",
+      "Turn back at the end where the promenade meets the peninsula."
+    ],
+    "faq": [
+      [
+        "Are Cavancha and Playa Brava the same beach?",
+        "No. They are two different beaches in Iquique."
+      ],
+      [
+        "Is there a fee to walk on the beach?",
+        "Beach access is free."
+      ],
+      [
+        "Where can I see the bay?",
+        "The waterfront promenade gives you a view of the curved shoreline."
+      ],
+      [
+        "What should I search for in Maps?",
+        "Search for Playa Cavancha, Iquique."
+      ],
+      [
+        "Can I visit after seeing the Clock Tower?",
+        "Yes. From the historic centre, follow the waterfront south."
+      ],
+      [
+        "Can I explore Cavancha without going onto the sand?",
+        "Yes. Follow the paved waterfront and use the open stretches of promenade to see the bay."
+      ],
+      [
+        "What if I prefer not to walk on sand?",
+        "Stay on the promenade and look out over the curve of the bay."
+      ],
+      [
+        "Where should I turn back?",
+        "Use the end that connects to the peninsula as a landmark, or return from the same beach access for a shorter walk."
+      ]
+    ],
+    "alt": "Cavancha Beach and its bay in Iquique",
+    "about": "Cavancha shows the residential and recreational side of Iquique’s Pacific coast. The curved beach and waterfront path make one continuous walk, with the city always in view.",
+    "observe": "From the waterfront, watch how the shoreline changes as you approach the peninsula. The paved promenade runs above the paths that descend to the sand.",
+    "duration": "30–60 minutes for the waterfront and beach",
+    "surface": "Paved promenade with access paths down to the sand",
+    "advisory": "Check the flags and follow lifeguard instructions before taking part in water activities."
+  },
+  {
+    "slug": "humberstone",
+    "hours": "09:00–18:00 from 16 March to 14 December; 09:00–19:00 from 15 December to 15 March. Closed on 1 January.",
+    "price": "General admission is CLP 8,000. Buy the ticket at Humberstone. It covers both sites.",
+    "manager": "Managed by the Corporación Museo del Salitre.",
+    "stay": "Stay in Iquique to combine the historic centre with the desert. If you are visiting both sites, see them on the same day.",
+    "name": "Humberstone Saltpeter Works",
+    "intro": "Start at Humberstone to see how a saltpeter town grew around its square, public services and theatre.",
+    "transport": "From Iquique, take Route 16 inland and follow the Humberstone signs near the Route 5 junction. If you book a transfer, check that it includes Santa Laura if you want to visit both sites.",
+    "history": "Santiago Humberstone and Santa Laura have formed one World Heritage property since 2005. At Humberstone, the layout of the square, theatre and service buildings shows what daily life was like in the saltpeter community. The works closed in 1960.",
+    "tips": "Bring drinking water and closed shoes. Stay on the marked routes and keep your ticket for Santa Laura.",
+    "photoTip": "Frame the theatre from the square so its relationship to the street remains visible. For details, look for shadows that pick out the façade.",
+    "route": [
+      "Buy your ticket at Humberstone and pick up a site map.",
+      "Follow the permitted paths towards the square and theatre.",
+      "At the square, use the museum map to find the marked path back to the ticket office or exit.",
+      "Return to the exit and continue to Santa Laura via its signposted entrance."
+    ],
+    "faq": [
+      [
+        "Where do I buy a ticket?",
+        "At the Humberstone ticket office."
+      ],
+      [
+        "Does it also cover Santa Laura?",
+        "Yes. One ticket covers both sites."
+      ],
+      [
+        "What can I see best here?",
+        "The square, theatre and layout of the former saltpeter town."
+      ],
+      [
+        "Is drinking water available at the museum?",
+        "Bring your own drinking water, as requested by the museum."
+      ],
+      [
+        "What happens on 1 January?",
+        "The site is closed to visitors."
+      ],
+      [
+        "How should I divide my time between the two sites?",
+        "Start with the civic spaces at Humberstone and leave time for the industrial plant at Santa Laura."
+      ],
+      [
+        "Where should I buy the ticket if I also want to see Santa Laura?",
+        "Buy it at Humberstone and keep it to show at the Santa Laura entrance."
+      ],
+      [
+        "What should I prioritise on a first visit?",
+        "Start with the square and theatre to understand the town, then use the map to choose a second stretch of the route."
+      ]
+    ],
+    "alt": "The theatre at Humberstone",
+    "about": "The former saltpeter works reveal the public life of an industrial community. The square and theatre served a town built around nitrate production, and walking between them makes that relationship clear.",
+    "observe": "From the square, look at where the theatre and service buildings sit. The spaces between them give a sense of the routes residents walked every day.",
+    "duration": "Allow around 90–120 minutes for the square, theatre and town streets",
+    "surface": "Paths through a heritage site in the desert plain",
+    "advisory": "Bring drinking water and closed shoes. Stay within areas open to visitors."
+  },
+  {
+    "slug": "santa-laura",
+    "hours": "09:00–18:00 from 16 March to 14 December; 09:00–19:00 from 15 December to 15 March. Closed on 1 January.",
+    "price": "General admission is CLP 8,000. Buy the ticket at Humberstone. It covers both sites.",
+    "manager": "Managed by the Corporación Museo del Salitre.",
+    "stay": "Stay in Iquique to combine the historic centre with the desert. If you are visiting both sites, see them on the same day.",
+    "name": "Santa Laura Saltpeter Works",
+    "intro": "Make Santa Laura your second stop to see how the processing plant shaped the landscape of the works.",
+    "transport": "From Iquique, take Route 16 to the Humberstone ticket office first. Then follow signs to the Santa Laura entrance and use its own name in Maps.",
+    "history": "The industrial site shows the stages of processing caliche, the nitrate-bearing ore. The leaching plant and grinding equipment show how the work moved from one structure to the next. Santa Laura shares a World Heritage listing with Humberstone.",
+    "tips": "Buy your ticket at Humberstone first. Bring your own water and stay within the visitor areas surrounding the plant.",
+    "photoTip": "Frame the whole plant from an authorised area, leaving room around the structure to show its scale in the desert.",
+    "route": [
+      "Buy your ticket at Humberstone.",
+      "Go to Santa Laura’s signposted entrance and show your ticket.",
+      "Pause at a designated point with a view of the entire plant, then continue along the marked route.",
+      "Follow the route to see the plant from different angles."
+    ],
+    "faq": [
+      [
+        "Do I buy admission at Santa Laura?",
+        "Buy your ticket at Humberstone and show it at Santa Laura."
+      ],
+      [
+        "What distinguishes this site?",
+        "Its industrial buildings and processing plant."
+      ],
+      [
+        "What should I search for in Maps?",
+        "Search for Oficina Salitrera Santa Laura in the commune of Pozo Almonte."
+      ],
+      [
+        "What should I bring?",
+        "Drinking water, closed shoes and sun protection."
+      ],
+      [
+        "Can I enter the closed structures?",
+        "Follow the route through the areas the museum opens to visitors."
+      ],
+      [
+        "What can I see on a short stop?",
+        "Start where the marked route gives you a view of the plant, then read the museum signs on grinding and leaching."
+      ],
+      [
+        "Can I go straight to Santa Laura without a ticket?",
+        "Stop at Humberstone first to buy the joint ticket."
+      ],
+      [
+        "How does the circuit differ from Humberstone’s?",
+        "The leaching plant and grinding equipment show the industrial process used to extract nitrate from caliche."
+      ]
+    ],
+    "alt": "Industrial plant at the Santa Laura Saltpeter Works",
+    "about": "The surviving installations show how caliche was processed before shipment. Their scale makes Santa Laura a useful complement to the public square and theatre at Humberstone.",
+    "observe": "Follow the museum signs from grinding to leaching. Step back along the permitted route to take in the structures against the flat ground.",
+    "duration": "Allow around 45–75 minutes for the industrial circuit",
+    "surface": "Marked visitor route on desert ground",
+    "advisory": "Bring your own water and view the plant from designated points."
+  }
+]
