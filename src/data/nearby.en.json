@@ -175,5 +175,359 @@
     "duration": "Allow around 45–75 minutes for the industrial circuit",
     "surface": "Marked visitor route on desert ground",
     "advisory": "Bring your own water and view the plant from designated points."
+  },
+  {
+    "slug": "teatro-municipal-de-iquique",
+    "name": "Iquique Municipal Theatre",
+    "intro": "See the wooden façade facing Plaza Prat and plan an indoor visit around the theatre programme.",
+    "manager": "The Municipality of Iquique manages the theatre. Its cultural calendar lists performances and events.",
+    "hours": "The exterior is visible from Plaza Prat. Check the municipal programme for indoor access.",
+    "price": "Viewing the exterior is free. See the event listing for ticket information.",
+    "transport": "From the Clock Tower, cross Plaza Prat towards Thompson Street. If travelling by public transport, use Plaza Arturo Prat as a landmark for the last stretch on foot.",
+    "history": "The theatre is part of Iquique’s nitrate-era heritage. The entrance columns and pediment are visible from the square. It reopened in 2025 after restoration.",
+    "tips": "Start at the square for a full view of the façade. If you have a ticket, check the organiser’s admission time.",
+    "photoTip": "From the edge of the square, frame the pediment and columns without tilting the camera too far. Move closer for the mouldings.",
+    "stay": "Staying in the centre makes it easy to combine a performance with a walk along Baquedano. If staying in Cavancha, arrange your return after the show.",
+    "alt": "Historic façade of Iquique Municipal Theatre",
+    "about": "During the nitrate boom, theatre performances took place at the edge of the same square that housed the city’s commercial life. The 2025 reopening brought that cultural use back to the historic centre.",
+    "observe": "Look up from the columns to the pediment from across the square, then change your angle to see the depth of the portico.",
+    "duration": "15–25 minutes for the exterior, plus the duration of the performance if attending",
+    "surface": "Urban crossings and a paved square",
+    "advisory": "Use the entrance indicated by the event organiser and check when doors open.",
+    "route": [
+      "Start beside the Clock Tower.",
+      "Cross Plaza Prat towards the theatre façade on Thompson Street.",
+      "Before crossing Thompson Street, look straight at the theatre from the edge of the square.",
+      "Follow the edge of the square back to the start of Paseo Baquedano."
+    ],
+    "faq": [
+      [
+        "Where is it?",
+        "On Thompson Street, facing Plaza Arturo Prat."
+      ],
+      [
+        "Can I see the façade without a ticket?",
+        "Yes. It is visible from the public square."
+      ],
+      [
+        "Where can I check admission for a performance?",
+        "See the programme published by the municipality or the organiser."
+      ],
+      [
+        "When did the theatre reopen?",
+        "In 2025, after restoration."
+      ],
+      [
+        "What is nearby?",
+        "The Clock Tower and the start of Paseo Baquedano are a short walk away."
+      ],
+      [
+        "Should I see the theatre before or after the Clock Tower?",
+        "You can see both on one circuit of Plaza Prat. If attending a show, plan around its entry time."
+      ],
+      [
+        "Which entrance should I look for?",
+        "Start at the Thompson Street façade and check your event ticket for any different door."
+      ],
+      [
+        "What can I do if I arrive early?",
+        "Walk around Plaza Prat for a full view of the façade, then return before the doors open."
+      ]
+    ]
+  },
+  {
+    "slug": "palacio-astoreca",
+    "name": "Astoreca Palace",
+    "intro": "A nitrate-era mansion and cultural exhibition centre stand at the corner of Bernardo O’Higgins and Paseo Baquedano.",
+    "manager": "Managed by Universidad Arturo Prat through its Cultural Outreach Centre.",
+    "hours": "Check the centre’s exhibition hours before going inside.",
+    "price": "Chile’s museum register lists free admission.",
+    "transport": "Leave Plaza Prat by Paseo Baquedano and follow it to Bernardo O’Higgins. If taking a taxi, give the palace name as your destination.",
+    "history": "This former residence belongs to the protected historic ensemble. Its staircase and upper-floor balustrade illustrate how wood was used decoratively in nitrate-era homes.",
+    "tips": "Stop at the corner to see both façades. If an exhibition is open, ask which rooms you may visit and where photography is permitted.",
+    "photoTip": "Photograph the façade from the opposite pavement. Indoors, where permitted, frame the staircase at an angle to include the upper-floor balustrade.",
+    "stay": "A central stay puts the palace and Regional Museum on the same walk. Cavancha is convenient if you plan to go to the beach afterwards.",
+    "alt": "Staircase and upper-floor balustrade at Astoreca Palace",
+    "about": "The former home shows how the wealth of the nitrate boom was reflected in domestic interiors. Its current use as a cultural centre gives visitors access through exhibitions.",
+    "observe": "From the corner, look at how the two façades meet. In rooms open to the public, compare the craft of the staircase with the repeated elements of the balustrade.",
+    "duration": "15–25 minutes for the façades; allow extra time for an exhibition",
+    "surface": "City pavements; the interior has more than one level",
+    "advisory": "Ask the centre which rooms are open and where photography is allowed.",
+    "route": [
+      "Enter Paseo Baquedano from Plaza Prat.",
+      "Pause opposite the corner with Bernardo O’Higgins to take in the shape of the mansion.",
+      "Before entering the cultural centre, look at both façades from the opposite pavement.",
+      "Go inside if an exhibition is open, or continue to the Iquique Regional Museum."
+    ],
+    "faq": [
+      [
+        "Who manages the cultural centre?",
+        "Universidad Arturo Prat."
+      ],
+      [
+        "Where is the palace?",
+        "At Bernardo O’Higgins and Paseo Baquedano in central Iquique."
+      ],
+      [
+        "Is admission charged?",
+        "Chile’s museum register lists free admission."
+      ],
+      [
+        "What is worth seeing inside?",
+        "The staircase and the balustrade around the upper floor, if they are on the visitor route."
+      ],
+      [
+        "How can I combine it with the Clock Tower?",
+        "Start in Plaza Prat and walk south along Baquedano to Bernardo O’Higgins."
+      ],
+      [
+        "How long should I allow for the exterior only?",
+        "A short stop on a walk along Baquedano is enough. Set aside more time for an exhibition."
+      ],
+      [
+        "Which corner should I save in Maps?",
+        "Paseo Baquedano and Bernardo O’Higgins. You can see both façades from there."
+      ],
+      [
+        "Is it worth going if the exhibition rooms are closed?",
+        "Yes. Compare the two façades from the corner, then continue to the Regional Museum."
+      ]
+    ]
+  },
+  {
+    "slug": "museo-regional-de-iquique",
+    "name": "Iquique Regional Museum",
+    "intro": "Step in from Paseo Baquedano to learn about the archaeology and history of Tarapacá through the museum’s collections.",
+    "manager": "Managed by the Corporación Municipal de Desarrollo Social de Iquique (CORMUDESI).",
+    "hours": "Tuesday to Saturday, 09:00–17:50, according to the museum.",
+    "price": "Free admission.",
+    "transport": "Walk south along Baquedano from Plaza Prat. Number 951 is between Zegers and Wilson. Local buses, shared taxis and regular taxis also serve the city centre.",
+    "history": "Allow time for the archaeological objects and their labels. As you leave, notice how the museum façade fits alongside the wooden houses of Paseo Baquedano.",
+    "tips": "For a guided group visit, write in advance to museoregional.iquique@cormudesi.cl.",
+    "photoTip": "Frame the entrance and first-floor windows from the opposite pavement. Ask at reception before taking photographs inside.",
+    "stay": "Staying in the historic centre makes it easiest to return to your accommodation on foot.",
+    "alt": "Façade of the Iquique Regional Museum on Paseo Baquedano",
+    "about": "The collections trace Tarapacá’s story from its archaeology to the lives of its inhabitants. The museum’s setting in a mansion on Baquedano connects those collections to Iquique’s historic centre.",
+    "observe": "Compare the dates of two objects before moving to the next case. Outside, see how the tall windows and façade align with neighbouring houses.",
+    "duration": "45–75 minutes for the exhibition rooms",
+    "surface": "Indoor museum route in a city-centre building",
+    "advisory": "If you need a particular accessibility provision, ask the museum before starting the visit.",
+    "route": [
+      "Start in Plaza Arturo Prat.",
+      "Enter Paseo Baquedano and continue to number 951.",
+      "Find the entrance at Baquedano 951 and ask at reception which rooms are open that day.",
+      "After the galleries, return to the promenade and continue towards Astoreca Palace."
+    ],
+    "faq": [
+      [
+        "How much does it cost?",
+        "Admission is free."
+      ],
+      [
+        "Is it open on Mondays?",
+        "The museum lists visiting days from Tuesday to Saturday."
+      ],
+      [
+        "Where is the entrance?",
+        "Baquedano 951, between Zegers and Wilson."
+      ],
+      [
+        "Can groups visit?",
+        "Yes. Request a guided visit by email in advance."
+      ],
+      [
+        "Is there step-free access?",
+        "The museum lists adapted access to its main exhibition areas and accessible toilets."
+      ],
+      [
+        "What should I prioritise on a short visit?",
+        "Start with the regional archaeology and read the labels for the objects that interest you most."
+      ],
+      [
+        "Where should I start with children?",
+        "Choose one room and objects they can recognise, such as textiles or pottery, and follow the labels."
+      ],
+      [
+        "Can I visit after walking along the promenade?",
+        "Yes. Check the museum’s closing time and allow separate time for the exhibition rooms."
+      ]
+    ]
+  },
+  {
+    "slug": "museo-corbeta-esmeralda",
+    "name": "Esmeralda Corvette Museum",
+    "intro": "Board a full-size reconstruction of the corvette Esmeralda on a guided visit along Iquique’s harbourfront.",
+    "manager": "Managed by the Corporación Patrimonio Marítimo de Chile.",
+    "hours": "Closed Mondays from March to December. Opening hours and entry arrangements vary by season. See the museum’s visitor information.",
+    "price": "Published admission is CLP 4,500 for Chilean adults and CLP 5,500 for visitors from abroad. Children under six enter free.",
+    "transport": "From downtown, head to the waterfront along Avenida Arturo Prat. Look for the museum ticket office on Paseo Almirante Lynch.",
+    "history": "The full-size reconstruction represents the corvette sunk in the 1879 naval battle. On deck, compare the height of the rigging with the room to move before following the guide.",
+    "tips": "Allow about 50 minutes for the tour. The guided visit is in Spanish. The museum publishes booking arrangements for each season.",
+    "photoTip": "From the promenade, find an angle where the masts stand out from the harbour background. Step back until the bow fits fully in the frame.",
+    "stay": "Staying near downtown makes it easy to see the museum and Plaza Prat on the same outing.",
+    "alt": "Replica of the corvette Esmeralda at the Iquique harbour museum",
+    "about": "The museum tells the story of the 1879 battle inside a full-size reconstruction. The guided route shows the ship’s layout through its work areas and passageways.",
+    "observe": "From the promenade, identify the bow, deck and rigging. On board, compare the height of the masts with the room available below deck.",
+    "duration": "About 50 minutes for the guided tour, plus time at the ticket office",
+    "surface": "Harbourfront promenade and a route through a replica ship",
+    "advisory": "Follow your guide on board. If you need to avoid narrow passages, ask the museum about entry arrangements.",
+    "route": [
+      "Arrive at Paseo Almirante Lynch and locate the ticket office.",
+      "Meet the group for the guided tour.",
+      "Before joining the group, view the ship in profile from the promenade to see where the tour begins.",
+      "After leaving, look back at the ship from the promenade before heading downtown."
+    ],
+    "faq": [
+      [
+        "Is it the original ship?",
+        "The museum houses a full-size reconstruction."
+      ],
+      [
+        "How long does the tour run?",
+        "About 50 minutes."
+      ],
+      [
+        "What language is the tour in?",
+        "The guided visit is in Spanish."
+      ],
+      [
+        "Do I need a reservation?",
+        "It depends on the season and day. Check the museum’s current notice."
+      ],
+      [
+        "Where is the ticket office?",
+        "At the museum on Paseo Almirante Lynch."
+      ],
+      [
+        "What can I do if I arrive early?",
+        "Find the ticket office first, then see the replica from the public promenade without blocking the entrance."
+      ],
+      [
+        "Where should I meet my group?",
+        "Arrange to meet at the ticket office before entering."
+      ],
+      [
+        "Can I combine the visit with Muelle Prat?",
+        "Yes. Walk between them along Paseo Almirante Lynch and allow time to reach your scheduled tour."
+      ]
+    ]
+  },
+  {
+    "slug": "ex-aduana-de-iquique",
+    "name": "Former Iquique Customs House",
+    "intro": "Approach along Aníbal Pinto to see where the former customs house stands between the harbour and the historic centre.",
+    "manager": "The National Cultural Heritage Service is responsible for the site. The Ministry of Public Works’ Architecture Directorate leads the restoration project.",
+    "hours": "View the exterior from the public street and respect the worksite barriers.",
+    "price": "Free exterior viewing.",
+    "transport": "From Plaza Arturo Prat, follow Aníbal Pinto towards the harbour. Search by the full name of the former customs house to distinguish it from active customs offices.",
+    "history": "Built in 1871, the building became a Historic Monument in 1971. The tower and exterior gallery show the period’s architecture. A fire in 2015 damaged the building and led to a restoration project.",
+    "tips": "Look from the public pavement. Observe the boundaries marked by site panels and barriers.",
+    "photoTip": "From the opposite pavement, find an angle that includes the main building and its roofline. The archival photo shows it before the fire.",
+    "stay": "Staying in the historic centre puts Plaza Prat and the old harbourfront on the same walking route.",
+    "alt": "Former Iquique Customs House before the 2015 fire",
+    "about": "The customs house links two strands of harbour history: oversight of incoming goods and Iquique’s naval history. The building was damaged by fire in 2015 and is now part of a heritage restoration programme.",
+    "observe": "Identify the tower and gallery in the archival image, then compare them with what is visible from the street outside the worksite.",
+    "duration": "15–25 minutes for exterior viewing",
+    "surface": "City pavement alongside a worksite",
+    "advisory": "Respect the restoration barriers and leave the pavement clear when taking photos.",
+    "route": [
+      "Start at Plaza Arturo Prat.",
+      "Follow Aníbal Pinto towards the harbour and view the former customs house from the public perimeter.",
+      "Continue to the public section of Paseo Lynch nearest the pier.",
+      "Follow the open public path towards the old passenger pier."
+    ],
+    "faq": [
+      [
+        "Where is the former customs house?",
+        "On Aníbal Pinto, with no street number, near Iquique’s old passenger pier."
+      ],
+      [
+        "How do I visit?",
+        "Plan to see the exterior from the public street."
+      ],
+      [
+        "What does the photo show?",
+        "The building before the fire of 2015."
+      ],
+      [
+        "Do I need a ticket?",
+        "Viewing the exterior from the street is free."
+      ],
+      [
+        "What is next door?",
+        "The old passenger pier on the harbourfront."
+      ],
+      [
+        "Can I visit the Naval Museum in the former customs house?",
+        "Plan this stop as an exterior visit. Check the Naval Museum’s location and visiting arrangements separately before leaving."
+      ],
+      [
+        "Can I see the details during restoration?",
+        "Compare the street view with the archival photo without approaching the barriers."
+      ],
+      [
+        "What should I see next?",
+        "The old passenger pier is on the same stretch of harbourfront."
+      ]
+    ]
+  },
+  {
+    "slug": "muelle-prat-iquique",
+    "name": "Iquique’s Old Passenger Pier",
+    "intro": "Find the historic pier beside the former customs house, then continue along Iquique’s harbourfront.",
+    "manager": "For access and port operations notices, consult Empresa Portuaria Iquique.",
+    "hours": "View from the public promenade. Follow signs and respect port closures.",
+    "price": "Free exterior viewing. Ask boat operators about departures.",
+    "transport": "From the former customs house, walk towards the waterfront. Set your destination to Iquique and use Paseo Almirante Lynch as your landmark.",
+    "history": "Opened in 1901, the covered pier combined an Oregon pine structure with metal supports. The old postcard shows its relationship to the Maritime Governor’s Office.",
+    "tips": "Stay in the public areas of the promenade. Check access arrangements on site if you plan to board a boat.",
+    "photoTip": "From the public promenade, frame the canopy and pilings with the harbour behind them.",
+    "stay": "Stay in the historic centre to see the pier, former customs house and Plaza Prat in one walk.",
+    "alt": "Archival postcard of the Maritime Governor’s Office and passenger pier in Iquique",
+    "about": "The pier shows how passengers arrived at the old port. Its roof sheltered people boarding, and the nearby Maritime Governor’s Office put that traffic beside the port’s civic buildings.",
+    "observe": "Look at the line of the roof and the pilings lifting the deck from the water. Find the Maritime Governor’s Office in the postcard to see how passengers approached the pier on foot.",
+    "duration": "15–25 minutes for viewing from the promenade",
+    "surface": "Public footpath alongside the port",
+    "advisory": "The route stays on the public promenade, outside operational parts of the harbour.",
+    "route": [
+      "Follow Aníbal Pinto to the former customs house.",
+      "Find the south end of Paseo Almirante Lynch and view the pier from the public area.",
+      "Before continuing to the museum, look back towards the former customs house to see how both buildings sit on the waterfront.",
+      "Follow the waterfront towards the Esmeralda Corvette Museum."
+    ],
+    "faq": [
+      [
+        "Is this the same Muelle Prat as in Valparaíso?",
+        "This historic pier is in Iquique, beside Paseo Almirante Lynch."
+      ],
+      [
+        "When did the pier open?",
+        "In 1901."
+      ],
+      [
+        "Where can I see it?",
+        "From the public section of Paseo Almirante Lynch."
+      ],
+      [
+        "What can I see in the photo?",
+        "The pier and Maritime Governor’s Office in a postcard held by Chile’s National Library."
+      ],
+      [
+        "Where can I continue the walk?",
+        "Follow Paseo Almirante Lynch towards the Esmeralda Corvette Museum."
+      ],
+      [
+        "How can I tell it from other Iquique piers?",
+        "Look for the old roofed passenger pier at the southern end of Paseo Almirante Lynch."
+      ],
+      [
+        "Does the map point to the pier in Valparaíso?",
+        "The map uses Paseo Lynch and Iquique to find this city’s historic passenger pier."
+      ],
+      [
+        "Where can I walk if the pier entrance is closed?",
+        "Follow the public stretch of Paseo Almirante Lynch and see the pier from there."
+      ]
+    ]
   }
 ]
