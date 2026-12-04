@@ -883,5 +883,359 @@
         "The nave and bell tower are both visible from the square."
       ]
     ]
+  },
+  {
+    "slug": "museo-militar-tarapaca",
+    "name": "Tarapacá Military Museum",
+    "intro": "Explore the cases on the Tarapacá Campaign and compare uniforms, documents and objects from different stages.",
+    "manager": "The Chilean Army, according to the museum register.",
+    "hours": "Open on weekdays according to the register. Check the hours before setting out.",
+    "price": "Free admission according to the museum register.",
+    "transport": "From Plaza Prat, follow Baquedano south to number 1396.",
+    "history": "The collection focuses on Tarapacá’s military history. Labels place each object in the campaign and connect it with places in the region.",
+    "tips": "Check the listing before visiting on a public holiday. Ask at reception which cases you may photograph.",
+    "photoTip": "Photograph the entrance and street number from Baquedano without blocking the pavement.",
+    "stay": "Stay in the historic centre to walk here from Plaza Prat.",
+    "alt": "Building of the Tarapacá Military Museum",
+    "about": "Military objects and documents are arranged to trace events in Tarapacá’s history. The documents help place each item in the campaign narrative.",
+    "observe": "Start with labels and documents, then compare uniforms and objects to see what each case adds.",
+    "duration": "Allow about 45–60 minutes for the displays.",
+    "surface": "Indoor museum galleries on Baquedano.",
+    "advisory": "Check weekday hours and ask about photography on arrival.",
+    "route": [
+      "Walk south along Baquedano.",
+      "Find the entrance at number 1396.",
+      "Read the labels as you move through the display cases to follow the chronology.",
+      "Back outside, compare the façade with the rest of the street."
+    ],
+    "faq": [
+      [
+        "What is the admission fee?",
+        "The museum register lists free admission."
+      ],
+      [
+        "Is it open at weekends?",
+        "The register lists Saturday and Sunday as closed."
+      ],
+      [
+        "What is on display?",
+        "Uniforms, documents and objects relating to military history."
+      ],
+      [
+        "Where is the entrance?",
+        "At Baquedano 1396."
+      ],
+      [
+        "Is another museum nearby?",
+        "The Regional Museum is at Baquedano 951."
+      ],
+      [
+        "Is this the same museum as the corvette museum?",
+        "They are separate visits. This museum is at Baquedano 1396; the corvette is on Paseo Almirante Lynch."
+      ],
+      [
+        "How are the two museums different?",
+        "Here you tour military collections in display cases; at the corvette museum you board a replica ship."
+      ],
+      [
+        "Can I walk to the Regional Museum?",
+        "Yes. The museums are on Baquedano at numbers 1396 and 951 respectively."
+      ]
+    ]
+  },
+  {
+    "slug": "faro-serrano",
+    "name": "Serrano Lighthouse, Iquique",
+    "intro": "Look for the lighthouse from the public bayfront, where you can see the peninsula that shelters the harbour.",
+    "manager": "Consult the maritime authority or Empresa Portuaria Iquique for conditions in the port area.",
+    "hours": "View from a distance along the public waterfront. Respect controlled port access.",
+    "price": "Free exterior viewing.",
+    "transport": "Walk to Paseo Almirante Lynch and look towards the peninsula at the harbour entrance. The map pin marks the lighthouse within the port.",
+    "history": "The light guided vessels approaching Iquique. The tower rises above the low outline of the Serrano Peninsula.",
+    "tips": "Plan to see the lighthouse from a distance. Stay outside operational areas and respect barriers.",
+    "photoTip": "Use zoom from the public bayfront and keep the rocky base in the frame.",
+    "stay": "Stay in the historic centre to walk here from Plaza Prat.",
+    "alt": "Archival photograph of Iquique’s old Serrano Lighthouse",
+    "about": "The old lighthouse served as a navigation landmark. Seen from across the bay, its position on the peninsula is clearly separated from the city centre.",
+    "observe": "Use the harbour entrance and Serrano’s rocky outline as reference points. Use zoom to distinguish the tower from port cranes.",
+    "duration": "15–25 minutes along the public bayfront.",
+    "surface": "A distant view from an urban promenade.",
+    "advisory": "The pin is inside the port; view the lighthouse from public areas.",
+    "route": [
+      "Go to the public bayfront.",
+      "Look towards the Serrano Peninsula.",
+      "Find an open view from Paseo Lynch and stay in the public area even though the pin lies inside the port.",
+      "Continue along the public harbour promenade."
+    ],
+    "faq": [
+      [
+        "Where is the lighthouse?",
+        "On the Serrano Peninsula, in the Port of Iquique."
+      ],
+      [
+        "Does this route include an interior visit?",
+        "The route is for viewing the lighthouse from a distance."
+      ],
+      [
+        "What should I bring for a better view?",
+        "Binoculars or a camera with zoom."
+      ],
+      [
+        "Where should I start?",
+        "From the public side of Paseo Almirante Lynch."
+      ],
+      [
+        "What else can I see in the port?",
+        "The old passenger pier."
+      ],
+      [
+        "Does the map link show an entrance?",
+        "It marks the lighthouse as a geographic reference. Walk along the public bayfront."
+      ],
+      [
+        "Should I follow the pin all the way to the tower?",
+        "Use it to locate the tower on the peninsula. Walk on the public waterfront and respect controlled access."
+      ],
+      [
+        "How do I recognise the tower among port structures?",
+        "Look for the silhouette on the Serrano Peninsula away from the cranes and pier buildings."
+      ]
+    ]
+  },
+  {
+    "slug": "mall-zofri-iquique",
+    "name": "Mall ZOFRI, Iquique",
+    "intro": "Visit the free-zone shopping centre to see the commercial side of Iquique and shop indoors.",
+    "manager": "Managed by ZOFRI S.A. For tourist information, use the mall office listed by SERNATUR.",
+    "hours": "Check the mall and individual shop hours before setting out.",
+    "price": "The mall is open to the public. Shops set their own prices.",
+    "transport": "Search for Mall ZOFRI. The shopping entrances are separate from the industrial free-zone areas.",
+    "history": "The mall is the free zone’s public shopping area. Its corridors and units bring together import retailers from several sectors.",
+    "tips": "Compare prices and warranties, keep receipts, and note where your return ride will collect you.",
+    "photoTip": "Outside, use the entrance sign to identify the shopping centre in your photo.",
+    "stay": "Central Iquique is a convenient base if you also plan to visit Plaza Prat.",
+    "alt": "Entrance to Mall ZOFRI",
+    "about": "The free zone gave Iquique a commercial role beyond its nitrate heritage. Shoppers use a dedicated centre separate from cargo and logistics operations.",
+    "observe": "Locate the directory and entrances first, then compare shops in the same category.",
+    "duration": "Allow 60–90 minutes if you already know which shops you want to visit.",
+    "surface": "Shopping-centre corridors and retail units.",
+    "advisory": "Check the individual shop’s hours and keep the receipt and warranty terms.",
+    "route": [
+      "Arrive at the signed shopping entrance.",
+      "Check the directory or ask where to find your shop.",
+      "Note the name or number of the entrance where your group will meet.",
+      "Return to the agreed entrance for your ride."
+    ],
+    "faq": [
+      [
+        "What destination should I enter?",
+        "Mall ZOFRI de Iquique."
+      ],
+      [
+        "How is it different from the industrial area?",
+        "The mall is the shopping area for customers."
+      ],
+      [
+        "Is there a tourist office?",
+        "SERNATUR lists a tourist information office at the mall."
+      ],
+      [
+        "Do all shops have the same hours?",
+        "Check the hours of the shop you want to visit."
+      ],
+      [
+        "What should I keep after buying something?",
+        "The receipt and warranty terms."
+      ],
+      [
+        "How do I plan a short visit?",
+        "Choose product categories in advance and locate their shops on arrival. Leave time to return to your agreed exit."
+      ],
+      [
+        "What if I arrive with a group?",
+        "Agree on a recognisable entrance as a meeting point before splitting up."
+      ],
+      [
+        "Can I enter through the industrial gate?",
+        "Search for Mall ZOFRI and use the customer entrance."
+      ]
+    ]
+  },
+  {
+    "slug": "plaza-21-de-mayo-iquique",
+    "name": "21 May Square, Iquique",
+    "intro": "End your Baquedano walk at the square with monuments to the Battle of Iquique.",
+    "manager": "A city public space managed by the Municipality of Iquique.",
+    "hours": "Open public space.",
+    "price": "Free access to the public square.",
+    "transport": "From Plaza Prat, follow Baquedano south to the end of the promenade.",
+    "history": "The protected-area decree identifies monuments to Arturo Prat and to the anniversary of the naval battle. The square marks the end of the heritage route that begins at Plaza Prat.",
+    "tips": "Pause to read the plaques and take marked crossings if you continue towards the waterfront.",
+    "photoTip": "Frame a monument with the square’s paths to show where it stands.",
+    "stay": "Stay in the historic centre to make this walk from Plaza Prat.",
+    "alt": "21 May Square in central Iquique",
+    "about": "The square closes the southern end of the heritage walk. Its monuments bring naval history into public space and offer a different endpoint from the Clock Tower at the northern end.",
+    "observe": "Read the names and dates from the paths and notice how the street opens out as Baquedano reaches the square.",
+    "duration": "15–25 minutes for the paths and plaques.",
+    "surface": "Urban square at the southern end of Baquedano.",
+    "advisory": "Use marked crossings and avoid standing on raised or uneven sections around the monuments for photos.",
+    "route": [
+      "Walk south along Baquedano.",
+      "Enter the square from the promenade.",
+      "Look north along Baquedano before choosing whether to return to Plaza Prat or continue to the waterfront.",
+      "Read the monument plaques and return along the pavement."
+    ],
+    "faq": [
+      [
+        "Is this the square with the Clock Tower?",
+        "The tower is at Plaza Prat, at the northern end of the promenade."
+      ],
+      [
+        "What does the name commemorate?",
+        "The naval battle of 21 May."
+      ],
+      [
+        "What is there to see?",
+        "Monuments commemorating Arturo Prat and the naval battle."
+      ],
+      [
+        "Is admission charged?",
+        "The square is a free public space."
+      ],
+      [
+        "How do I get there from the Clock Tower?",
+        "Follow Paseo Baquedano south."
+      ],
+      [
+        "Can this be the end of a historic-centre walk?",
+        "Yes. Follow Baquedano from Plaza Prat and then choose whether to return or head for the coast."
+      ],
+      [
+        "Which direction do I walk from the Clock Tower?",
+        "Go south on Paseo Baquedano to the end of the historic district."
+      ],
+      [
+        "How do I continue towards the coast afterwards?",
+        "Take public streets towards the waterfront and use marked crossings."
+      ]
+    ]
+  },
+  {
+    "slug": "playa-huayquique",
+    "name": "Huayquique Beach",
+    "intro": "Follow the coast south to see where Iquique’s built-up waterfront gives way to Huayquique Beach.",
+    "manager": "Iquique’s harbour authority reports sea conditions. Follow local signs for using the promenade and beach.",
+    "hours": "Visit the public areas by daylight and check conditions on site.",
+    "price": "Free access to public areas.",
+    "transport": "Set Huayquique Beach as your destination from the southern waterfront. Drivers should use signed public access points.",
+    "history": "The sand lies below the buildings of southern Iquique. The higher entrance gives views of the coastline and the buildings facing the sea.",
+    "tips": "Read the swimming and surf signs. For a walk, stay on the dry edge and use permitted entrances.",
+    "photoTip": "From the upper public area, frame the curve of sand with the line of buildings.",
+    "stay": "Iquique is a convenient base for day trips to the southern fishing coves.",
+    "alt": "Coastline facing Huayquique Beach",
+    "about": "Huayquique shows where the urban waterfront opens onto the southern coast. The change in height between access points and beach gives a different view from the promenades downtown.",
+    "observe": "Look down from above at the transition between buildings, sand and sea. If you descend by an open entrance, compare the view looking north.",
+    "duration": "25–45 minutes to see the coast and access area.",
+    "surface": "Elevated public area with paths to the sand.",
+    "advisory": "Use signed entrances and read surf notices before descending.",
+    "route": [
+      "Arrive at the public access point in Huayquique.",
+      "Walk along the dry edge of the open section.",
+      "Identify your way back before descending, or stay on the upper public path for views from above.",
+      "Return to the starting point by the same entrance."
+    ],
+    "faq": [
+      [
+        "Where is it in relation to Cavancha?",
+        "Farther south along Iquique’s waterfront."
+      ],
+      [
+        "Is there an entrance fee for the walk?",
+        "The public areas are free to enter."
+      ],
+      [
+        "How do I know whether I can enter the water?",
+        "Read the signs and follow instructions from the maritime authority at the site."
+      ],
+      [
+        "Where can I see the coastline?",
+        "From the elevated public access area."
+      ],
+      [
+        "What should I enter in Maps?",
+        "Playa Huayquique, Iquique."
+      ],
+      [
+        "Which other stop helps compare Iquique’s waterfronts?",
+        "Combine Huayquique with Playa Brava and compare the promenade, buildings and sand at each beach."
+      ],
+      [
+        "Can I stay on the upper path?",
+        "Yes. The upper public area keeps the urban waterfront in view."
+      ],
+      [
+        "What should I identify before going down?",
+        "Find your return entrance and the permitted section of the dry shore."
+      ]
+    ]
+  },
+  {
+    "slug": "caleta-los-verdes",
+    "name": "Los Verdes Fishing Cove",
+    "intro": "Stop on the Los Verdes promenade to see the bay where the fishing community works.",
+    "manager": "Iquique’s harbour authority reports sea conditions. Follow local promenade and beach signs.",
+    "hours": "Visit public areas by daylight and check conditions on site.",
+    "price": "Free access to public areas.",
+    "transport": "Take Route 1 south from Iquique and follow the signed turnoff to Caleta Los Verdes.",
+    "history": "The cove combines fishing activity, homes and a public promenade. The walkway separates visitor rest areas from working areas.",
+    "tips": "Keep work areas, ramps and boarding points clear. Confirm restaurant hours before including a meal in your plan.",
+    "photoTip": "Use the renovated promenade to frame the coast and the bay together.",
+    "stay": "Iquique is a convenient base for day trips to the southern fishing coves.",
+    "alt": "Coastal promenade at Los Verdes Fishing Cove",
+    "about": "Los Verdes remains a working fishing cove alongside a public promenade. The renovated pedestrian stretch brings the bay into view without crossing operational areas.",
+    "observe": "Look for rest areas and access points reserved for fishing. Keep away from working equipment.",
+    "duration": "30–45 minutes to walk the promenade.",
+    "surface": "Pedestrian promenade alongside a working fishing cove.",
+    "advisory": "Keep ramps, boat-hauling areas and boarding points clear.",
+    "route": [
+      "Take the turnoff to Caleta Los Verdes.",
+      "Follow the pedestrian stretch of the coastal promenade.",
+      "Follow the coloured edge to an open view across the bay, then stay on the pedestrian path to return.",
+      "Return along the promenade without blocking fishing access."
+    ],
+    "faq": [
+      [
+        "Which road should I take?",
+        "Route 1 south from Iquique."
+      ],
+      [
+        "What should I see on a short stop?",
+        "Walk the pedestrian promenade and take in the view of the cove."
+      ],
+      [
+        "Can I walk through the work areas?",
+        "Stay on the public promenade and respect the working areas."
+      ],
+      [
+        "Is there a charge for the promenade?",
+        "The public promenade is free."
+      ],
+      [
+        "What should I put in Maps?",
+        "Caleta Los Verdes, commune of Iquique."
+      ],
+      [
+        "Where can I stop without entering the fishing area?",
+        "Use the promenade and its public areas. Keep ramps, boarding and boat-hauling areas clear."
+      ],
+      [
+        "Where can I see the cove without disrupting work?",
+        "Stay on the pedestrian path and choose a spot with a clear view across the bay."
+      ],
+      [
+        "Can I have a meal in the cove?",
+        "Check the opening times of the restaurant you choose, particularly outside lunch hours."
+      ]
+    ]
   }
 ]
