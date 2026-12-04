@@ -8,6 +8,10 @@ export function getStaticPaths() {
 }
 
 const { place } = Astro.props;
+const title = 'title' in place ? place.title : `${place.name} · Qué ver y cómo llegar | Iquique`;
+const photoSource = 'photoSource' in place ? place.photoSource : `https://commons.wikimedia.org/wiki/File:${place.photoPage}`;
+const licenseType = 'licenseType' in place ? place.licenseType : 'by-sa';
+const licenseName = licenseType === 'by' ? 'CC BY' : 'CC BY-SA';
 const path = `alrededores/${place.slug}`;
 const url = new URL(`/es/${path}/`, Astro.site).href;
 const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.query)}`;
@@ -23,7 +27,7 @@ const schema = {
   hasMap: map,
 };
 ---
-<BaseLayout title={`${place.name} · Qué ver y cómo llegar | Iquique`} description={place.intro} path={path} nearbyPlace={place}>
+<BaseLayout title={title} description={place.intro} path={path} nearbyPlace={place}>
   <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
   <article>
     <header class="section-padding" style="background: var(--bg-tertiary);">
@@ -37,7 +41,10 @@ const schema = {
         </div>
         <figure>
           <img class="rounded-2xl w-full aspect-[4/3] object-contain" src={place.image} alt={place.alt} fetchpriority="high" />
-          <figcaption class="mt-2 text-sm">{place.alt} · <a class="underline" href={`https://commons.wikimedia.org/wiki/File:${place.photoPage}`}>{place.credit}</a> · <a class="underline" href={`https://creativecommons.org/licenses/by-sa/${place.license}/`}>CC BY-SA {place.license}</a></figcaption>
+          <figcaption class="mt-2 text-sm">
+            {place.alt} · <a class="underline" href={photoSource}>{place.credit}</a>
+            {'license' in place && <span> · <a class="underline" href={`https://creativecommons.org/licenses/${licenseType}/${place.license}/`}>{licenseName} {place.license}</a></span>}
+          </figcaption>
         </figure>
       </div>
     </header>

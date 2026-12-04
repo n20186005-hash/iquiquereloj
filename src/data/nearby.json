@@ -45,7 +45,8 @@
     "alt": "Fachada histórica del Teatro Municipal de Iquique",
     "credit": "Fabolu",
     "license": "3.0",
-    "photoPage": "Iquique_theater.jpg"
+    "photoPage": "Iquique_theater.jpg",
+    "area": "puerto"
   },
   {
     "slug": "palacio-astoreca",
@@ -93,7 +94,8 @@
     "alt": "Escalera y balaustrada del segundo piso del Palacio Astoreca",
     "credit": "Claudio Alonso",
     "license": "3.0",
-    "photoPage": "PALACIO_ASTORECA_de_IQUIQUE.JPG"
+    "photoPage": "PALACIO_ASTORECA_de_IQUIQUE.JPG",
+    "area": "puerto"
   },
   {
     "slug": "museo-regional-de-iquique",
@@ -141,7 +143,8 @@
     "photoPage": "Museo_Regional_de_Iquique.JPG",
     "credit": "Mircalla22",
     "alt": "Fachada del Museo Regional de Iquique en el Paseo Baquedano",
-    "license": "3.0"
+    "license": "3.0",
+    "area": "puerto"
   },
   {
     "slug": "museo-corbeta-esmeralda",
@@ -190,7 +193,8 @@
     "credit": "Richardfotografias",
     "alt": "Réplica de la corbeta Esmeralda en el museo del puerto de Iquique",
     "license": "3.0",
-    "visitSource": "https://www.museoesmeralda.cl/"
+    "visitSource": "https://www.museoesmeralda.cl/",
+    "area": "puerto"
   },
   {
     "slug": "playa-cavancha",
@@ -238,6 +242,362 @@
     "photoPage": "Cavancha.jpg",
     "credit": "Eliasluco",
     "alt": "Bahía y arena de Playa Cavancha en Iquique",
-    "license": "3.0"
+    "license": "3.0",
+    "area": "costa"
+  },
+  {
+    "slug": "ex-aduana-de-iquique",
+    "name": "Ex Aduana de Iquique",
+    "title": "Ex Aduana de Iquique | Historia y visita exterior",
+    "address": "Aníbal Pinto s/n, sector Muelle Prat, Iquique",
+    "query": "Ex Aduana de Iquique, Aníbal Pinto, Iquique, Chile",
+    "intro": "Acércate por Aníbal Pinto para situar la antigua aduana en el borde donde el puerto y el casco histórico se encuentran.",
+    "manager": "Servicio Nacional del Patrimonio Cultural. La Dirección de Arquitectura del MOP está a cargo del proyecto de restauración.",
+    "source": "https://patrimonio.bienes.cl/patrimonio/ex-aduana-de-iquique/",
+    "hours": "Visita exterior desde la vía pública. Sigue los cierres del perímetro de obra.",
+    "price": "Vista exterior gratuita.",
+    "transport": "Desde Plaza Arturo Prat, toma Aníbal Pinto hacia el sector portuario. Busca la Ex Aduana por nombre para distinguirla de las oficinas aduaneras en servicio.",
+    "history": "El edificio de 1871 fue declarado Monumento Histórico en 1971. Su torreón y la galería exterior ayudan a reconocer la arquitectura de la época. El incendio de 2015 afectó el inmueble y dio paso a un proyecto de restauración.",
+    "tips": "Observa desde la acera pública. Los paneles y cierres de obra delimitan el acceso al edificio.",
+    "photoTip": "Desde la acera de enfrente, busca un ángulo que reúna el volumen principal y su remate. La foto de archivo muestra el edificio antes del incendio.",
+    "stay": "El casco histórico permite visitar Plaza Prat y el antiguo frente portuario a pie.",
+    "route": [
+      "Parte en Plaza Arturo Prat.",
+      "Sigue Aníbal Pinto hacia el puerto y observa la Ex Aduana desde el perímetro público.",
+      "Continúa hacia el antiguo Muelle de Pasajeros por el espacio habilitado."
+    ],
+    "faq": [
+      [
+        "¿Dónde está la Ex Aduana?",
+        "En Aníbal Pinto s/n, en el sector del antiguo muelle de pasajeros de Iquique."
+      ],
+      [
+        "¿Cómo se visita?",
+        "Planifica una visita exterior desde la vía pública."
+      ],
+      [
+        "¿Qué muestra la foto?",
+        "El edificio antes del incendio de 2015."
+      ],
+      [
+        "¿Se compra entrada?",
+        "La observación desde la calle es gratuita."
+      ],
+      [
+        "¿Qué lugar queda al lado?",
+        "El antiguo Muelle de Pasajeros, en el borde portuario."
+      ]
+    ],
+    "photoPage": "Edificio_de_la_Aduana._Iquique..jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Edificio_de_la_Aduana._Iquique..jpg/960px-Edificio_de_la_Aduana._Iquique..jpg",
+    "credit": "Paodurang",
+    "alt": "Ex Aduana de Iquique antes del incendio de 2015",
+    "license": "3.0",
+    "licenseType": "by-sa",
+    "area": "puerto"
+  },
+  {
+    "slug": "muelle-prat-iquique",
+    "name": "Antiguo Muelle de Pasajeros de Iquique",
+    "title": "Muelle Prat de Iquique | Antiguo muelle de pasajeros",
+    "address": "Extremo sur del Paseo Almirante Lynch, sector Ex Aduana, Iquique",
+    "query": "Muelle Prat, Paseo Lynch, Iquique, Tarapacá, Chile",
+    "intro": "Busca el arranque del histórico muelle junto a la Ex Aduana y continúa por el frente portuario de Iquique.",
+    "manager": "Para avisos de acceso y operación del puerto, consulta a la Empresa Portuaria Iquique.",
+    "source": "https://epi.cl/wp-content/uploads/2026/01/Plan-Maestro-EPI-2025-DICIEMBRE-2025-20.01.26.pdf",
+    "hours": "Vista desde el paseo público. Respeta la señalización y los cierres portuarios.",
+    "price": "Vista exterior gratuita. Las salidas en embarcaciones se consultan con sus operadores.",
+    "transport": "Desde la Ex Aduana sigue hacia el borde del agua. Sitúa el destino en Iquique y usa Paseo Almirante Lynch como referencia.",
+    "history": "Inaugurado en 1901, el muelle techado combinó una estructura de pino de Oregón con soportes metálicos. La postal histórica permite reconocer la relación entre el embarcadero y la Gobernación Marítima.",
+    "tips": "Mantente en el espacio público del paseo. Consulta en el lugar las condiciones de acceso si quieres embarcar.",
+    "photoTip": "Desde el paseo público, encuadra la cubierta y los pilotes del muelle con parte del puerto al fondo.",
+    "stay": "Quédate en el casco histórico para combinar muelle, Aduana y Plaza Prat en una sola caminata.",
+    "route": [
+      "Llega al sector de la Ex Aduana por Aníbal Pinto.",
+      "Ubica el extremo sur del Paseo Almirante Lynch y observa el muelle desde el área pública.",
+      "Sigue la costanera hacia el Museo Corbeta Esmeralda."
+    ],
+    "faq": [
+      [
+        "¿Es el mismo Muelle Prat de Valparaíso?",
+        "Este embarcadero histórico está en Iquique, junto al Paseo Almirante Lynch."
+      ],
+      [
+        "¿Cuándo se inauguró?",
+        "En 1901."
+      ],
+      [
+        "¿Dónde puedo mirarlo?",
+        "Desde el espacio público del Paseo Almirante Lynch."
+      ],
+      [
+        "¿Qué se reconoce en la foto?",
+        "La galería techada del antiguo embarcadero, documentada por el Consejo de Monumentos Nacionales."
+      ],
+      [
+        "¿Cómo sigo el recorrido?",
+        "Camina por Paseo Almirante Lynch hacia el Museo Corbeta Esmeralda."
+      ]
+    ],
+    "photoSource": "https://www.monumentos.gob.cl/monumentos/monumentos-historicos/antiguo-muelle-de-pasajeros-del-puerto-de-iquique",
+    "credit": "Consejo de Monumentos Nacionales de Chile",
+    "alt": "Galería techada del antiguo Muelle de Pasajeros de Iquique, fotografía de archivo",
+    "image": "https://www.monumentos.gob.cl/sites/default/files/styles/auto_x_alto/public/image-monumentos/MH_00458_2012_DDF%20%282%29.JPG?itok=vVyCAE72",
+    "area": "puerto"
+  },
+  {
+    "slug": "estacion-ferrocarriles-salitreros",
+    "name": "Estación de Ferrocarriles Salitreros de Tarapacá",
+    "title": "Estación Salitrera de Iquique | Sotomayor y visita exterior",
+    "address": "Sotomayor esquina Pasaje Estación, Iquique",
+    "query": "Estación de Ferrocarriles Salitreros, Sotomayor y Pasaje Estación, Iquique, Chile",
+    "intro": "Llega a Sotomayor para ver desde la calle el conjunto que conectó el puerto con las oficinas de la pampa.",
+    "manager": "SEREMI de Justicia y Derechos Humanos de Tarapacá, según la ficha de Bienes Nacionales.",
+    "source": "https://patrimonio.bienes.cl/patrimonio/estacion-de-ferrocarril-de-iquique-a-pueblo-hundido/",
+    "hours": "Observación exterior desde la vía pública.",
+    "price": "Vista exterior gratuita.",
+    "transport": "Busca la intersección de Sotomayor con Pasaje Estación. Si vienes en taxi, indica la antigua estación salitrera y da el cruce exacto.",
+    "history": "El primer tren salió en 1871. El conjunto incluye la administración, el andén y dependencias de trabajo ferroviario. Desde la calle, contrasta la horizontalidad del pórtico con el volumen del reloj.",
+    "tips": "Usa la vereda para observar. Conserva distancia de los cercos y reserva el interior para una actividad que anuncie su acceso.",
+    "photoTip": "Una toma oblicua desde la calle ayuda a mostrar la profundidad del pórtico y el reloj sobre la cubierta.",
+    "stay": "El centro de Iquique facilita combinar la estación con los hitos portuarios el mismo día.",
+    "route": [
+      "Ve a Sotomayor esquina Pasaje Estación.",
+      "Busca desde la vía pública el pórtico y el remate con reloj.",
+      "Regresa hacia el casco histórico por las calles públicas."
+    ],
+    "faq": [
+      [
+        "¿Cómo se llama también?",
+        "Estación de Ferrocarril de Iquique a Pueblo Hundido."
+      ],
+      [
+        "¿El tren sale de aquí?",
+        "La visita descrita corresponde al conjunto ferroviario histórico."
+      ],
+      [
+        "¿Qué punto pongo en el mapa?",
+        "Sotomayor esquina Pasaje Estación, Iquique."
+      ],
+      [
+        "¿Se necesita entrada para ver el exterior?",
+        "La observación se hace desde la vía pública."
+      ],
+      [
+        "¿En qué detalles me fijo en la fachada?",
+        "En la fila de columnas del pórtico y en la torre que sobresale por encima de la cubierta."
+      ]
+    ],
+    "photoSource": "https://patrimonio.bienes.cl/patrimonio/estacion-de-ferrocarril-de-iquique-a-pueblo-hundido/",
+    "image": "https://patrimonio.bienes.cl/wp-content/uploads/2021/05/P3881751-scaled.jpg",
+    "credit": "Ministerio de Bienes Nacionales",
+    "alt": "Pórtico y torre de la antigua estación salitrera de Iquique",
+    "area": "puerto"
+  },
+  {
+    "slug": "playa-brava-iquique",
+    "name": "Playa Brava de Iquique",
+    "title": "Playa Brava, Iquique | Costanera y acceso",
+    "address": "Avenida Arturo Prat, sector Playa Brava, Iquique",
+    "query": "Playa Brava, Avenida Arturo Prat, Iquique, Chile",
+    "intro": "Recorre la costanera al sur de Cavancha para ver el oleaje y la franja abierta de arena de Playa Brava.",
+    "manager": "La Autoridad Marítima publica las resoluciones sobre aptitud para el baño. Consulta los servicios del paseo con la Municipalidad de Iquique.",
+    "source": "https://www.directemar.cl/directemar/resoluciones-locales/resoluciones-playas",
+    "hours": "Paseo público. Playa no apta para el baño.",
+    "price": "Acceso libre al paseo y la playa.",
+    "transport": "Sigue por la avenida costera Arturo Prat al sur de Cavancha. Orienta el regreso con el paseo pavimentado junto a la avenida.",
+    "history": "La costa abierta expone esta playa directamente al oleaje del Pacífico. Desde el paseo se entiende el contraste con la curva resguardada de Cavancha.",
+    "tips": "Haz el recorrido desde el paseo. Mantente fuera del agua y respeta las señales durante marejadas.",
+    "photoTip": "Fotografía desde el paseo con la línea de espuma colocada en diagonal. Mantén distancia de las olas y evita las rocas mojadas.",
+    "stay": "Cavancha y el sector de Playa Brava son dos bases para recorrer a pie la costanera sur.",
+    "route": [
+      "Entra por el paseo desde avenida Arturo Prat.",
+      "Sigue por el tramo pavimentado frente al mar.",
+      "Regresa por la avenida o continúa por la costanera señalizada."
+    ],
+    "faq": [
+      [
+        "¿Se puede nadar?",
+        "Playa Brava figura como no apta para el baño."
+      ],
+      [
+        "¿Es la misma playa que Cavancha?",
+        "Playa Brava es una playa distinta, al sur de Cavancha."
+      ],
+      [
+        "¿Dónde se camina?",
+        "En la costanera pavimentada junto a avenida Arturo Prat."
+      ],
+      [
+        "¿Se cobra por entrar al paseo?",
+        "El acceso es libre."
+      ],
+      [
+        "¿Desde dónde se puede fotografiar el oleaje?",
+        "Desde el paseo, manteniendo distancia del agua y las rocas."
+      ]
+    ],
+    "photoPage": "Playa_Brava_-_panoramio.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Playa_Brava_-_panoramio.jpg/960px-Playa_Brava_-_panoramio.jpg",
+    "credit": "eliaszafe",
+    "alt": "Oleaje y costa de Playa Brava en Iquique",
+    "license": "3.0",
+    "licenseType": "by",
+    "area": "costa"
+  },
+  {
+    "slug": "cerro-dragon",
+    "name": "Cerro Dragón",
+    "title": "Cerro Dragón, Iquique | Duna y miradas desde la ciudad",
+    "address": "Sector sur de Iquique, falda urbana del santuario, Tarapacá",
+    "query": "Santuario de la Naturaleza Cerro Dragón, Iquique, Chile",
+    "intro": "Lee el perfil de la gran duna desde la ciudad: el lomo de arena se eleva detrás de los barrios del sur de Iquique.",
+    "manager": "El Ministerio del Medio Ambiente registra administración pública compartida entre el Fisco de Chile, la Municipalidad de Iquique y SERVIU.",
+    "source": "https://simbio.mma.gob.cl/CbaAP/Details/1050",
+    "hours": "Observación exterior con luz diurna. Para ingresar al santuario sigue los accesos habilitados y la señalización.",
+    "price": "Vista exterior gratuita desde el espacio público.",
+    "transport": "Desde el centro, ubica el borde urbano del sector sur y orienta el mapa hacia el santuario. Si vas en vehículo, da como destino una calle pública del borde urbano y evita las huellas dentro de la duna.",
+    "history": "Cerro Dragón es una paleoduna alineada de norte a sur. Su perfil largo y sus cambios de pendiente permiten distinguir la formación del relieve rocoso que rodea la ciudad.",
+    "tips": "Empieza por observar desde el espacio urbano. Mantente en áreas señalizadas y evita circular con vehículos sobre la arena.",
+    "photoTip": "Busca luz lateral para ver las crestas y el contraste entre la arena y los edificios. Usa un encuadre amplio para conservar la escala de la duna.",
+    "stay": "Cavancha resulta práctica para combinar observación del paisaje y paseo costero.",
+    "route": [
+      "Orienta el mapa hacia el santuario desde el sector sur.",
+      "Ubica el perfil de la duna desde la vía pública.",
+      "Completa el recorrido hacia el borde costero sin cruzar áreas cerradas."
+    ],
+    "faq": [
+      [
+        "¿Qué es Cerro Dragón?",
+        "Una gran paleoduna protegida como Santuario de la Naturaleza."
+      ],
+      [
+        "¿Cómo se ve sin subir?",
+        "Observa su perfil desde la vía pública del borde urbano."
+      ],
+      [
+        "¿Puedo entrar en vehículo a la duna?",
+        "Usa la red de calles públicas y evita las huellas sobre la arena."
+      ],
+      [
+        "¿Qué busco en el mapa?",
+        "Santuario de la Naturaleza Cerro Dragón, Iquique."
+      ],
+      [
+        "¿Cuándo se distingue mejor el relieve?",
+        "La luz lateral de la mañana o la tarde marca las crestas y pendientes."
+      ]
+    ],
+    "photoPage": "Cerro_Dragón,_Iquique,_I_región..jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Cerro_Drag%C3%B3n%2C_Iquique%2C_I_regi%C3%B3n..jpg/960px-Cerro_Drag%C3%B3n%2C_Iquique%2C_I_regi%C3%B3n..jpg",
+    "credit": "Paodurang",
+    "alt": "Lomo y colas de arena de Cerro Dragón, Iquique",
+    "license": "3.0",
+    "licenseType": "by-sa",
+    "area": "costa"
+  },
+  {
+    "slug": "humberstone",
+    "name": "Oficina Salitrera Santiago Humberstone",
+    "title": "Humberstone desde Iquique | Museo del Salitre",
+    "address": "Ruta 16, comuna de Pozo Almonte, Tarapacá",
+    "query": "Oficina Salitrera Santiago Humberstone, Pozo Almonte, Tarapacá, Chile",
+    "intro": "Parte por Humberstone para entender cómo se organizó una ciudad salitrera alrededor de su plaza, sus servicios y su teatro.",
+    "manager": "Corporación Museo del Salitre.",
+    "source": "https://museodelsalitre.cl/patrimonio-mundial/humberstone/",
+    "hours": "09:00–18:00 del 16 de marzo al 14 de diciembre y 09:00–19:00 del 15 de diciembre al 15 de marzo. Cierra el 1 de enero.",
+    "price": "Entrada general CLP 8.000. El ticket se compra en Humberstone y da acceso a las dos oficinas.",
+    "transport": "Desde Iquique, toma Ruta 16 hacia el interior y sigue la señalización del acceso a Humberstone cerca del enlace con Ruta 5. En un traslado contratado, confirma que incluya el enlace a Santa Laura si quieres ver ambas oficinas.",
+    "history": "Santiago Humberstone y Santa Laura forman un mismo bien del Patrimonio Mundial desde 2005. En Humberstone, la relación entre la plaza, el teatro y los edificios de servicio explica la vida cotidiana de la comunidad salitrera. La oficina cerró en 1960.",
+    "tips": "Lleva agua potable y calzado cerrado. Sigue los recorridos señalizados y conserva el ticket para Santa Laura.",
+    "photoTip": "Usa la plaza para encuadrar el teatro y dejar visible su relación con la calle. Para una toma de detalle, busca las sombras de la fachada.",
+    "stay": "Alójate en Iquique para combinar el casco histórico y la pampa. Si recorres ambas oficinas, reúne las dos visitas en el mismo día.",
+    "route": [
+      "Compra la entrada en Humberstone y recoge el plano del recorrido.",
+      "Camina hacia la plaza y el teatro por los senderos habilitados.",
+      "Vuelve a la salida para continuar a Santa Laura por su acceso señalizado."
+    ],
+    "faq": [
+      [
+        "¿Dónde compro la entrada?",
+        "En la boletería de Humberstone."
+      ],
+      [
+        "¿Sirve para Santa Laura?",
+        "Sí, el mismo ticket da acceso a ambas oficinas."
+      ],
+      [
+        "¿Qué se observa mejor aquí?",
+        "La plaza, el teatro y la organización del antiguo poblado salitrero."
+      ],
+      [
+        "¿Hay agua potable en el museo?",
+        "Lleva tu propia agua potable, como pide el museo."
+      ],
+      [
+        "¿Qué pasa el 1 de enero?",
+        "El sitio cierra al público."
+      ]
+    ],
+    "photoPage": "Chile_Teatro_Humberstone_1.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Chile_Teatro_Humberstone_1.jpg/960px-Chile_Teatro_Humberstone_1.jpg",
+    "credit": "Pablo Trincado",
+    "alt": "Teatro situado en el recinto de Humberstone",
+    "license": "2.0",
+    "licenseType": "by",
+    "visitSource": "https://museodelsalitre.cl/tarifas/",
+    "area": "salitre"
+  },
+  {
+    "slug": "santa-laura",
+    "name": "Oficina Salitrera Santa Laura",
+    "title": "Santa Laura, Tarapacá | Planta salitrera y acceso desde Humberstone",
+    "address": "Sector Humberstone–Santa Laura, comuna de Pozo Almonte, Tarapacá",
+    "query": "Oficina Salitrera Santa Laura, Pozo Almonte, Tarapacá, Chile",
+    "intro": "Dedica la segunda parada a Santa Laura para ver cómo la planta industrial dominaba el paisaje de la oficina.",
+    "manager": "Corporación Museo del Salitre.",
+    "source": "https://museodelsalitre.cl/patrimonio-mundial/santa-laura/",
+    "hours": "09:00–18:00 del 16 de marzo al 14 de diciembre y 09:00–19:00 del 15 de diciembre al 15 de marzo. Cierra el 1 de enero.",
+    "price": "Entrada general CLP 8.000. El ticket se compra en Humberstone y da acceso a las dos oficinas.",
+    "transport": "Desde Iquique, llega primero a la boletería de Humberstone por Ruta 16. Después sigue la señalización a la entrada de Santa Laura y navega con su propio nombre.",
+    "history": "El conjunto industrial permite seguir las distintas etapas del procesamiento del caliche. La planta de lixiviación y los elementos de molienda muestran cómo el trabajo se repartía entre estructuras sucesivas. Santa Laura comparte la inscripción de Patrimonio Mundial con Humberstone.",
+    "tips": "Pasa primero por Humberstone para comprar el ticket. Lleva tu propia agua y recorre solo los espacios habilitados alrededor de la planta.",
+    "photoTip": "Desde un área habilitada, encuadra la planta completa y deja espacio alrededor de la estructura para mostrar su escala en el desierto.",
+    "stay": "Alójate en Iquique para combinar el casco histórico y la pampa. Si recorres ambas oficinas, reúne las dos visitas en el mismo día.",
+    "route": [
+      "Compra la entrada en Humberstone.",
+      "Trasládate al acceso señalizado de Santa Laura y presenta el ticket.",
+      "Sigue el recorrido habilitado para observar la planta desde distintos ángulos."
+    ],
+    "faq": [
+      [
+        "¿Se compra la entrada en Santa Laura?",
+        "Compra el ticket en Humberstone y preséntalo en Santa Laura."
+      ],
+      [
+        "¿Qué distingue esta oficina?",
+        "Las instalaciones industriales y la planta de procesamiento."
+      ],
+      [
+        "¿Cuál es el destino en el mapa?",
+        "Oficina Salitrera Santa Laura, en la comuna de Pozo Almonte."
+      ],
+      [
+        "¿Qué conviene llevar?",
+        "Agua potable, calzado cerrado y protección solar."
+      ],
+      [
+        "¿Puedo entrar en las estructuras cerradas?",
+        "El recorrido se realiza por las zonas que habilita el museo."
+      ]
+    ],
+    "photoPage": "Santa_Laura.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Santa_Laura.JPG",
+    "credit": "MicroondasDelSur",
+    "alt": "Planta industrial de la Oficina Salitrera Santa Laura",
+    "license": "3.0",
+    "licenseType": "by-sa",
+    "visitSource": "https://museodelsalitre.cl/tarifas/",
+    "area": "salitre"
   }
 ]
