@@ -8,10 +8,10 @@ const common = messages.common;
 const currentPath = Astro.url.pathname;
 
 // keep the same page route (e.g. /es/privacy-policy) when switching language
-const pageSeg = Astro.props.switchToHome ? '' : Astro.url.pathname.split('/').filter(Boolean).slice(1).join('/');
-const switchTo = (l: string) => Astro.props.switchToHome && l === lang ? Astro.url.pathname : (pageSeg ? `/${l}/${pageSeg}` : `/${l}/`);
-const overviewLabels: Record<string, string> = { en: 'English · homepage', zh: '中文 · 首页', arn: 'Mapudungun · Inicio' };
-const switchLabel = (l: string) => Astro.props.switchToHome && l !== lang ? overviewLabels[l] ?? languages[l] : languages[l];
+const pageSeg = Astro.url.pathname.split('/').filter(Boolean).slice(1).join('/');
+const nearbyLanguages: readonly string[] | undefined = Astro.props.nearbyLanguages;
+const switchTo = (l: string) => pageSeg && (!nearbyLanguages || nearbyLanguages.includes(l)) ? `/${l}/${pageSeg}/` : `/${l}/`;
+const switchLabel = (l: string) => nearbyLanguages && !nearbyLanguages.includes(l) ? `${languages[l]} · Inicio` : languages[l];
 ---
 
 <header class="sticky top-0 z-50 backdrop-blur" style="background: color-mix(in srgb, var(--bg-primary) 85%, transparent); border-bottom: 1px solid var(--border-color);">

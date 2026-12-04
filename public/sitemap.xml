@@ -44,14 +44,74 @@
   <url><loc>https://iquiquereloj.com/es/alrededores/palacio-astoreca/</loc></url>
   <url><loc>https://iquiquereloj.com/es/alrededores/museo-regional-de-iquique/</loc></url>
   <url><loc>https://iquiquereloj.com/es/alrededores/museo-corbeta-esmeralda/</loc></url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/playa-cavancha/</loc></url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/playa-cavancha/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/playa-cavancha/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/playa-cavancha/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/playa-cavancha/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/playa-cavancha/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/playa-cavancha/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/playa-cavancha/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/playa-cavancha/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/playa-cavancha/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/playa-cavancha/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/playa-cavancha/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/playa-cavancha/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/playa-cavancha/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/playa-cavancha/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/playa-cavancha/" />
+  </url>
   <url><loc>https://iquiquereloj.com/es/alrededores/ex-aduana-de-iquique/</loc></url>
   <url><loc>https://iquiquereloj.com/es/alrededores/muelle-prat-iquique/</loc></url>
   <url><loc>https://iquiquereloj.com/es/alrededores/estacion-ferrocarriles-salitreros/</loc></url>
   <url><loc>https://iquiquereloj.com/es/alrededores/playa-brava-iquique/</loc></url>
   <url><loc>https://iquiquereloj.com/es/alrededores/cerro-dragon/</loc></url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/humberstone/</loc></url>
-  <url><loc>https://iquiquereloj.com/es/alrededores/santa-laura/</loc></url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/humberstone/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/humberstone/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/humberstone/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/humberstone/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/humberstone/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/humberstone/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/humberstone/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/humberstone/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/humberstone/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/humberstone/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/humberstone/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/humberstone/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/humberstone/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/humberstone/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/humberstone/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/es/alrededores/santa-laura/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/santa-laura/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/santa-laura/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/santa-laura/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/santa-laura/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/alrededores/santa-laura/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/santa-laura/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/santa-laura/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/santa-laura/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/santa-laura/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/alrededores/santa-laura/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/alrededores/santa-laura/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/alrededores/santa-laura/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/santa-laura/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/santa-laura/" />
+  </url>
   <url><loc>https://iquiquereloj.com/es/alrededores/catedral-de-iquique/</loc></url>
   <url><loc>https://iquiquereloj.com/es/alrededores/casino-espanol-iquique/</loc></url>
   <url><loc>https://iquiquereloj.com/es/alrededores/iglesia-san-lorenzo-tarapaca/</loc></url>
