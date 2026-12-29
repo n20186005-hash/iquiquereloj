@@ -1,5 +1,5 @@
 /* Torre del Reloj — PWA service worker (stale-while-revalidate) */
-const CACHE_NAME = 'torre-del-reloj-v1';
+const CACHE_NAME = 'torre-del-reloj-v2';
 const PRECACHE = [
   '/',
   '/es',
@@ -19,9 +19,7 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches
-      .keys()
-      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))))
+    caches.delete('torre-del-reloj-v1')
       .then(() => self.clients.claim())
   );
 });

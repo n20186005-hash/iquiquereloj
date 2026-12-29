@@ -164,12 +164,17 @@ const websiteSchema = {
     <link rel="apple-touch-icon" href="/icons/icon-256.png" />
 
     <!-- Google Analytics 4 -->
-    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
     <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() { dataLayer.push(arguments); }
-      gtag('js', new Date());
-      gtag('config', 'G-HXM22WWPKP');
+      if (location.origin === 'https://iquiquereloj.com' || location.origin === 'https://www.iquiquereloj.com') {
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('js', new Date());
+        window.gtag('config', 'G-HXM22WWPKP');
+        const tag = document.createElement('script');
+        tag.async = true;
+        tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP';
+        document.head.appendChild(tag);
+      }
     </script>
 
     <script is:inline>

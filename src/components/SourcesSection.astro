@@ -1,9 +1,13 @@
 ---
 import { getI18n } from '../i18n/ui';
+import { weatherSources } from '../lib/weather';
 import attraction from '../config/attraction';
 const { messages } = getI18n(Astro.url);
 const s = messages.sources ?? {};
-const items = s.items ?? [];
+const items = [
+  ...(s.items ?? []).filter((item: { url: string }) => item.url !== 'https://open-meteo.com/'),
+  ...weatherSources,
+];
 ---
 
 <section id="sources" class="section-padding" style="background: var(--bg-tertiary);">
