@@ -435,7 +435,7 @@
   },
   "footer": {
     "siteName": "伊基克钟楼",
-    "rights": "© 2026 伊基克钟楼 — 独立非营利景点科普项目。保留所有权利。",
+    "rights": "© 2026 伊基克钟楼 — 独立景点科普项目。保留所有权利。",
     "legalLinksTitle": "隐私与条款",
     "privacy": "隐私政策",
     "terms": "服务条款",
@@ -449,7 +449,7 @@
       { "name": "塔拉帕卡大区政府", "url": "https://www.goretarapaca.cl" },
       { "name": "智利旅游部 (Subsecretaría de Turismo)", "url": "https://www.subturismo.gob.cl" }
     ],
-    "disclaimer": "本网站是一个独立的非营利游客信息项目。我们与任何政府机构或官方组织均无隶属关系。",
+    "disclaimer": "本网站是一个独立的游客信息项目。我们与任何政府机构或官方组织均无隶属关系。",
     "napTitle": "官方全称与地址",
     "napName": "Torre del Reloj（伊基克钟楼 / Clock Tower）",
     "napAddress": "智利塔拉帕卡大区伊基克市巴克达诺街阿图罗·普拉特广场",
@@ -488,7 +488,7 @@
       },
       {
         "heading": "2. 服务使用",
-        "content": "本网站是一个独立的非营利游客信息项目。所提供的信息仅用于一般信息目的。您同意以负责任且合法的方式使用本网站。"
+        "content": "本网站是一个独立的游客信息项目。所提供的信息仅用于一般信息目的。您同意以负责任且合法的方式使用本网站。"
       },
       {
         "heading": "3. 知识产权",
