@@ -164,6 +164,7 @@ const websiteSchema = {
     <link rel="apple-touch-icon" href="/icons/icon-256.png" />
 
     <!-- Google Analytics 4 -->
+    {path !== 'travel-map' && (
     <script is:inline>
       if (location.origin === 'https://iquiquereloj.com' || location.origin === 'https://www.iquiquereloj.com') {
         window.dataLayer = window.dataLayer || [];
@@ -176,6 +177,7 @@ const websiteSchema = {
         document.head.appendChild(tag);
       }
     </script>
+    )}
 
     <script is:inline>
       (function () {

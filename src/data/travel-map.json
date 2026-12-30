@@ -1,0 +1,454 @@
+{
+  "routes": [
+    {
+      "color": "#984424",
+      "total": "2–3",
+      "stops": [
+        {
+          "slug": "casino-espanol-iquique",
+          "mode": 0,
+          "travel": "2–5",
+          "stay": "15–20"
+        },
+        {
+          "slug": "teatro-municipal-de-iquique",
+          "mode": 0,
+          "travel": "2–5",
+          "stay": "15–25"
+        },
+        {
+          "slug": "museo-regional-de-iquique",
+          "mode": 0,
+          "travel": "8–15",
+          "stay": "45–75"
+        }
+      ]
+    },
+    {
+      "color": "#216545",
+      "total": "3–4",
+      "stops": [
+        {
+          "slug": "playa-cavancha",
+          "mode": 1,
+          "travel": "10–20",
+          "stay": "30–45"
+        },
+        {
+          "slug": "playa-brava-iquique",
+          "mode": 1,
+          "travel": "5–15",
+          "stay": "30–45"
+        },
+        {
+          "slug": "cerro-dragon",
+          "mode": 1,
+          "travel": "10–20",
+          "stay": "20–40"
+        }
+      ]
+    },
+    {
+      "color": "#155c92",
+      "total": "5–7",
+      "stops": [
+        {
+          "slug": "playa-huayquique",
+          "mode": 2,
+          "travel": "20–35",
+          "stay": "25–40"
+        },
+        {
+          "slug": "caleta-los-verdes",
+          "mode": 2,
+          "travel": "20–35",
+          "stay": "30–45"
+        },
+        {
+          "slug": "playa-chanavayita",
+          "mode": 2,
+          "travel": "35–50",
+          "stay": "30–45"
+        }
+      ]
+    },
+    {
+      "color": "#70398a",
+      "total": "2½–3½",
+      "stops": [
+        {
+          "slug": "ex-aduana-de-iquique",
+          "mode": 0,
+          "travel": "10–15",
+          "stay": "15–20"
+        },
+        {
+          "slug": "muelle-prat-iquique",
+          "mode": 0,
+          "travel": "3–8",
+          "stay": "15–20"
+        },
+        {
+          "slug": "museo-corbeta-esmeralda",
+          "mode": 0,
+          "travel": "5–15",
+          "stay": "50"
+        }
+      ]
+    },
+    {
+      "color": "#855a05",
+      "total": "7–9",
+      "stops": [
+        {
+          "slug": "iglesia-y-campanario-de-matilla",
+          "mode": 2,
+          "travel": "95–130",
+          "stay": "15–25"
+        },
+        {
+          "slug": "lagar-de-matilla",
+          "mode": 0,
+          "travel": "5–15",
+          "stay": "15–25"
+        },
+        {
+          "slug": "iglesia-san-andres-de-pica",
+          "mode": 2,
+          "travel": "10–20",
+          "stay": "20–30"
+        }
+      ]
+    }
+  ],
+  "copy": {
+    "es": {
+      "title": "Mapa de Iquique: cinco rutas del puerto al oasis",
+      "description": "Elige entre Baquedano, dunas, caletas, un barco en familia y Matilla. Calcula traslados y revisa el mar antes de salir.",
+      "intro": "¿Solo tienes la mañana? Quédate en la plaza o el puerto. Para ver cómo cambia el paisaje, elige entre la arena urbana y las caletas del sur. Reserva otro día para cruzar la pampa.",
+      "caption": "Esquema sin escala. De arriba abajo, norte a sur. Tiempos orientativos desde Plaza Prat con pausas y regreso. Primero el traslado, luego la visita.",
+      "routes": [
+        {
+          "title": "Patrimonio a pie",
+          "plan": "Empieza por las fachadas antes de que abra el museo. Si solo quieres ver las maderas, sigue por Baquedano y vuelve a pie en 10–20 min.",
+          "notes": [
+            "Mañana · compara los arcos desde la plaza sin entrar al club.",
+            "Mañana · busca las columnas frente a Thompson. Para entrar, consulta la cartelera municipal.",
+            "Media mañana · sigue Baquedano hasta el 951. Confirma apertura y entrada antes de contar con las salas."
+          ]
+        },
+        {
+          "title": "Ecología entre mar y duna",
+          "plan": "Para observar aves y arena sin pisar la duna. Acuerda el regreso en taxi antes de subir al borde urbano. Calcula 20–35 min de vuelta.",
+          "notes": [
+            "Temprano · paseo público. Observa las aves a distancia y deja libre su zona de descanso.",
+            "Mañana · mira el oleaje desde el paseo pavimentado. No te bañes.",
+            "Antes del mediodía · mira la cresta desde una calle pública. No sigas huellas de vehículos ni entres al santuario."
+          ]
+        },
+        {
+          "title": "Caletas por la Ruta 1",
+          "plan": "Para quienes prefieren un almuerzo largo junto al mar. Asegura vehículo de ida y vuelta. Chanavayita queda a unos 60 km de Iquique. Reserva 65–90 min para volver con luz.",
+          "notes": [
+            "Mañana · usa solo el acceso público señalizado. Si está cerrado, sigue al sur.",
+            "Mediodía · mira las embarcaciones desde el paseo sin entrar a las faenas. Suma una hora para comer y pregunta por el pago.",
+            "Primera tarde · paseo exterior si está habilitado. Da la vuelta aquí aunque quede sol."
+          ]
+        },
+        {
+          "title": "En familia al puerto",
+          "plan": "Elige primero el turno de la corbeta y cuenta hacia atrás. Guarda 20 min para boletería y 15–25 min para volver a pie. Si hay cierre, dibujen los barcos desde tierra firme.",
+          "notes": [
+            "Mañana · sigue Aníbal Pinto. Busca con los niños la antigua aduana desde fuera de las vallas.",
+            "Antes del turno · cuenta mástiles desde el paseo. Evita pasarelas cerradas y zonas del puerto.",
+            "Turno confirmado · visita guiada de pago de unos 50 min. Consulta si el día admite reservas o solo venta directa."
+          ]
+        },
+        {
+          "title": "Pueblos y viñas del oasis",
+          "plan": "Sal temprano por las rutas 16 y 5 hacia el desvío de Pica. Acuerda ambas paradas en Matilla con el conductor. Reserva dos horas para comer y descansar y 100–140 min para volver desde Pica.",
+          "notes": [
+            "Media mañana · compara la torre y la iglesia desde la plaza. Respeta los oficios.",
+            "Antes de almorzar · localiza el lagar en el casco antiguo. Planifica el exterior y pregunta al municipio por el interior.",
+            "Tarde · descansa junto a la plaza y mira la fachada. Consulta a la parroquia antes de entrar."
+          ]
+        }
+      ],
+      "tips": "Antes de salir",
+      "coast": "En verano (dic–feb), sal temprano y busca sombra al mediodía. En invierno acorta la última parada para volver con luz. Lleva agua y protección solar. Con marejadas evita playas y roqueríos. Respeta banderas y cierres. Emergencias marítimas 137.",
+      "pack": "Verifica requisitos de entrada según tu pasaporte. Guarda copias del seguro, rutas y reservas sin conexión. Lleva pesos para las caletas y confirma tarjeta y propina antes de pagar. Revisa tu adaptador para Chile (C/L). Cuida el bolso en el puerto.",
+      "weather": "Tiempo y avisos",
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Qué cabe en dos horas?",
+          "Mira las dos fachadas de Plaza Prat y sigue hasta el museo. Si hay cola, vuelve por el paseo sin entrar."
+        ],
+        [
+          "¿Puedo ir a Pica sin auto?",
+          "El municipio estima 90 min en bus desde el terminal de Iquique. Confirma el último regreso y la parada en Matilla antes de salir."
+        ],
+        [
+          "¿Hay visitas a la corbeta los lunes?",
+          "De marzo a diciembre el museo indica cierre los lunes. En enero y febrero consulta el horario de verano y la venta del día."
+        ],
+        [
+          "¿La ruta incluye baño?",
+          "No. Consulta Playas Chile y las indicaciones locales ese día. Con aviso de marejadas cambia a la ruta del oasis si las carreteras están habilitadas."
+        ]
+      ],
+      "modes": [
+        "A pie",
+        "Taxi",
+        "Auto"
+      ],
+      "visit": "Visita"
+    },
+    "en": {
+      "title": "Iquique travel map: five routes from port to oasis",
+      "description": "Choose a heritage walk, dune views, fishing coves, a family ship visit or Matilla. Plan travel time and check coastal warnings.",
+      "intro": "With one morning, pick the square or the harbour. For changing landscapes, choose the city dune or the fishing coves to the south. Save a separate day for the drive across the pampa.",
+      "caption": "Sketch, not to scale. North is up. Budgets start at Plaza Prat and include breaks and return. Each stop shows travel first, then time on site.",
+      "routes": [
+        {
+          "title": "Heritage walk",
+          "plan": "Start with façades before the museum opens. If timberwork is your focus, continue along Baquedano and allow 10–20 minutes to walk back.",
+          "notes": [
+            "Morning · compare the arches from the square without entering the club.",
+            "Morning · look for the columns on Thompson. Check the municipal programme for admission.",
+            "Mid-morning · follow Baquedano to number 951. Check opening and admission before counting on the galleries."
+          ]
+        },
+        {
+          "title": "Coastal ecology and dunes",
+          "plan": "Watch birds and shifting sand while staying off the dune. Arrange a taxi back before heading to the urban edge. Allow 20–35 minutes for the return.",
+          "notes": [
+            "Early · watch birds from the public promenade and give resting flocks space.",
+            "Morning · watch the surf from the paved promenade. Stay out of the water.",
+            "Before noon · trace the ridge from a public street. Avoid tyre tracks and stay outside the sanctuary."
+          ]
+        },
+        {
+          "title": "Fishing coves on Route 1",
+          "plan": "For a long seaside lunch, arrange a round trip by car. Chanavayita lies about 60 km south of Iquique. Keep 65–90 minutes for a daylight return.",
+          "notes": [
+            "Morning · use only the signed public approach. Continue south if it is closed.",
+            "Noon · view the boats from the promenade clear of working areas. Add an hour for lunch and ask how to pay.",
+            "Early afternoon · take a short walk if public access is open. Turn back here even if it is still sunny."
+          ]
+        },
+        {
+          "title": "Harbour with children",
+          "plan": "Choose a ship tour first and work backwards. Save 20 minutes for tickets and 15–25 minutes to walk back. If closed, sketch boats from dry land.",
+          "notes": [
+            "Morning · follow Aníbal Pinto. Spot the old customs house together from outside any barriers.",
+            "Before your tour · count masts from the promenade. Avoid closed walkways and port operations.",
+            "Confirmed slot · paid guided visit of about 50 minutes. Check whether your day allows bookings or only walk-up sales."
+          ]
+        },
+        {
+          "title": "Oasis villages and wine heritage",
+          "plan": "Leave early via Routes 16 and 5 towards the Pica turnoff. Agree both Matilla stops with your driver. Save two hours for lunch and shade and 100–140 minutes back from Pica.",
+          "notes": [
+            "Mid-morning · compare the belfry and church from the square. Give services priority.",
+            "Before lunch · find the winepress in the old centre. Plan for an exterior stop and ask the municipality about entry.",
+            "Afternoon · rest by the square and view the façade. Ask the parish before going inside."
+          ]
+        }
+      ],
+      "tips": "Before you go",
+      "coast": "In summer (Dec–Feb), start early and take shade at noon. In winter, shorten the last stop to get back in daylight. Pack water and sun protection. Avoid beaches and rocks during heavy swells. Obey flags and closures. Maritime emergencies 137.",
+      "pack": "Check entry rules for your passport. Save insurance, routes and bookings offline. Carry Chilean pesos for coves and check card acceptance and tips before paying. Check your adapter for Chile (C/L). Keep bags close at the port.",
+      "weather": "Weather and warnings",
+      "faqTitle": "Common questions",
+      "faq": [
+        [
+          "What fits into two hours?",
+          "See both façades on Plaza Prat and walk to the museum. If there is a queue, walk back along the promenade without going in."
+        ],
+        [
+          "Can I reach Pica without a car?",
+          "The municipality estimates 90 minutes by bus from Iquique terminal. Check the last return and whether it stops in Matilla before leaving."
+        ],
+        [
+          "Can we tour the ship on Mondays?",
+          "The museum lists Monday closures from March through December. In January and February check summer hours and same-day sales."
+        ],
+        [
+          "Does the route include swimming?",
+          "No. Check Playas Chile and local signs that day. During swell warnings choose the oasis instead if roads are open."
+        ]
+      ],
+      "modes": [
+        "Walk",
+        "Taxi",
+        "Car"
+      ],
+      "visit": "Visit"
+    },
+    "zh": {
+      "title": "伊基克旅行地图：从老港到绿洲的五条路线",
+      "description": "从老城建筑、沙丘、南岸渔村、亲子军舰和马蒂亚绿洲中选一条，查看换乘、停留时间与海岸警示。",
+      "intro": "只有一个上午，选老城或港口。想看沙与海的交界，选市区沙丘或南行渔村。穿越旱原去绿洲，另留一天。",
+      "caption": "示意图上北下南，不按比例。各线从普拉特广场出发，总时长含休息和返程。每站先列预计交通时间，再列建议停留时间。",
+      "routes": [
+        {
+          "title": "人文步行",
+          "plan": "开馆前先看广场建筑。偏爱木构细节，可以沿巴克达诺步行街继续看，回广场预留步行 10–20 分钟。",
+          "notes": [
+            "早晨在广场看拱廊，无需进入会馆。",
+            "上午看汤普森街一侧的柱廊，入内须查市政府演出安排。",
+            "上午稍晚沿步行街到 951 号，先查展厅开放与入馆条件。"
+          ]
+        },
+        {
+          "title": "生态观海与沙丘",
+          "plan": "适合观鸟和看风沙地貌。去沙丘边缘前约好返程出租车，回广场约留 20–35 分钟。",
+          "notes": [
+            "清早从公共步道远观海鸟，绕开休息的鸟群。",
+            "上午站在铺装步道看浪，不下水。",
+            "中午前从公共街道看沙脊，不循车辙入保护区。"
+          ]
+        },
+        {
+          "title": "滨海南行 1 号公路",
+          "plan": "适合想在海边慢慢吃午饭的人。先落实往返车辆，终点在伊基克以南约 60 公里，留 65–90 分钟趁天亮返回。",
+          "notes": [
+            "上午只走有标识的公共入口，封闭就继续南行。",
+            "中午在步道看船，避开作业区。午饭另留一小时，点餐前问清付款方式。",
+            "午后仅在允许通行的岸边散步，到此折返，别因天亮继续往南。"
+          ]
+        },
+        {
+          "title": "亲子港口探访",
+          "plan": "先选军舰导览场次，倒推前两站时间。售票留 20 分钟，步行回程留 15–25 分钟。遇闭馆可在岸上画船。",
+          "notes": [
+            "上午沿阿尼瓦尔·平托街走，和孩子隔着围栏找旧海关。",
+            "导览前从公共步道数桅杆，避开封闭栈道和港区作业面。",
+            "按确认场次参加约 50 分钟的收费导览，先查当天能否预约或仅现场售票。"
+          ]
+        },
+        {
+          "title": "乡野绿洲与酿酒遗迹",
+          "plan": "早出发，经 16 号和 5 号公路往皮卡岔路。提前与司机约定马蒂亚两站。午饭避暑留两小时，从皮卡返程预留 100–140 分钟。",
+          "notes": [
+            "上午从广场对照钟楼与教堂，礼拜期间不打扰。",
+            "午饭前到老街找压榨坊，按外观安排行程，入内先问市政府。",
+            "午后在广场休息看教堂立面，入内先问堂区。"
+          ]
+        }
+      ],
+      "tips": "出发前",
+      "coast": "夏季（12 至 2 月）早出发，正午避晒。冬季缩短末站，趁天亮返回。带水防晒。遇涌浪远离海滩与礁石，遵守旗号及封闭措施。海上紧急电话 137。",
+      "pack": "按护照核实入境要求，离线保存保险、路线和预约副本。渔村备智利比索，先问能否刷卡及小费安排。检查智利 C/L 型插头适配，港口看好随身包。",
+      "weather": "天气与预警",
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "两小时怎么安排？",
+          "看广场两座建筑，再步行去博物馆。排队长就不进馆，沿步行街返回。"
+        ],
+        [
+          "不开车能到皮卡吗？",
+          "市政府估计从伊基克汽车总站乘车约 90 分钟。先核实末班返程和是否停马蒂亚。"
+        ],
+        [
+          "周一能参观军舰吗？",
+          "馆方列明 3 至 12 月周一闭馆，1、2 月请查夏季时段和现场售票安排。"
+        ],
+        [
+          "海岸线安排游泳吗？",
+          "没有。出发当天查 Playas Chile 和现场告示。遇涌浪警报，若道路可通改走绿洲线。"
+        ]
+      ],
+      "modes": [
+        "步行",
+        "出租车",
+        "驾车"
+      ],
+      "visit": "停留"
+    },
+    "arn": {
+      "title": "Iquique ñi mapu: kechu rüpü lafken mew ka lelfün mew",
+      "description": "Dullinge kiñe rüpü Iquique mew. Pepinge chem antü amual, tunten mew puwal ka chumlechi lafken müley.",
+      "intro": "Liwen müten müleymi feychi antü, Plaza Prat kam puerto mew amunge. Wülgiñ lafken kam pu kuyüm mew adkintunge. Pica mew amual kiñe antü elnge.",
+      "caption": "Pikun wenu, willi minche. Plaza Prat mew tripaymi ka wiñoymi. Wüne amual, fey adkintual.",
+      "routes": [
+        {
+          "title": "Kuifi ruka",
+          "plan": "Wüne kuifi ruka adkintunge. Baquedano mew mamüll ruka penge. 10–20 min trekan wiñoal.",
+          "notes": [
+            "Liwen · plaza mew wekun adkintunge.",
+            "Liwen · Thompson mew wekun mamüll adkintunge. Konal ramtunge.",
+            "Rangi liwen · Baquedano 951 mew amunge. Konal wüne ramtunge."
+          ]
+        },
+        {
+          "title": "Lafken ka kuyüm",
+          "plan": "Üñüm ka kuyüm adkintunge. Amual wüne nütramkange taxista engu. 20–35 min wiñoal.",
+          "notes": [
+            "Liwen · alüpu ñi üñüm adkintunge, amukilnge fül.",
+            "Liwen · rüpü mew adkintunge. Mülekilnge ko mew.",
+            "Petu wüla antü · rüpü mew kuyüm adkintunge. Konkilnge."
+          ]
+        },
+        {
+          "title": "Willi lafken",
+          "plan": "Lafken mew iyael. Wüne auto kellunge amual ka wiñoal. Chanavayita 60 km willi püle. 65–90 min wiñoal antü mew.",
+          "notes": [
+            "Liwen · mülefule rüpü amunge. Nürefule willi püle amunge.",
+            "Rangi antü · wampo adkintunge alüpu. 60 min iyael. Kullial ramtunge.",
+            "Rupan rangi antü · mülefule rüpü trekange. Tüfa mew wiñonge."
+          ]
+        },
+        {
+          "title": "Pu pichikeche engu",
+          "plan": "Wüne wampo mew konal antü dullinge. 20 min müleyal, 15–25 min trekan wiñoal. Nürefule, wampo wirintukunge mapu mew.",
+          "notes": [
+            "Liwen · Aníbal Pinto mew trekange. Wekun ruka kintunge pu pichikeche engu.",
+            "Petu konal · wampo rakin antü mew. Nürefule konkilnge.",
+            "Dulliñ antü · 50 min wampo mew. Kullial ka konal wüne ramtunge."
+          ]
+        },
+        {
+          "title": "Lof ka fün",
+          "plan": "Liwen tripange 16 ka 5 rüpü mew. Epu mülewe Matilla mew. 120 min iyael ka ürkütual. Pica mew 100–140 min wiñoal.",
+          "notes": [
+            "Liwen · plaza mew epu ruka adkintunge. Yamün mew amunge.",
+            "Petu iyael · kuifi ruka kintunge. Wekun adkintunge. Konal ramtunge.",
+            "Rupan rangi antü · plaza mew ürkütunge. Konal ramtunge."
+          ]
+        }
+      ],
+      "tips": "Petu tripaymi",
+      "coast": "Walüng mew liwen tripange, rangi antü lloñ mew ürkütunge. Pukem mew antü mülelu wiñonge. Yenge ko. Fütra lafken mülefule, fül amukilnge. 137.",
+      "pack": "Wüne ramtunge Chile mew konal. Elnge wirin rüpü ka seguro. Yenge Chile ñi kulliñ. Wüne ramtunge tarjeta mew kullial. C/L. Kintunienge tami yewün.",
+      "weather": "Antü ka mawün",
+      "faqTitle": "Ramtun",
+      "faq": [
+        [
+          "Epu ora mew chemal?",
+          "Epu ruka adkintunge Plaza Prat mew. Alün che mülefule wiñonge."
+        ],
+        [
+          "Auto nielan. Pica mew amuafun?",
+          "Iquique terminal mew bus mew 90 min. Matilla mew nagal ka wiñoal wüne ramtunge."
+        ],
+        [
+          "Lunes mew wampo mew konafun?",
+          "3–12 küyen lunes mew nüreley. 1–2 küyen wüne ramtunge."
+        ],
+        [
+          "Müley ta weyeltun?",
+          "Mülelay. Playas Chile adkintunge. Fütra lafken mülefule ka rüpü mülefule Pica mew amunge."
+        ]
+      ],
+      "modes": [
+        "Trekan",
+        "Taxi",
+        "Auto"
+      ],
+      "visit": "Müleal"
+    }
+  }
+}

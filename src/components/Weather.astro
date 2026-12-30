@@ -2,7 +2,8 @@
 import { getLangFromUrl } from '../i18n/ui';
 import { weatherCopy, weatherSources } from '../lib/weather';
 
-const copy = weatherCopy[getLangFromUrl(Astro.url)];
+const lang = getLangFromUrl(Astro.url);
+const copy = weatherCopy[lang];
 ---
 
 <section id="weather" class="section-padding" style="background: var(--bg-primary);">
@@ -16,7 +17,7 @@ const copy = weatherCopy[getLangFromUrl(Astro.url)];
           <a href={source.url} target="_blank" rel="noopener noreferrer"
             class="block rounded-2xl border p-4 hover:shadow-md transition"
             style="border-color: var(--border-color); background: var(--bg-tertiary);">
-            <span class="block text-sm font-semibold mb-2" style="color: var(--text-primary);">
+            <span lang={lang === 'arn' && index === 1 ? 'es' : undefined} class="block text-sm font-semibold mb-2" style="color: var(--text-primary);">
               {copy.labels[index]} <span aria-hidden="true" style="color: var(--accent);">↗</span>
             </span>
             <span class="text-sm" style="color: var(--text-secondary);" lang="es">{source.name}</span>

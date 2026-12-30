@@ -39,6 +39,14 @@ const { lang, messages } = getI18n(Astro.url);
   <Intro />
   <PlazaPrat />
   {(nearbyLanguages as readonly string[]).includes(lang) && <NearbyLinks lang={lang as GuideLocale} />}
+  <div class="mx-auto max-w-5xl px-4 py-4">
+    <a class="underline font-semibold" href={`/${lang}/travel-map/`}>{({
+      es: 'Mapa de Iquique · Cinco rutas',
+      en: 'Iquique travel map · Five routes',
+      zh: '伊基克旅行地图 · 五条路线',
+      arn: 'Iquique ñi mapu · Kechu rüpü',
+    } as Record<string, string>)[lang]} →</a>
+  </div>
   <Transport />
   <Facilities />
   <InfoSection />

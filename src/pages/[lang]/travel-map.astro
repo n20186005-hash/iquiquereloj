@@ -1,0 +1,137 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { languagesList } from '../../i18n/ui';
+import { absoluteOgImage } from '../../config/attraction';
+import { placesFor } from '../../data/nearby-locales';
+import { routes, copy } from '../../data/travel-map.json';
+
+export function getStaticPaths() {
+  return languagesList.map(lang => ({ params: { lang }, props: { lang } }));
+}
+const lang = Astro.props.lang as keyof typeof copy;
+const t = copy[lang];
+const guide = lang === 'arn' ? 'es' : lang;
+const places = placesFor(guide);
+const lines = routes.map((route, i) => ({
+  ...route, ...t.routes[i],
+  stops: route.stops.map((stop, j) => {
+    const place = places.find(p => p.slug === stop.slug);
+    if (!place) throw new Error(`Missing ${guide}/${stop.slug}`);
+    return { ...stop, place, note: t.routes[i].notes[j] };
+  }),
+}));
+const sketches = [
+  '112,64 130,80 131,109',
+  '108,144 113,181 176,178',
+  '110,219 100,263 92,311',
+  '83,64 76,47 77,24',
+  '145,65 235,123 287,123',
+];
+const sources = [
+  ['Museo Regional', 'https://cormudesi.cl/museo-regional-de-iquique/'],
+  ['Cerro Dragón', 'https://simbio.mma.gob.cl/CbaAP/Details/1050'],
+  ['SERNATUR · Tarapacá', 'https://www.sernatur.cl/wp-content/uploads/2018/09/I-REGION-DE-TARAPACA.pdf#page=10'],
+  ['Museo Corbeta Esmeralda', 'https://www.museoesmeralda.cl/'],
+  ['Municipalidad de Pica', 'https://www.pica.cl/hoteleria/trasporte.php'],
+];
+---
+<BaseLayout title={t.title} description={t.description} path="travel-map"
+  nearbyLanguages={languagesList} nearbyPlace={{image: absoluteOgImage, alt: 'Torre del Reloj · Iquique'}}>
+  <article class="itinerary">
+    <a href={`/${lang}/`}>← Plaza Prat · Iquique</a>
+    <h1 class="font-display">{t.title}</h1>
+    {lang === 'arn' && <aside lang="es">
+      <strong>Resumen en mapudungun sin revisión nativa confirmada.</strong>
+      <p>Las instrucciones completas, los avisos de seguridad y las fichas de cada parada están en español. Lee las indicaciones de tu ruta antes de salir.</p>
+      <a href="/es/travel-map/" hreflang="es">Abrir el mapa completo en español</a>
+      <p>{copy.es.intro}</p>
+      <p>{copy.es.caption}</p>
+    </aside>}
+    <p>{t.intro}</p>
+    <div class="overview">
+      <figure>
+        <svg viewBox="0 0 332 340" role="img" aria-label={t.title}>
+          <rect width="332" height="340" fill="#f8eedb"/>
+          <path fill="#c4e4ea" d="M0 0H61Q52 30 69 69T93 135Q78 150 98 176T94 220L74 340H0Z"/>
+          <path fill="#f0d8ac" d="M149 207Q172 123 205 194T268 169L332 166V340H119Z"/>
+          <path stroke="#346579" fill="none" d="M14 114q6 6 12 0t12 0t12 0M23 124q6 6 12 0t12 0t12 0M19 235q6 6 12 0t12 0t12 0"/>
+          <path d="M303 46V21l-6 10h12l-6-10" fill="#283934" stroke="#283934"/>
+          <g font-size="17" font-weight="600" fill="#283934">
+            <text x="296" y="17">N</text>
+            <text x="93" y="30">Esmeralda</text><text x="161" y="52">Plaza Prat</text>
+            <text x="138" y="130">Baquedano</text>
+            <text x="125" y="154">Cavancha</text><text x="188" y="182">Cerro Dragón</text>
+            <text x="127" y="225">Huayquique</text><text x="111" y="267">Los Verdes</text>
+            <text x="103" y="315">Chanavayita</text>
+            <text x="228" y="98">Matilla</text><text x="271" y="151">Pica</text>
+          </g>
+          {lines.map((line,i) => <g>
+            <polyline points={sketches[i]} stroke={line.color} stroke-width="3" stroke-dasharray="5 4" fill="none"/>
+            {sketches[i].split(' ').map((xy,j) => <circle cx={xy.split(',')[0]} cy={xy.split(',')[1]} r={j ? 4 : 10} fill={line.color}/>)}
+            <text x={sketches[i].split(',')[0]} y={Number(sketches[i].split(' ')[0].split(',')[1])+6} fill="white" text-anchor="middle" font-size="17" font-weight="bold">{i+1}</text>
+          </g>)}
+        </svg>
+        <figcaption>{t.caption}</figcaption>
+      </figure>
+      <nav aria-label={t.title}>{lines.map((line,i) =>
+        <a href={`#route-${i+1}`}><b style={{background:line.color}}>{i+1}</b><span>{line.title}<br/>{line.total} h</span></a>
+      )}</nav>
+    </div>
+    <aside>
+      {t.coast}
+      {lang === 'arn' && <p lang="es">{copy.es.coast}</p>}
+      <p><a href={`/${lang}/#weather`}>{t.weather}</a> · <a href="https://www.directemar.cl/servicios-online/aplicaciones-moviles/playas-chile">Playas Chile</a></p>
+    </aside>
+    {lines.map((line,i) => <section id={`route-${i+1}`}>
+      <h2><b style={{background:line.color}}>{i+1}</b>{line.title} · {line.total} h</h2>
+      <p>{line.plan}</p>
+      {lang === 'arn' && <aside lang="es">
+        <strong>{copy.es.routes[i].title} · Información práctica</strong>
+        <p>{copy.es.routes[i].plan}</p>
+        <ol>{line.stops.map((stop,j) => <li>
+          <strong>{stop.place.name}</strong>
+          <small>{copy.es.modes[stop.mode]} {stop.travel} min → {copy.es.visit} {stop.stay} min</small>
+          {copy.es.routes[i].notes[j]}
+        </li>)}</ol>
+      </aside>}
+      <ol>{line.stops.map(stop => <li>
+        <a href={`/${guide}/alrededores/${stop.slug}/`} lang={guide} hreflang={guide}>{stop.place.name}{lang === 'arn' && ' (ES)'}</a>
+        <small>{t.modes[stop.mode]} {stop.travel} min → {t.visit} {stop.stay} min</small>
+        {stop.note}
+      </li>)}</ol>
+      <a lang="es" hreflang="es" href={sources[i][1]}>{sources[i][0]} ↗</a>
+    </section>)}
+    <section>
+      <h2>{t.tips}</h2><p>{t.pack}</p>
+      {lang === 'arn' && <aside lang="es"><strong>{copy.es.tips}</strong><p>{copy.es.pack}</p></aside>}
+      <a href="https://chile.travel/datos-utiles/">Chile Travel ↗</a>
+      <h2>{t.faqTitle}</h2>
+      {t.faq.map(([q,a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+      {lang === 'arn' && <aside lang="es">
+        <h2>{copy.es.faqTitle}</h2>
+        {copy.es.faq.map(([q,a]) => <div><strong>{q}</strong><p>{a}</p></div>)}
+      </aside>}
+    </section>
+  </article>
+</BaseLayout>
+<style>
+  .itinerary {max-width:52rem;margin:auto;padding:2rem 1rem 5rem;line-height:1.65;overflow-wrap:anywhere}
+  h1,h2 {line-height:1.18;font-weight:650;margin:1.3rem 0 1rem}
+  h1 {font-size:clamp(2rem,5vw,3.6rem)}
+  h2 {font-size:1.45rem}
+  .overview {display:grid;gap:1.25rem;align-items:center;margin:2rem 0}
+  @media(min-width:680px){.overview{grid-template-columns:1fr 1fr}}
+  svg {width:100%;border-radius:1rem}
+  figcaption,small {display:block;font-size:.9rem;margin:.5rem 0}
+  a {text-decoration:underline;text-underline-offset:.2em}
+  nav a {display:flex;align-items:center;padding:.65rem 0}
+  b {display:inline-grid;place-items:center;color:white;border-radius:50%;width:2rem;height:2rem;flex:none;margin-right:.6rem;font-size:1rem}
+  aside {background:var(--bg-tertiary);padding:1rem;border-radius:.75rem}
+  p {margin:.65rem 0}
+  section {scroll-margin-top:6rem;margin-top:2rem;border-top:1px solid var(--border-color)}
+  ol {list-style:decimal;padding-left:1.5rem}
+  li {margin:1.3rem 0}
+  li a,summary {font-weight:650}
+  summary {padding:.8rem 0;cursor:pointer}
+  :focus-visible {outline:3px solid currentColor;outline-offset:3px}
+</style>

@@ -670,4 +670,36 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/alrededores/teatro-municipal-de-pisagua/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/alrededores/teatro-municipal-de-pisagua/" />
   </url>
+  <url>
+    <loc>https://iquiquereloj.com/es/travel-map/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="arn" href="https://iquiquereloj.com/arn/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/travel-map/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/en/travel-map/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="arn" href="https://iquiquereloj.com/arn/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/travel-map/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/zh/travel-map/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="arn" href="https://iquiquereloj.com/arn/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/travel-map/" />
+  </url>
+  <url>
+    <loc>https://iquiquereloj.com/arn/travel-map/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iquiquereloj.com/es/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iquiquereloj.com/en/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://iquiquereloj.com/zh/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="arn" href="https://iquiquereloj.com/arn/travel-map/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iquiquereloj.com/es/travel-map/" />
+  </url>
 </urlset>
